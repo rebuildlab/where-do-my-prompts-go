@@ -149,7 +149,7 @@
     "file": "cohere_com_data_usage_policy_1a44d6db.txt",
     "last_checked": "2026-11-28",
     "last_error": null,
-    "sha256": "bda32803e60160297d10293225bcfc70b90cd4a067428ee21e1021dd67ec8486",
+    "sha256": "9df9ed38414ead09c496b144c4b42e876911586aff86b99b3503db0e7a1a61cb",
     "vendors": [
       "cohere"
     ]
@@ -490,7 +490,7 @@
     "file": "docs_mistral_ai_deployment_self_deployment_82078148.txt",
     "last_checked": "2026-11-28",
     "last_error": null,
-    "sha256": "4480afb4fbaa322d79d1a4d337bb7bc6175c33e5812c551feb4cd209d20a9ef2",
+    "sha256": "afd3cb3b54d5da834b3e4e2ec0578b07db64f149bfee54f8cf17ff7764007679",
     "vendors": [
       "mistral"
     ]
@@ -632,7 +632,7 @@
     "file": "huggingface_co_deepseek_ai_a544e39d.txt",
     "last_checked": "2026-11-28",
     "last_error": null,
-    "sha256": "55fd847e779e59ed365859a180619ba0ed3ac4db33ea41f71b5824d4b48f1036",
+    "sha256": "9cf8724a930a1591c7588ae798402118f2c5c698ddccc169ecd856cb447cc72c",
     "vendors": [
       "deepseek"
     ]
@@ -641,7 +641,7 @@
     "file": "huggingface_co_xai_org_grok_2_4ebd8248.txt",
     "last_checked": "2026-11-28",
     "last_error": null,
-    "sha256": "e5d368a38f73231acfa9d5db8081ea470dc5a847e6d9138a68eea751ae02c947",
+    "sha256": "a20e7193a3d9ad3b33647c04e2417f88a8bcef5b3bf276154a2964758754f605",
     "vendors": [
       "xai"
     ]
@@ -866,7 +866,7 @@
     "file": "privacy_anthropic_com_en_articles_10015870_what_certifications_has_anthropic_obt_d5b36be1.txt",
     "last_checked": "2026-11-28",
     "last_error": null,
-    "sha256": "5054237da4b61a52ad9f2a8d2629dfdb48bb533f8e557dfd67820cccf5e8f279",
+    "sha256": "d80a4a007f588aec2f92b3c53a21b276377ef9364eebb0dad77ecfa8bccb3c40",
     "vendors": [
       "anthropic-api",
       "claude-code"
@@ -896,7 +896,7 @@
     "last_checked": "2026-11-28",
     "last_error": null,
     "method": "rendered",
-    "sha256": "45a8019d0aa0090285488cd54bc54aee55c7fa3305be939a19c5410ef80e2762",
+    "sha256": "a5d33c505760f7dd376e8bbb473c294c4c82fc187dd27c2270e31ae24464829a",
     "vendors": []
   },
   "https://trustcenter.cohere.com/subprocessors": {

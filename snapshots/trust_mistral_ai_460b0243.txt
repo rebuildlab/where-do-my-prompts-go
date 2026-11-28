@@ -20,29 +20,6 @@ MAI-2026-002 - Mini Shai-Hulud security incident
 Opens in new tab
 Other resources
 Controls
-Updated 11 minutes ago
-View all
-Infrastructure security
-Access control procedures established
-Remote access encrypted enforced
-Network segmentation implemented
-Organizational security
-Asset disposal procedures utilized
-Employee reference checks performed
-Confidentiality Agreement acknowledged by contractors
-View 3 more Organizational security controls
-Product security
-Control self-assessments conducted
-Vulnerability and system monitoring procedures established
-Internal security procedures
-Continuity and Disaster Recovery plans established
-Continuity and Disaster Recovery plans tested
-Cybersecurity insurance maintained
-View 21 more Internal security procedures controls
-Data and privacy
-Data retention procedures established
-Customer data deleted upon leaving
-Data classification policy established
 Subprocessors
 View all
 Microsoft Inc.

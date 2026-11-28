@@ -13,8 +13,6 @@ Trust Portal
 .
 Related Articles
 Business Associate Agreements (BAA) for Commercial Customers
-Does Anthropic crawl data from the web, and how can site owners block the crawler?
 I have a zero data retention agreement with Anthropic. What products does it apply to?
 Does Anthropic Act as a Data Processor or Controller?
-Anthropic Interviewer sessions completed after September 29, 2026
 Did this answer your question?
