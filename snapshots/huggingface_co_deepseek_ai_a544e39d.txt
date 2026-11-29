@@ -4,21 +4,21 @@ Recent Activity
 GeeeekExplorer
 new
 activity
-19 days ago
+20 days ago
 deepseek-ai/DeepSeek-V4.1-Flash
 :
 Sync the chat template with the 16 October encoding.py, make it load in llama.cpp and transformers.js, and add a response template
 GeeeekExplorer
 new
 activity
-19 days ago
+20 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1017
 :
 Add a response template
 GeeeekExplorer
 new
 activity
-19 days ago
+20 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1017
 :
 Add chat template
@@ -61,7 +61,7 @@ Jun 28
 Updated
 Jun 28
 •
-969
+972
 •
 49
 DeepSeek-V4
@@ -71,7 +71,7 @@ Updated
 Apr 27
 •
 •
-368
+369
 Text Generation
 •
 291B
@@ -124,7 +124,7 @@ Jun 28
 Updated
 Jun 28
 •
-969
+972
 •
 49
 DeepSeek-V4
@@ -134,7 +134,7 @@ Updated
 Apr 27
 •
 •
-368
+369
 Text Generation
 •
 291B
@@ -185,7 +185,7 @@ Image-Text-to-Text
 763B
 •
 Updated
-19 days ago
+20 days ago
 •
 •
 •
@@ -217,7 +217,7 @@ Aug 13
 •
 •
 •
-926
+928
 Text Generation
 •
 304B
@@ -250,7 +250,7 @@ Jul 4
 Updated
 Jun 28
 •
-402
+399
 •
 14
 2B
@@ -258,7 +258,7 @@ Jun 28
 Updated
 Jun 28
 •
-341
+338
 •
 4
 2B
@@ -266,7 +266,7 @@ Jun 28
 Updated
 Jun 28
 •
-558
+463
 •
 3
 View 106
