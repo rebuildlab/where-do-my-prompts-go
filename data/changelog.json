@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-01",
+      "vendor": "Anthropic API (Claude)",
+      "slug": "anthropic-api",
+      "field": "zdr",
+      "summary": "The Claude API page now describes three data-handling arrangements: legacy zero data retention (Legacy ZDR), HIPAA readiness, and Enterprise Frontier Safeguards (EFS ZDR), which is in beta. While EFS ZDR rolls out, references to \"ZDR\" elsewhere in Anthropic's documentation mean Legacy ZDR. Covered Models still require 30-day retention and are not available under Legacy ZDR unless Anthropic expressly authorizes it.",
+      "source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+    },
+    {
       "date": "2026-10-25",
       "vendor": "OpenAI API",
       "slug": "openai-api",

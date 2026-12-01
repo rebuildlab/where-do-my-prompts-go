@@ -100,11 +100,11 @@
      "checked": "2026-10-21"
     },
     "zdr": {
-     "value": "on request",
-     "detail": "Enabled per organization by the account team. 'Covered Models' (Claude Fable 5/5.1, Mythos 5/5.1) require 30-day retention and are not available under ZDR unless Anthropic authorizes it.",
-     "quote": "Under a ZDR arrangement, Anthropic does not store customer prompts or responses at rest after the API response is returned.",
-     "source": "https://docs.anthropic.com/en/docs/build-with-claude/zero-data-retention",
-     "checked": "2026-10-21"
+     "value": "on request (3 arrangements)",
+     "detail": "Three data-handling arrangements for the Claude API: legacy zero data retention (Legacy ZDR), HIPAA readiness, and Enterprise Frontier Safeguards (EFS ZDR), which is in beta. Legacy ZDR is on request and enabled per organization by the account team. Eligible organizations can enable HIPAA readiness from the Claude Console with Anthropic's standard BAA, or contact sales for a custom BAA. While EFS ZDR rolls out, references to \"ZDR\" in Anthropic's documentation outside the Enterprise Frontier Safeguards guide mean Legacy ZDR. Covered Models (Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, Claude Mythos 5.1, Claude Fable 5, and Claude Mythos 5) require 30-day data retention. Legacy ZDR is not available for them unless Anthropic expressly authorizes it. With Enterprise Frontier Safeguards, eligible organizations can use these models under EFS ZDR.",
+     "quote": "Anthropic now offers three data handling arrangements for the Claude API: legacy zero data retention (Legacy ZDR), HIPAA readiness, and Enterprise Frontier Safeguards (EFS ZDR).",
+     "source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+     "checked": "2026-12-01"
     },
     "abuse_monitoring": {
      "value": "2 years if flagged",
