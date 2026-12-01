@@ -18,7 +18,9 @@ email the privacy team
 Default behavior
 New organizations start with ZDR enabled and
 Prompt storage
-turned off. Passthrough models are unavailable while prompt storage is off.
+turned off, so
+passthrough models
+are unavailable by default.
 When prompt storage is on, Together stores your prompts and model responses and may use them for product improvements. Together does not share this stored data with third parties, and you can delete it at any time.
 Model training is a separate opt-in and is off by default. Together uses your data for training only with your explicit consent.
 What ZDR covers

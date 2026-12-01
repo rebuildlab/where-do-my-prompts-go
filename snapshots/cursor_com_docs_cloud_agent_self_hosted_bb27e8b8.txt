@@ -1,18 +1,19 @@
 Cloud Agents
-Self-Hosted Machines
+Self-hosted machines
+View as Markdown
 Self-Hosted Machines moves Cloud Agent tool execution to a machine you manage. Your team still uses Cloud Agents through the desktop app,
-cursor.com
+cursor.com/agents
 , and
 mobile
-. Cursor runs the agent loop, inference, and planning. Your worker performs file edits and terminal commands. It also runs computer-use tools and local MCP servers.
-Cursor-managed Cloud Agents are the recommended path for most teams and the
+. Grok Build runs the agent loop, inference, and planning. Your worker performs file edits and terminal commands. It also runs computer-use tools and local MCP servers.
+Managed Cloud Agents are the recommended path for most teams and the
 fastest way to get started. See
 Choose where Cloud Agents
 run
 before bringing
 Cloud Agents to your own machines.
-Who should use Self-Hosted Machines
-Use Self-Hosted Machines when Cursor's managed cloud can't meet your constraints:
+Who should use self-hosted machines
+Use Self-Hosted Machines when Grok Build's managed cloud can't meet your constraints:
 You have strict network requirements, and code or services can't be reached from outside your network. For private source control or package registries, start with managed Cloud Agents and
 private connectivity
 (
@@ -31,8 +32,8 @@ My Machines
 quickstart
 .
 Prefer managed Cloud Agents when
-You don't need to own the compute to keep agents inside your security perimeter. Stay on Cursor-managed Cloud Agents when these controls cover your requirements:
-Isolated VMs per agent, provisioned and torn down by Cursor, with no worker fleet to size, patch, scale, or keep on call.
+You don't need to own the compute to keep agents inside your security perimeter. Stay on managed Cloud Agents when these controls cover your requirements:
+Isolated VMs per agent, provisioned and torn down by Grok Build, with no worker fleet to size, patch, scale, or keep on call.
 Network allowlists
 that restrict outbound domains by user, team, or environment.
 Private connectivity
@@ -43,15 +44,15 @@ Privacy Mode and customer-controlled secrets scoped to the environments you choo
 Cloud Agent security and network
 for the full model.
 What leaves your network
-The full checkout, build cache, and machine-local credentials stay on your machine. During a run, the worker sends Cursor the content the agent needs, such as file contents, terminal output, diffs, screenshots, local MCP results, and routing metadata. If you enable
+The full checkout, build cache, and machine-local credentials stay on your machine. During a run, the worker sends Grok Build the content the agent needs, such as file contents, terminal output, diffs, screenshots, local MCP results, and routing metadata. If you enable
 desktop sharing
 , it also streams the agent desktop. If you enable the
 live workspace
 , it relays the agent's files, terminal, and forwarded ports to people who open the agent in the desktop app.
-The worker uploads Cloud Agent artifacts, such as screenshots, videos, and log references, to Cursor-managed storage so they can appear in pull requests and the dashboard. Keep secrets out of tool output and artifacts.
+The worker uploads Cloud Agent artifacts, such as screenshots, videos, and log references, to managed storage so they can appear in pull requests and the dashboard. Keep secrets out of tool output and artifacts.
 Privacy Mode
 also applies to Self-Hosted Machines. When enabled,
-code sent from the worker is not used for training by Cursor or model
+code sent from the worker is not used for training by Grok Build or model
 providers.
 Workers need outbound HTTPS access to:
 api2.cursor.sh
@@ -92,21 +93,25 @@ Term
 Definition
 Example
 Worker
-A machine you own, registered to Cursor with the Cursor CLI. The place where the agent gets work done: editing files, running commands, and accessing code.
+A machine you own, registered to Grok Build with
+cursor-agent
+. The place where the agent gets work done: editing files, running commands, and accessing code.
 A Linux VM in your AWS account, or a Mac mini on your desk.
-Team Pool
-A routing target you can select in the Cursor client UI. Chats wait in the team pool until a worker claims them. Once a worker claims a chat, all activity in that chat is forwarded to the worker.
+Pool
+A routing target you can select in the Grok Build client UI. Chats wait in the pool until a worker claims them. Once a worker claims a chat, all activity in that chat is forwarded to the worker.
 A
 gpu
-team pool routes requests that need GPUs, served only by machines with GPUs. An
+pool routes requests that need GPUs, served only by machines with GPUs. An
 ios
-team pool is served only by Macs for chats related to iOS development.
+pool is served only by Macs for chats related to iOS development.
 Controller
 Code you run that adjusts worker capacity based on demand.
-A request arrives on a team pool with no idle workers. Your controller notices and starts a new machine.
-Use the Cursor CLI to start a worker on your machine.
-agent worker start
-opens a long-lived outbound HTTPS connection to Cursor's backend, and Cursor sends agent tool calls over that connection. Cursor never connects into your network: the outbound connection from your machine to Cursor is all that's required.
+A request arrives on a pool with no idle workers. Your controller notices and starts a new machine.
+Use
+cursor-agent
+, the CLI that runs self-hosted workers, to start a worker on your machine.
+cursor-agent worker start
+opens a long-lived outbound HTTPS connection to Grok Build's backend, and Grok Build sends agent tool calls over that connection. Grok Build never connects into your network: the outbound connection from your machine to Grok Build is all that's required.
 Forward
 Return
 Inference (LLM) loop
@@ -115,17 +120,17 @@ My Machines.
 Best for personal workflows and one-offs: your devbox, a spare VM, or a machine with state you don't want to recreate. Connect a machine to your account. Multiple agents can run on the same machine. See
 My Machines
 .
-Team Pools.
-Best for teams and enterprises: shared capacity, service account authentication, and centrally managed images. Register machines under a pool name, and Cursor routes each new chat to an available machine in the pool, one agent per machine. Run a controller to scale the pool up and down. See
-Team Pools
+Pools.
+Best for teams and enterprises: shared capacity, service account authentication, and centrally managed images. Register machines under a pool name, and Grok Build routes each new chat to an available machine in the pool, one agent per machine. Run a controller to scale the pool up and down. See
+pools
 .
-To run Team Pool workers on a third-party VM or sandbox, see
+To run pool workers on a third-party VM or sandbox, see
 Integrations
 .
-Environments on Self-Hosted Machines
+Environments on self-hosted machines
 A
 Cloud Agent environment
-is the saved setup a Cursor-hosted agent starts from: repositories, dependencies, secrets, startup commands, and network access. A self-hosted run uses only the environment's repositories. Pool workers that opt in to Secret sync also get team and user secrets. Every other environment setting applies only to Cursor-hosted Cloud Agents, so you set those up on the machine.
+is the saved setup a managed agent starts from: repositories, dependencies, secrets, startup commands, and network access. A self-hosted run uses only the environment's repositories. Pool workers that opt in to Secret sync also get team and user secrets. Every other environment setting applies only to managed Cloud Agents, so you set those up on the machine.
 Repositories.
 What the worker does with the environment's repositories depends on how you run it:
 An
@@ -190,25 +195,34 @@ in the worker directory
 Live workspace
 Start a Linux worker with
 --connect-workspace
-to open an agent's live workspace from the Cursor desktop app: its files and changes, a terminal, and forwarded ports. It works on
+to open an agent's live workspace from the Grok Build desktop app: its files and changes, a terminal, and forwarded ports. It works on
 My Machines
 and
-Team Pools
+pools
 workers.
+Bash
 # My Machines
-agent worker --connect-workspace start
-# Team Pools
-agent worker --pool my-pool --connect-workspace start
+cursor-agent
+worker
+--connect-workspace
+start
+# Pools
+cursor-agent
+worker
+--pool
+my-pool
+--connect-workspace
+start
 Off by default.
-Cursor never turns it on for you. The worker reads the flag at startup, so restart it after you add the flag. To turn it off, restart the worker without the flag.
+Grok Build never turns it on for you. The worker reads the flag at startup, so restart it after you add the flag. To turn it off, restart the worker without the flag.
 Linux only.
 On macOS and Windows, the worker logs
 --connect-workspace requires a Linux worker
 and starts without the live workspace. Those workers behave as they do today.
-Cursor 3.25 or later.
-The worker installs only server builds whose published signature verifies. Older Cursor versions show "Update Cursor to 3.25 or later to open this workspace."
+Grok Build 3.25 or later.
+The worker installs only server builds whose published signature verifies. Older Grok Build versions show "Update Grok Build to 3.25 or later to open this workspace."
 Server download.
-When the desktop app opens one of its agents, the worker downloads the server build for that Cursor version from
+When the desktop app opens one of its agents, the worker downloads the server build for that Grok Build version from
 downloads.cursor.com
 , falling back to
 cursor.blob.core.windows.net
@@ -227,8 +241,10 @@ Cloud Agents dashboard
 settings in the repository also run as that user, including tasks that run
 when the workspace opens. The worker serves only agents it's already running.
 Troubleshoot the live workspace
-The agent's worker isn't connected to Cursor. Start the worker again. The
+Why does the workspace say Worker offline?
+The agent's worker isn't connected to Grok Build. Start the worker again. The
 desktop app reconnects when the worker is back.
+Why is the terminal unavailable?
 The terminal tab says why. "To use the terminal, restart the worker with
 the --connect-workspace flag" means the worker started without the flag.
 "Terminal is only available on Linux workers" means it runs on macOS or
@@ -238,9 +254,11 @@ and look
 for
 cursor-server enabled (--connect-workspace)
 in the startup output.
-Your Cursor version has no signed server build, and the worker refuses
+Why does Grok Build ask me to update to 3.25 or later?
+Your Grok Build version has no signed server build, and the worker refuses
 unsigned builds. Update the desktop app, then open the agent again.
-When a download doesn't match its Cursor signature or carries an invalid
+Why didn't the server download verify?
+When a download doesn't match its Grok Build signature or carries an invalid
 one, the worker installs and runs nothing, and the worker log says why. If
 another agent or worker process on the machine is still running a copy of
 that build, end that session or stop that worker, then retry. A download
@@ -250,9 +268,11 @@ downloads.cursor.com
 and
 cursor.blob.core.windows.net
 .
-Cursor provides no mirror.
+Grok Build provides no mirror.
 Supported deployment patterns
-Run a worker anywhere you can install the Cursor CLI and its dependencies:
+Run a worker anywhere you can install
+cursor-agent
+and its dependencies:
 Personal machines.
 Connect a laptop, devbox, Mac, or remote VM through
 My Machines
@@ -271,59 +291,75 @@ Kubernetes.
 Start from the
 anysphere/k8s-workers
 template. It runs
-agent worker controller --spawn
+cursor-agent worker controller --spawn
 in your cluster and creates one worker Pod per claimed request, or keeps warm Pods with
 --warm-idle
 , without a CRD. See
 Integrations
 .
 Partner hosts and templates.
-Run pool workers on AWS Lambda, Cloudflare, Namespace, Modal, Daytona, E2B, Vercel, Tensorlake, Coder, Superserve, or Render with partner guides, or clone a Cursor reference template for AWS Lambda MicroVMs, Cloudflare Containers, or Kubernetes. See
+Run pool workers on AWS Lambda, Cloudflare, Namespace, Modal, Daytona, E2B, Vercel, Tensorlake, Coder, Superserve, or Render with partner guides, or clone a Grok Build reference template for AWS Lambda MicroVMs, Cloudflare Containers, or Kubernetes. See
 Integrations
 .
 Deployment guides, partner guides, and templates are reference architectures. You own the worker image, infrastructure, secrets, scaling policy, and production validation.
 Cost
 Every runtime option uses the selected model and follows its
 pricing
-. Cursor-managed Cloud Agents include the execution infrastructure. With Self-Hosted Machines, you also pay for and operate your machines, containers, or cluster.
+. Managed Cloud Agents include the execution infrastructure. With Self-Hosted Machines, you also pay for and operate your machines, containers, or cluster.
 Requirements
-Every worker needs the
-Cursor CLI
-and outbound HTTPS access. Install the CLI on each machine:
-curl https://cursor.com/install -fsS | bash
+Every worker needs
+cursor-agent
+and outbound HTTPS access. Install it on each machine:
+Bash
+curl
+https://cursor.com/install
+-fsS
+|
+bash
+On Windows, run
+irm 'https://cursor.com/install?win32=true' | iex
+in PowerShell. The Grok Build TUI installer doesn't install
+cursor-agent
+.
 My Machines
 A personal credential: browser login, or a personal user API key from
-Cursor Dashboard → API Keys
+Grok Dashboard → API Keys
 .
-agent login
+Bash
+cursor-agent
+login
 On a team,
-Allow Personal Machines
+Allow personal machines
 or
-Allow Self-Hosted Machines
+Enable self-hosted machines
 turned on by a team admin in the
 Cloud Agents dashboard
 .
-Allow Personal Machines
+Allow personal machines
 is the team's Remote Control setting. While both are off, Cloud Agents can't run on members' machines. When an admin turns
-Allow Personal Machines
+Allow personal machines
 off, no run, including an
 automation
 run, can use a machine registered with a personal login. Workers registered with a service account aren't affected.
-Team Pools
+Pools
 A
-Cursor Enterprise plan
+Grok Build Enterprise plan
 .
 A
 service account API key
 for worker authentication. Personal logins and other API key types can't start pool workers.
-export CURSOR_API_KEY="<team service-account API key>"
+Bash
+export
+CURSOR_API_KEY
+=
+"<team service-account API key>"
 Self-hosted settings configured by a team admin in the
 Cloud Agents dashboard
 :
-Allow Self-Hosted Machines
+Enable self-hosted machines
 lets users opt in, and
-Require Self-Hosted Machines
-routes every Cloud Agent run to your workers.
+Require self-hosted and personal machines
+keeps every Cloud Agent run on self-hosted or personal machines.
 Computer use
 (optional)
 A macOS worker with a signed-in desktop session. The CLI installs the
@@ -334,19 +370,31 @@ and
 Screen Recording
 in System Settings.
 Or a Linux worker with the desktop packages. The worker creates its own desktop or reuses an existing X11 display:
-sudo apt-get install -y --no-install-recommends \
-dbus-x11 ffmpeg tigervnc-standalone-server \
-x11-utils x11-xserver-utils xdotool xfce4
+Bash
+sudo
+apt-get
+install
+-y
+--no-install-recommends
+\
+dbus-x11
+ffmpeg
+tigervnc-standalone-server
+\
+x11-utils
+x11-xserver-utils
+xdotool
+xfce4
 See
 Computer use and desktop sharing
 for the macOS permission steps and the full Linux setup.
 Next steps
 Choose where Cloud Agents run
-: compare managed Cloud Agents, My Machines, and Team Pools.
+: compare managed Cloud Agents, My Machines, and pools.
 My Machines
 : connect your first worker in a few minutes, then configure personal workers, workspace roots, and local MCP servers.
-Team Pools
-: organize workers into team pools, and
+Pools
+: organize workers into pools, and
 scale worker capacity
 with a controller.
 Integrations
@@ -358,7 +406,6 @@ Computer use
 API reference
 : endpoints for workers, pools, the pending-request queue (list, SSE watch, claim, and release), and worker tokens.
 Self-Hosted Machines
-: short answers for setup, Team Pools, integrations, and troubleshooting.
-Bring Self-Hosted Machines to your enterprise
-Team Pools require an Enterprise plan. Talk to sales about worker fleets, private connectivity, and rollout.
-Contact Sales
+: short answers for setup, pools, integrations, and troubleshooting.
+Last updated:
+November 23, 2026

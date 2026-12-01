@@ -1,5 +1,5 @@
-Advanced API Usage
-Regional Endpoints
+Advanced API usage
+Regional endpoints
 View as Markdown
 Create API key
 Meet grok-4.7
@@ -53,8 +53,8 @@ text
 await
 generateText
 ({
-model: xai.
-responses
+model:
+xai
 (
 'grok-4.7'
 ),
@@ -237,11 +237,11 @@ X search
 , and
 code execution
 still work on the US endpoint, but they are outside the US guarantee and may process data outside the United States. If your requirements cover these features as well, avoid them when calling the US endpoint, or contact
-support@x.ai
+[email protected]
 to discuss your configuration.
 The guarantee also does not cover the network path between your own users or infrastructure and the endpoint.
 A regional endpoint is not, by itself, a comprehensive data-residency guarantee. If you have contractual requirements about where your data is processed or stored, contact
-sales@x.ai
+[email protected]
 before relying on the US endpoint for compliance.
 FAQ
 Does the US endpoint support tools, files, and structured outputs?
@@ -252,9 +252,9 @@ Do prompt caches carry over between endpoints?
 Prompt cache hits are not guaranteed across endpoints. Keep each conversation on one endpoint and set a
 prompt_cache_key
 so its requests are routed together.
-Does Zero Data Retention apply on the US endpoint?
+Does zero data retention apply on the US endpoint?
 Yes.
 Zero Data Retention
 is a team-level setting, so it applies to every request your team makes regardless of the endpoint.
 Last updated:
-November 23, 2026
+November 30, 2026

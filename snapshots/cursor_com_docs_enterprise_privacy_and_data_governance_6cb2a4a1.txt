@@ -1,19 +1,25 @@
-Teams & Enterprise
-Privacy and Data Governance
-For a security review or compliance assessment, you need to know how data flows through Cursor: what leaves your environment, which guarantees apply, and where that data is stored.
+Enterprise
+Privacy and data governance
+View as Markdown
+On the other surface: the Grok Build TUI's guarantee is
+Zero Data Retention
+, enforced at the team level. The
+enterprise overview
+compares the two.
+For a security review or compliance assessment, you need to know how data flows through Grok Build: what leaves your environment, which guarantees apply, and where that data is stored.
 Two data flows
-There are two ways data leaves your local environment when using Cursor:
+There are two ways data leaves your local environment when using Grok Build:
 1. LLM requests
-When you use AI features, we send prompts and code context to language model providers like OpenAI, Anthropic, and Google. If you are using Cursor's custom models (e.g. Composer), your data may also be processed by our inference providers. See our list of
+When you use AI features, Grok Build sends prompts and code context to language model providers like Anthropic and Google. If you are using Grok Build's custom models (e.g. Composer), your data may also be processed by Grok Build's inference providers. See the list of
 sub-processors
 .
 With Privacy Mode enabled
-your code is never used for training by Cursor or other AI model providers.
+your code is never used for training by Grok Build or other AI model providers.
 Privacy Mode is on by default for Enterprise teams. See
 Privacy Overview
 for details.
 2. Cloud Agents
-Cloud Agents are the only feature that requires Cursor to store code. Unlike LLM requests, Cloud Agents need access to your repository over time to make changes.
+Cloud Agents are the only feature that requires Grok Build to store code. Unlike LLM requests, Cloud Agents need access to your repository over time to make changes.
 Architecture:
 Agents run in isolated virtual machines
 Each agent has a dedicated environment
@@ -23,14 +29,14 @@ Encrypted copies of repositories that Cloud Agents work on
 See
 what data is stored, where, and for how long
 .
-Cloud Agents are optional. If your security policy prohibits code storage, don't enable Cloud Agents. You can still use all other Cursor features.
+Cloud Agents are optional. If your security policy prohibits code storage, don't enable Cloud Agents. You can still use all other Grok Build features.
 See
 Cloud Agents
 for details.
 Models with data retention
-Most models run under Cursor's ZDR agreements, so providers don't store inputs or outputs or train on your data (
+Most models run under Grok Build's ZDR agreements, so providers don't store inputs or outputs or train on your data (
 read more
-about our data use policies). A few models require data retention with the provider and fall outside these agreements. For Enterprise customers, Teams with Privacy Mode enabled, and individual customers with Privacy Mode enabled, Cursor requires admin approval before use.
+about Grok Build's data use policies). A few models require data retention with the provider and fall outside these agreements. For Enterprise customers, Teams with Privacy Mode enabled, and individual customers with Privacy Mode enabled, Grok Build requires admin approval before use.
 Claude Fable 5.2
 ,
 Claude Fable 5.1
@@ -41,8 +47,8 @@ dashboard
 . Opting in applies to the whole team. Enterprise admins can still limit which user groups can select the model with
 model access control
 .
-When a Fable request trips one of its security guardrails, Cursor routes that request to Claude Opus automatically so your work continues.
-Privacy Mode enforcement
+When a Fable request trips one of its security guardrails, Grok Build routes that request to Claude Opus automatically so your work continues.
+Privacy mode enforcement
 Turn on Privacy Mode at the team level so every team member gets ZDR guarantees.
 Team-level enforcement:
 Go to your
@@ -58,17 +64,17 @@ for policy details and
 Deployment Patterns
 for MDM configuration.
 Compliance and contracts
-Our
+The Grok Build
 DPA
 includes data protection commitments that follow industry standards, including data minimization, access control, and secure processing.
 All
 sub-processors
 are covered by appropriate data processing agreements.
 Data encryption
-Cursor encrypts data for all infrastructure, including:
+Grok Build encrypts data for all infrastructure, including:
 TLS 1.2+ in transit
 AES-256 at rest
-Enterprise customers can use Customer Managed Encryption Keys (CMEK) to encrypt data stored in Cursor's infrastructure.
+Enterprise customers can use Customer Managed Encryption Keys (CMEK) to encrypt data stored in Grok Build's infrastructure.
 With CMEK enabled:
 Cloud Agent data is encrypted using your customer encryption key
 You control key rotation and access
@@ -108,16 +114,22 @@ US-only data residency incurs a 10% uplift on Model pricing for eligible Models.
 How to enable
 US-only data residency is available to Enterprise customers and is enabled per team. Your account team handles enablement. Plan for up to two weeks from the time the request comes in. Contact your account team to enroll a team.
 FAQ
+Does US-only data residency apply to my whole organization?
 It's enabled per team, so you can scope it to the teams that need it.
+Does it cover Cloud Agents?
 Yes. Inference, processing, and storage for Cloud Agents can be US-only.
+Does it cover Grok Bot?
 Yes. Inference, processing, and storage for Grok Bot can be US-only. Grok Bot computers already run in the US.
+What happens if a user travels outside the US?
 Their requests still route to US-only infrastructure. Expect some added latency, but the US-only guarantee is preserved.
+Can I use any model I want?
 No. Only models marked as eligible in the US Data Residency column on
 Models & Pricing
 are supported. Choosing an unsupported model returns an error while US-only data residency is active, and Auto only selects from eligible models.
-Some functionality depends on external services or on infrastructure Cursor doesn't control, so US data residency can't be provided for it:
+What might leave the region?
+Some functionality depends on external services or on infrastructure Grok Build doesn't control, so US data residency can't be provided for it:
 SSO / authentication
-: Routes through Cursor's identity provider regardless of region.
+: Routes through Grok Build's identity provider regardless of region.
 Bring your own key (BYOK)
 : US data residency is not supported for BYOK.
 Custom models
@@ -132,7 +144,7 @@ Shared links
 : If a link is shared outside a US-only team, US-only residency can't be guaranteed for the recipient.
 Slack- or web-triggered Cloud Agents
 : The region of the issuing command can't be guaranteed.
+Is data residency available outside the US?
 No. Data residency is US-only. To ask about other regions, reach out to your account manager.
-Enterprise privacy and data controls
-Contact our team to learn about data residency, CMEK, Privacy Mode enforcement, and more.
-Contact Sales
+Last updated:
+November 27, 2026

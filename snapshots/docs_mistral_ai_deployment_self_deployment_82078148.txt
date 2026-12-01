@@ -39,8 +39,9 @@ Model lifecycle policy
 Labs
 API reference
 All models
+Clipstral
 Codestral
-Codestral 25.01
+Codestral 24.05
 Codestral Embed
 Codestral Mamba 7B
 DeepSeek V4.1 Flash 1017
