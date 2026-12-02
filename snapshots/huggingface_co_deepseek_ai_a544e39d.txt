@@ -4,21 +4,21 @@ Recent Activity
 GeeeekExplorer
 new
 activity
-21 days ago
+23 days ago
 deepseek-ai/DeepSeek-V4.1-Flash
 :
 Sync the chat template with the 16 October encoding.py, make it load in llama.cpp and transformers.js, and add a response template
 GeeeekExplorer
 new
 activity
-21 days ago
+23 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1017
 :
 Add a response template
 GeeeekExplorer
 new
 activity
-21 days ago
+23 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1017
 :
 Add chat template
@@ -41,14 +41,14 @@ Updated
 Jun 28
 •
 •
-75
+74
 2B
 •
 Updated
 Jun 28
 •
 •
-24
+23
 3B
 •
 Updated
@@ -61,7 +61,7 @@ Jun 28
 Updated
 Jun 28
 •
-976
+978
 •
 49
 DeepSeek-V4
@@ -71,7 +71,7 @@ Updated
 Apr 27
 •
 •
-371
+367
 Text Generation
 •
 291B
@@ -87,7 +87,7 @@ Updated
 Apr 27
 •
 •
-364
+363
 Text Generation
 •
 1.6T
@@ -104,14 +104,14 @@ Updated
 Jun 28
 •
 •
-75
+74
 2B
 •
 Updated
 Jun 28
 •
 •
-24
+23
 3B
 •
 Updated
@@ -124,7 +124,7 @@ Jun 28
 Updated
 Jun 28
 •
-976
+978
 •
 49
 DeepSeek-V4
@@ -134,7 +134,7 @@ Updated
 Apr 27
 •
 •
-371
+367
 Text Generation
 •
 291B
@@ -150,7 +150,7 @@ Updated
 Apr 27
 •
 •
-364
+363
 Text Generation
 •
 1.6T
@@ -171,7 +171,7 @@ Chat With Janus 1.3B
 A unified multimodal understanding and generation model.
 Chat with DeepSeek-VL2-small
 🌍
-Chat with images using AI for answers and visual tasks
+Chat with AI using text and images
 JanusFlow 1.3B
 🏃
 Huggingface space for JanusFlow-1.3B
@@ -185,7 +185,7 @@ Image-Text-to-Text
 763B
 •
 Updated
-21 days ago
+23 days ago
 •
 •
 •
@@ -207,7 +207,7 @@ Sep 1
 •
 •
 •
-973
+900
 Text Generation
 •
 1.7T
@@ -217,7 +217,7 @@ Aug 13
 •
 •
 •
-928
+877
 Text Generation
 •
 304B
@@ -235,7 +235,7 @@ Updated
 Jul 4
 •
 •
-307
+283
 Text Generation
 •
 1.7T
@@ -244,13 +244,13 @@ Updated
 Jul 4
 •
 •
-564
+544
 2B
 •
 Updated
 Jun 28
 •
-405
+589
 •
 14
 2B
@@ -258,7 +258,7 @@ Jun 28
 Updated
 Jun 28
 •
-343
+547
 •
 4
 2B
@@ -266,7 +266,7 @@ Jun 28
 Updated
 Jun 28
 •
-462
+669
 •
 3
 View 106
@@ -281,7 +281,7 @@ Apr 30, 2025
 325
 •
 •
-48
+47
 Viewer
 •
 Updated

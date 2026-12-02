@@ -1,7 +1,7 @@
 One platform for everyone who builds, funds, secures, and buys AI
 Give every team the models they want and the controls they need.
 Developers and engineering
-600+ models, one API
+700+ models, one API
 OpenAI-compatible API
 Provider and model fallbacks
 Task-based model routing
@@ -26,16 +26,16 @@ Our DPA, or yours
 SLA and named engineer
 Built for enterprise scale
 Monthly tokens
-800
+1000
 T+
 Global users
-10
+15
 M+
 Providers
-80
+100
 +
 Models
-600
+700
 +
 The right model for every task, within your rules
 Integrate once. Build with the latest models on day 0

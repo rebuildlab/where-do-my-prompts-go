@@ -1,6 +1,7 @@
 Terms
 AI Models
 AI Systems
+Marking and Detection
 Terms
 Welcome to Mistral AI!
 We know that your privacy is important, and we're committed to protecting it. This Privacy Policy explains, in a clear and simple way, how we collect, use, and protect your personal data when you use our generative AI Mistral AI Products such as Vibe or Mistral AI Studio (the "

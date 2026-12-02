@@ -74,6 +74,20 @@ Quick review
 Allow members to use quick review models. Enabled by default; can be disabled and re-enabled.
 Teams & Enterprise
 Quick Review
+Browser tab
+Restrict which sites members can open in the Browser tab and Preview tab:
+Any site
+, or
+Only these sites
+with any combination of Devin Previews,
+localhost
+, and an allowlist of up to 500 domains. Enterprise accounts default to
+Only these sites
+with Devin Previews and
+localhost
+.
+Enterprise
+In-app browser
 Permissions & security
 Setting
 What it controls

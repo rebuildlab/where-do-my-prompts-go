@@ -1,4 +1,9 @@
 Back to changelog
+Release
+December 6, 2024
+â¢
+1 minute read
+The latest GitHub and GitHub Copilot SOC reports are now available
 We are pleased to announce that our most recent SOC reports (1, 2, and 3) are available now and include
 GitHub Enterprise Cloud
 for github.com with all new regions like the
@@ -9,56 +14,46 @@ Copilot Business and Enterprise
 GitHub Enterprise Trust Center
 for our customers.
 This represents a significant milestone for GitHub and our customers for multiple reasons:
-– Copilot Business and Enterprise are now gaining coverage of control operating effectiveness over the period represented by a Type II report (as opposed to the point-in-time reports represented by the previous Type I reports issued Spring 2024)
-– Coverage for Enterprises hosted in either dotcom or the newly launched EU region.
-– Future regions launched for GitHub Enterprise Cloud will also be compliant.
-These efforts and the culminating SOC 2 Type II reports represent GitHub’s ongoing commitment to provide secure products to our customers, which continues to provide developers the assurance to build software better, together.
+â Copilot Business and Enterprise are now gaining coverage of control operating effectiveness over the period represented by a Type II report (as opposed to the point-in-time reports represented by the previous Type I reports issued Spring 2024)
+â Coverage for Enterprises hosted in either dotcom or the newly launched EU region.
+â Future regions launched for GitHub Enterprise Cloud will also be compliant.
+These efforts and the culminating SOC 2 Type II reports represent GitHubâs ongoing commitment to provide secure products to our customers, which continues to provide developers the assurance to build software better, together.
 Looking forward, bridge letters will be coming mid-January 2025 for the gap period representing October through December 2024. Additionally, the next round of SOC reports covering October 1, 2024 to March 31, 2025 will be available to customers in June 2025.
 Related Posts
-Nov.19
-Improvement
-S3 audit log streaming with OpenID Connect expands to GHE.com
-enterprise management tools
-platform governance
-Oct.20
+DEC.1
+Release
+Upcoming GitHub platform limits protect the customer experience
+Platform Governance
+Enterprise Management Tools
+OCT.20
 Improvement
 Bulk migrate branch protections to rulesets for a repository
-platform governance
-Oct.13
-Improvement
-GitHub App improvements for least privilege and management
-enterprise management tools
-platform governance
-Oct.13
-Improvement
-Audit GitHub Code Quality finding dismissals and reopenings
-application security
-platform governance
-Oct.12
-Release
-Push attribution for commits in limited public preview
-application security
-platform governance
-Oct.07
-Release
-Local sandboxing for GitHub Copilot now generally available
-application security
-copilot
-platform governance
-Sep.29
+Platform Governance
+SEP.29
 Release
 Bring business context with external custom properties
-platform governance
-Sep.15
-Release
-GitHub Copilot suggests custom properties definitions
-copilot
-platform governance
-Sep.09
+Platform Governance
+AUG.25
 Improvement
-Block pull requests with exposed secrets from merging
-application security
-platform governance
-Subscribe to our developer newsletter
-Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.
-Back to top
+Rule insights dashboard generally available
+Platform Governance
+AUG.25
+Improvement
+Push rules in rulesets now support path exceptions
+Platform Governance
+AUG.12
+Improvement
+Rule insights for organizations in public preview
+Platform Governance
+AUG.11
+Release
+Automatically migrate branch protection rules to repository rulesets
+Platform Governance
+JUL.7
+Release
+Restrict who can dismiss reviews in rulesets
+Platform Governance
+MAY.7
+Improvement
+Repository rulesets: User bypass and branch renaming
+Platform Governance

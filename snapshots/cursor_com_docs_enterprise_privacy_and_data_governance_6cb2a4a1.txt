@@ -48,6 +48,20 @@ dashboard
 model access control
 .
 When a Fable request trips one of its security guardrails, Grok Build routes that request to Claude Opus automatically so your work continues.
+Voice chat
+Voice chat
+runs on Grok Voice with SpaceXAI as an authorized subprocessor under Grok Build's zero data retention (ZDR) agreement. See the
+subprocessor list
+and
+Data Processing Addendum (DPA)
+for subprocessor coverage and contractual commitments.
+Team admins control availability with the
+Enable voice chat
+setting in
+Team Settings
+, separate from the text model allowlist under
+model access control
+. Voice chat is automatically unavailable when an organization uses a custom LLM Gateway, enforces Private Inference, or restricts access to first-party models only.
 Privacy mode enforcement
 Turn on Privacy Mode at the team level so every team member gets ZDR guarantees.
 Team-level enforcement:
@@ -147,4 +161,4 @@ Slack- or web-triggered Cloud Agents
 Is data residency available outside the US?
 No. Data residency is US-only. To ask about other regions, reach out to your account manager.
 Last updated:
-November 27, 2026
+December 1, 2026

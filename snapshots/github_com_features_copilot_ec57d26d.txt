@@ -40,6 +40,9 @@ Explore available models
 Add cloud or local models
 Connect supported cloud model providers with your own API key, or run models locally with Ollama and Foundry Local.
 Connect your models
+GitHub Copilot benchmarks
+Compare models in GitHub Copilot’s agent harness, or compare harnesses using the same model across established agentic benchmarks.
+Compare models and harnesses
 Start with your repository
 Use code, pull requests, issues, and search results to give Copilot context for the task.
 Use repository context

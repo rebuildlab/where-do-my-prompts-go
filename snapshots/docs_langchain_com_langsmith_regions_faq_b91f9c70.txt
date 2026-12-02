@@ -38,7 +38,7 @@ cloud architecture reference
 for details.
 How can I see my organization’s region?
 Open the LangSmith UI, and check the hostname in your browser’s address bar. Each region has its own hostname:
-Region
+LangSmith region
 GCP US
 GCP EU
 GCP APAC

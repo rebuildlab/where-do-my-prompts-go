@@ -13,7 +13,7 @@ HIPAA readiness
 Enterprise Frontier Safeguards (EFS ZDR)
 . The
 feature eligibility table
-lists which API features Legacy ZDR and HIPAA readiness cover. For Anthropic’s standard retention policies outside these arrangements, see the
+lists which API features each arrangement covers. For Anthropic’s standard retention policies outside these arrangements, see the
 commercial data retention policy
 and the
 consumer data retention policy
@@ -287,9 +287,17 @@ Save
 Verify
 Requests to Covered Models from this workspace now succeed. Workspaces without an override continue to follow the organization default.
 Feature eligibility
-The following tables list which Claude API features are eligible for Legacy ZDR and HIPAA readiness arrangements. They split the features as the
+The following tables list which Claude API features are eligible for Legacy ZDR,
+Enterprise Frontier Safeguards ZDR (EFS ZDR)
+, and HIPAA readiness arrangements. They split the features as the
 Features overview
-does.
+does. For EFS ZDR, the tables cover
+api.anthropic.com
+only. Under EFS ZDR, “not stored” means not stored by Anthropic:
+Sealed Safety Data
+goes to your own storage. EFS ZDR applies once your setup takes effect. See
+How long changes take
+.
 Each eligibility column uses three values:
 Yes:
 The feature is fully eligible under the arrangement. For Legacy ZDR, “Yes” also assumes you are using a model that does not require 30-day data retention;
@@ -302,15 +310,11 @@ Your prompts and Claude’s outputs are not stored, but a bounded technical arti
 How Anthropic approaches data retention
 for the commitments that govern these features.
 No:
-The feature is not eligible. Under HIPAA readiness, the API blocks requests that include a “No” feature and returns a
+The feature is not eligible. These rules apply unless the Details column says otherwise:
+Under HIPAA readiness, the API blocks requests that include the feature and returns a
 400
-error, unless the feature’s Details column says otherwise. Under Legacy ZDR, the API does
-not
-block these features; using one is a choice to step outside your Legacy ZDR arrangement for that specific data, and the feature’s own documented retention policy applies. However, in a workspace with
-Anthropic Human Review
-off, such as any workspace on
-Enterprise Frontier Safeguards
-, the Batch API refuses new batches. Anthropic’s Claude Managed Agents service doesn’t run sessions there either. Features marked “No” for Legacy ZDR are typically stateful (they store jobs, files, or container state), which is why they cannot be zero-retention.
+error.
+Under Legacy ZDR and EFS ZDR, don’t rely on the API to block the feature. Any data that the feature handles falls outside your arrangement and follows the feature’s documented retention policy.
 ZDR eligibility is not the same as coverage under your BAA. For example, the web fetch tool is marked “Yes” for ZDR and “No” for HIPAA, and the
 HIPAA Implementation Guide
 marks it as not covered. A ZDR arrangement doesn’t block such a feature, so a request that succeeds isn’t proof of coverage. Before you send PHI through a feature, check the guide, not only these tables, for what your BAA covers.
@@ -324,7 +328,7 @@ Managed Agents features
 .
 Feature
 Endpoint
-Legacy ZDR eligible
+ZDR eligible (Legacy and EFS)
 HIPAA eligible
 Details
 Advisor tool
@@ -352,6 +356,9 @@ No
 29-day retention; async storage required.
 Learn more
 about Batch processing (ZDR)
+Under EFS ZDR or with Anthropic Human Review off, the Batch API refuses new batches.
+Learn more
+about Batch processing (EFS ZDR)
 Browser use tool
 /v1/messages
 with
@@ -476,6 +483,9 @@ strict: true
 on tools), which uses the same grammar pipeline.
 Learn more
 about Structured outputs (ZDR)
+Under EFS ZDR, a customer-managed key turns off structured outputs with Covered Models.
+Learn more
+about Structured outputs (EFS ZDR)
 PHI must not be included in JSON schema definitions; see PHI handling guidelines.
 Learn more
 about Structured outputs (HIPAA)
@@ -518,7 +528,24 @@ web_fetch
 tool
 Yes
 No
-Fetched web content returned in the API response. Dynamic filtering for web fetch is not eligible for ZDR or HIPAA. Website publishers might retain request data (such as fetched URLs and request metadata) according to their own policies.
+web_fetch_20260209
+and later versions are not eligible for Legacy ZDR or EFS ZDR by default because they use dynamic filtering. To turn off dynamic filtering, set
+"allowed_callers": ["direct"]
+on the tool. Fetched web content returned in the API response. Website publishers might retain request data (such as fetched URLs and request metadata) according to their own policies.
+Learn more
+about Web fetch tool (ZDR)
+
+Part of Web fetch tool:
+Dynamic filtering
+/v1/messages
+with
+web_fetch_20260209
+or later
+No
+No
+Relies on code execution.
+Learn more
+about Dynamic filtering (ZDR)
 Web search tool
 /v1/messages
 with
@@ -526,11 +553,28 @@ web_search
 tool
 Yes
 Yes
-Real-time web search results returned in the API response. Dynamic filtering for web search is not eligible for ZDR or HIPAA.
+web_search_20260209
+and later versions are not eligible for Legacy ZDR, EFS ZDR, or HIPAA readiness by default because they use dynamic filtering. To turn off dynamic filtering, set
+"allowed_callers": ["direct"]
+on the tool. Real-time web search results returned in the API response.
+Learn more
+about Web search tool (ZDR)
+
+Part of Web search tool:
+Dynamic filtering
+/v1/messages
+with
+web_search_20260209
+or later
+No
+No
+Relies on code execution.
+Learn more
+about Dynamic filtering (ZDR)
 Messages API features
 Feature
 Endpoint
-Legacy ZDR eligible
+ZDR eligible (Legacy and EFS)
 HIPAA eligible
 Details
 Bash tool
@@ -579,6 +623,14 @@ No
 A thread’s contents (the conversation, system prompt, and tools) are held in memory, encrypted under a server-managed key, never written to durable storage, and deleted no more than 1 hour after the thread’s last use. Using this feature does not affect your use of other ZDR eligible features.
 Learn more
 about Message threads (ZDR)
+Under Legacy ZDR and EFS ZDR, the API blocks some requests that include
+thread
+and returns a
+400
+thread_unsupported_request
+error. Send the full conversation without
+thread
+instead.
 Messages API
 /v1/messages
 Yes
@@ -595,7 +647,7 @@ Client-side tool run in your environment.
 Managed Agents features
 Feature
 Endpoint
-Legacy ZDR eligible
+ZDR eligible (Legacy and EFS)
 HIPAA eligible
 Details
 Claude Managed Agents
@@ -604,14 +656,17 @@ Claude Managed Agents
 /v1/environments
 No
 No
-Not eligible for ZDR, except for self-hosted Managed Agents. Sessions are stateful resources; transcripts persist until you delete them.
+Not eligible for ZDR, except for self-hosted Managed Agents under Legacy ZDR. Sessions are stateful resources; transcripts persist until you delete them.
 Learn more
 about Claude Managed Agents (ZDR)
+Under EFS ZDR or with Anthropic Human Review off, Anthropic’s Claude Managed Agents service doesn’t run sessions.
+Learn more
+about Claude Managed Agents (EFS ZDR)
 Not eligible for HIPAA. Applies to all Managed Agents sub-features.
 Other features
 Feature
 Endpoint
-Legacy ZDR eligible
+ZDR eligible (Legacy and EFS)
 HIPAA eligible
 Details
 1M token context window
@@ -639,11 +694,9 @@ feature eligibility table
 legend for what “Yes (qualified)” means and
 How Anthropic approaches data retention
 for the commitments that govern these features.
-Nothing blocks the request. But in a workspace with
-Anthropic Human Review
-off, such as any workspace on
-Enterprise Frontier Safeguards
-, the Batch API refuses new batches. Anthropic’s Claude Managed Agents service doesn’t run sessions there either. Features marked “No” for Legacy ZDR are fundamentally stateful: the Batch API stores your jobs, the Files API stores your files, and code execution runs in persistent containers. Data for these features is retained according to the feature’s documented policy. Using them is a choice to step outside your Legacy ZDR arrangement for that specific data.
+Nothing blocks the request unless the
+feature eligibility table
+says otherwise. Features marked “No” for Legacy ZDR are fundamentally stateful: the Batch API stores your jobs, the Files API stores your files, and code execution runs in persistent containers. Data for these features is retained according to the feature’s documented policy. Using them is a choice to step outside your Legacy ZDR arrangement for that specific data.
 Contact your Anthropic account representative to discuss deletion options for non-ZDR features.
 ZDR prevents customer data from being stored at rest after the API response is returned. HIPAA readiness involves a broader set of privacy and security safeguards that protect PHI throughout its lifecycle, including encryption, access controls, and audit logging. Under HIPAA readiness, data can be retained with these safeguards in place rather than requiring immediate deletion. The two arrangements cover different feature sets; see the
 feature eligibility table

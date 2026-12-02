@@ -11,6 +11,42 @@ Distributed training
 Reserve from 8 to 4,000+ GPUs without rethinking your architecture. Our InfiniBand interconnect keeps gradient synchronization fast and communication overhead low — so your training runs finish faster, not just bigger.
 Inference & serving
 Go from trained model to production endpoint without switching providers. Low-latency networking, Kubernetes-native deployment, and flexible ingress configuration make it easy to serve at scale — and scale back down when traffic drops.
+Flexible pricing models
+All three options are fully self-serve. Choose based on your budget, capacity requirements and commitment level.
+On-Demand
+Standard hourly rate
+Commitment
+None—pay hourly, terminate anytime
+Best for
+Starting with on-demand for flexibility
+Capacity
+Based on real-time availability
+Scale
+Up to 256 GPUs
+Create now
+Reserved
+Lower hourly rate
+Commitment
+Up to 6 months, pay upfront
+Best for
+Guaranteed access with better economics
+Capacity
+Locked in for your duration
+Scale
+Up to 4,000+ GPUs
+Reserve capacity
+Preemptible
+Half the on-demand rate
+Commitment
+None. Billed sub-hourly; nodes can be reclaimed with 5 minutes’ notice
+Best for
+Work that can checkpoint or retry: training runs, evals, sweeps, batch inference
+Capacity
+Added to your cluster from spare capacity; refills toward your target
+Scale
+In multiples of 8 GPUs
+Add preemptible compute
+Learn more
 Everything you need to train at scale
 Managed infrastructure with built-in observability, orchestration flexibility, and research-grade performance.
 Sustained performance
@@ -60,42 +96,72 @@ WEKA excels at high IOPS workloads
 With strong metadata performance. It scored 826.86 on IO500 and delivers sub 200 microsecond latency. Heavy small file operations and metadata intensive tasks like checkpoint discovery across hundreds of training ranks.
 VAST simplifies operations
 VAST's disaggregated architecture separates compute from storage for straightforward capacity expansion and a unified namespace. Built for enterprise environments where operational simplicity and broad feature coverage matter most.
-Flexible pricing models
-All three options are fully self-serve. Choose based on your budget, capacity requirements and commitment level.
-On-Demand
-Standard hourly rate
-Commitment
-None—pay hourly, terminate anytime
-Best for
-Starting with on-demand for flexibility
-Capacity
-Based on real-time availability
-Scale
-Up to 256 GPUs
-Create now
-Reserved
-Lower hourly rate
-Commitment
-Up to 6 months, pay upfront
-Best for
-Guaranteed access with better economics
-Capacity
-Locked in for your duration
-Scale
-Up to 4,000+ GPUs
-Reserve capacity
+On-demand hourly rates and reserved capacity
+All prices are per GPU per hour.
+Hardware
 Preemptible
-Half the on-demand rate
-Commitment
-None. Billed sub-hourly; nodes can be reclaimed with 5 minutes’ notice
-Best for
-Work that can checkpoint or retry: training runs, evals, sweeps, batch inference
-Capacity
-Added to your cluster from spare capacity; refills toward your target
-Scale
-In multiples of 8 GPUs
-Add preemptible compute
-Learn more
+ON-Demand
+Reserved
+Pay as you go
+Pay as you go
+3-30 days
+31-90 days
+91+ days
+NVIDIA
+HGX H100
+$2.00
+Checking…
+$3.99
+Checking…
+$3.69
+$3.45
+Request Capacity
+NVIDIA
+HGX H200
+$3.00
+Checking…
+$5.99
+Checking…
+$4.99
+$4.15
+Request Capacity
+NVIDIA
+HGX B200
+$4.65
+Checking…
+$9.29
+Checking…
+$8.69
+$7.99
+Request Capacity
+NVIDIA
+HGX B300
+$5.75
+Checking…
+$11.49
+Checking…
+$10.59
+$9.89
+Request Capacity
+NVIDIA
+GB200 NVL72
+—
+Checking…
+—
+Checking…
+Request Capacity
+NVIDIA
+GB300 NVL72
+—
+Checking…
+—
+Checking…
+Request Capacity
+Capacity is checked live and refreshes every minute.
+Need more GPU capacity?
+Reserve a dedicated cluster for 3–90 days, or talk to our team about GB200 and GB300 NVL72, larger clusters and longer terms.
+Contact Us
+Sign In
 Browse other NVIDIA GPUs
 Self-serve GPUs with transparent billing.
 H100

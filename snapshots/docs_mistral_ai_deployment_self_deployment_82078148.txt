@@ -27,6 +27,7 @@ Text Embeddings
 Code Embeddings
 Prompting
 Sampling
+Output marking
 Optimize cost and latency
 Batch Processing
 Prompt caching
