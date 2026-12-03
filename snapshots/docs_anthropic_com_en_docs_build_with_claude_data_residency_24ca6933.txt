@@ -188,7 +188,7 @@ To change these settings in the Claude Console:
 Go to the
 Data residency
 page (
-platform.claude.com/settings/data-residency
+platform.claude.com/data-controls/residency
 ). If the
 Data controls
 page opens instead, find its

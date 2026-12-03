@@ -214,7 +214,9 @@ Roles
 Each user has one organization role, which applies across the organization. On Enterprise plans, each user also has one workspace role in every workspace they belong to. Manage both in
 Settings
 >
-Roles
+Organization
+>
+Roles (RBAC)
 . For more information, see
 Role-based access control
 .
@@ -224,7 +226,10 @@ organization-level permissions
 and your workspace membership. Organization roles are distinct from
 workspace roles
 (an Enterprise feature), and apply across all workspaces in the organization.
-Each organization role affects workspace membership as follows:
+On Enterprise plans,
+custom organization roles
+grant selected organization permissions without granting workspace membership or resource access. Assign workspace roles separately.
+Built-in organization roles affect workspace membership as follows:
 The role of
 Organization Admin
 grants a user full access to manage all organization configuration, users, billing, and workspaces.
@@ -376,7 +381,11 @@ can create, edit, and delete most resources, but cannot delete runs, change work
 Workspace Viewer
 has read-only access to all resources within the workspace.
 Organization Admins
-can also create and edit custom roles with specific permissions for different resources.
+and
+Organization Operators
+can create custom workspace roles. They can also create custom organization roles for organization-level operations. See
+Custom roles
+.
 To give a team a role in several workspaces at once, create a
 user group
 .

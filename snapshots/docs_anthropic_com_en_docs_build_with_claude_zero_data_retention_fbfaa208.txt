@@ -198,7 +198,7 @@ Open your organization’s HIPAA settings
 In the Claude Console, go to the
 Data privacy
 page (
-platform.claude.com/settings/data-privacy
+platform.claude.com/data-controls/privacy
 ). Organization admins with the HIPAA management permission see a
 HIPAA compliance
 card there. If the address opens a different page, the card is on that page. If that page has a dropdown menu at the top and you don’t see the card, select
@@ -274,7 +274,7 @@ Open the workspace’s data retention settings
 In the Claude Console, go to the
 Data retention
 page (
-platform.claude.com/settings/privacy
+platform.claude.com/data-controls/retention
 ) and select the workspace from the dropdown menu at the top of the page.
 2
 Turn on 30-day data retention
@@ -715,7 +715,7 @@ No. HIPAA readiness is enforced at the organization level and automatically bloc
 Eligible organizations can enable HIPAA readiness directly in the Claude Console: an organization admin reviews and executes Anthropic’s standard BAA on the
 Data privacy
 page (
-platform.claude.com/settings/data-privacy
+platform.claude.com/data-controls/privacy
 ). If you can’t open that page or find the option, ask an organization admin to enable HIPAA readiness for you. For the steps, see
 Getting started with HIPAA readiness
 . If your organization

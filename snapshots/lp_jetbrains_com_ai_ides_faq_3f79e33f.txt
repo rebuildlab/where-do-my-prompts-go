@@ -8,7 +8,7 @@ is not
 an AI service of its own: it is a workspace for running coding agents. Agents come either from your existing local installations or from the
 agent registry
 . Depending on the agent and your setup, you can use JetBrains AI, a third-party provider account, or the agent's own authorization flow.
-Watch a two-minute demo of Air in IDEs:
+Watch a short demo of Air in IDEs:
 Why use Air in IDEs
 Air in IDEs works with the agents, subscriptions, and IDE setup you already have:
 Agents you already have installed
@@ -160,6 +160,6 @@ Manage agent sessions
 â track running sessions and return to previous ones.
 Review and commit changes
 â review changes with code notes, generate commit messages, and resolve merge conflicts with an agent.
-18 November 2026
+02 December 2026
 Troubleshooting
 Quickstart guide

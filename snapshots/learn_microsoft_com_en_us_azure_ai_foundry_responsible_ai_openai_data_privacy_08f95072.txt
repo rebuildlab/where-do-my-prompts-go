@@ -115,6 +115,11 @@ Stored completions (preview)
 Stored completions stores input-output pairs from the customer's deployed Azure OpenAI models such as GPT-4o through the chat completions API and displays the pairs in the
 Foundry portal
 . This allows customers to build datasets with their production data, which can then be used for evaluating or fine-tuning models (as permitted in applicable Product Terms).
+Note
+GPT Realtime API for speech and audio
+doesn't store any input audio data. The input data is used for inference and immediately discarded after processing. See also the section on
+Preventing abuse
+.
 Encryption of content stored by the Responses API
 For direct Responses API calls that persist message history and related content, the service manages the storage used for that content. The Responses API doesn't currently support bring-your-own-data storage for this service-managed state. This storage differs from storage configurations available through Foundry Agent Service.
 Content that the Responses API stores in Azure Cosmos DB or Azure Blob Storage is encrypted at rest. When customer-managed key encryption is configured for the resource and applies to that content, the service uses the resource's customer-managed encryption-key data-encryption key to encrypt it. When the Responses API loads the content from storage, it uses the corresponding data-encryption key to decrypt it. By default, persisted customer data is protected using Microsoft-managed keys.
