@@ -149,7 +149,7 @@
     "file": "cohere_com_data_usage_policy_1a44d6db.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "bda32803e60160297d10293225bcfc70b90cd4a067428ee21e1021dd67ec8486",
+    "sha256": "9df9ed38414ead09c496b144c4b42e876911586aff86b99b3503db0e7a1a61cb",
     "vendors": [
       "cohere"
     ]
@@ -167,7 +167,7 @@
     "file": "cohere_com_security_f89a53ab.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "a91602f76d6c76f61ae5095902579f907272f1ad3db46995f90c5a072346f69e",
+    "sha256": "d850676f2a3bd35bb396cadaa9345d6a4efdbd28304a970a14678e3eb386e6c5",
     "vendors": [
       "cohere"
     ]
@@ -623,7 +623,7 @@
     "file": "help_mistral_ai_en_articles_347638_do_you_have_soc_2_or_iso_27001_certification_ffa1613e.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "ba58fa487bbfeebb020c9643b1d349a58e6dabb1d51d9f44746f4dca9d5c82a3",
+    "sha256": "6c3a342989df4089abb9e64e499742f34bc07bf7d7e873e01a27e1dc8e4eb2dd",
     "vendors": [
       "mistral"
     ]
@@ -632,7 +632,7 @@
     "file": "huggingface_co_deepseek_ai_a544e39d.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "d079de1b2793717b0f4f661b484c2df8d54f0f65792b62329e3b5291f98f615e",
+    "sha256": "a6d918e110f82204483f749ae680ce0bab92c3114aec3c9e743ab2e324c802ff",
     "vendors": [
       "deepseek"
     ]
@@ -641,7 +641,7 @@
     "file": "huggingface_co_xai_org_grok_2_4ebd8248.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "0c161458b03fa7278c38fac733c776349e0bdb79cf4268791842f7bd0cd0561e",
+    "sha256": "45d7cb7a88ab250821f26cd95d2ab6478b0c45ed1fe3f2be48e3a112b509576c",
     "vendors": [
       "xai"
     ]
@@ -659,7 +659,7 @@
     "file": "langfuse_com_security_89b00596.txt",
     "last_checked": "2026-12-05",
     "last_error": null,
-    "sha256": "2b3aa5c61d19284c9fc0b3e320f4941108f6915d32105466ef6c2c307de55f64",
+    "sha256": "bbc4dfd3796377a469cbf1827076ba7364c7ff6acf333142fc99eb82ddfc8d1b",
     "vendors": [
       "langfuse"
     ]
@@ -905,7 +905,7 @@
     "last_checked": "2026-12-05",
     "last_error": null,
     "method": "rendered",
-    "sha256": "88f5a9f6915048d0a4897ef16e5797c9a1188797b85187c10502bc59b3e84474",
+    "sha256": "ad08d3df7e98d7691abbe136bb8eff20134b69164ca0ea6ad6d308304272e053",
     "vendors": []
   },
   "https://trustcenter.cohere.com/subprocessors": {
