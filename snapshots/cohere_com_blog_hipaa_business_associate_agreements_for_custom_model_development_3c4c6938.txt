@@ -1,5 +1,5 @@
 Nov 13, 2025
-2 minutes read
+3 minute read
 HIPAA Business Associate agreements for custom model development
 We are pleased to offer a HIPAA-compliant Business Associate agreement (BAA) to enable customers across the healthcare industry to work with us to develop secure custom models that meet their specific business needs.
 Blog
@@ -11,6 +11,40 @@ Share
 AI isn’t a shortcut.
 It’s how business gets ahead.
 Contact sales
+For healthcare providers, insurers, and technology partners, compliance is not just a legal requirement, it’s a cornerstone of trust and reliability. That’s why we at Cohere are pleased to offer a HIPAA-compliant Business Associate agreement (BAA) to enable customers across the healthcare industry to work with us to develop secure custom models that meet their specific business needs.
+What is HIPAA?
+The
+Health Insurance Portability and Accountability Act (HIPAA)
+sets federal standards in the United States for protecting personal health information (PHI). It applies to covered entities like insurance companies, doctors, and clinics who directly collect and handle PHI to provide healthcare services to individual patients or clients. It also applies to “Business Associates,” like technology providers, that need to use or disclose PHI in order to perform services on behalf of HIPAA-regulated entities.
+Steps to setting up a BAA with Cohere for custom model development
+Contact your dedicated Account Executive or
+support@cohere.com
+to discuss your use case.
+After a review of the use case, HIPAA-related compliance checks, and an agreement on commercial matters, Cohere will provide a BAA that covers the custom model development process and the transmission of HIPAA-regulated data to Cohere for the purpose of developing a custom model on your behalf.
+Once the custom model is developed, it is deployed in your own private deployment environment.
+Benefits of LLM customization with Cohere
+Robust security measures
+: Our infrastructure is designed with
+multiple layers of security
+, including encryption, access controls, and regular audits
+Data protection
+: We implement strict protocols to ensure that PHI is handled, stored, and transmitted securely
+Compliance monitoring
+: Continuous monitoring and updates ensure ongoing adherence to HIPAA regulations
+Learn more about Cohere’s
+customization offerings
+.
+Other Cohere offerings for HIPAA-regulated entities
+Private deployments:
+All private deployments without customization, including private deployments of North and Cohere models, are suitable for HIPAA-regulated entities. No BAA is required with Cohere as Cohere does not use or receive PHI (or any other customer data) for this type of deployment.
+Managed cloud LLM/AI platforms:
+Cohere’s models hosted or accessed through cloud AI platforms (e.g., Amazon Bedrock, Amazon SageMaker, Microsoft Azure, and OCI Generative AI Service) are suitable for HIPAA-regulated entities. Customers must request to enter into a BAA with the cloud service provider and would be subject to the provider's own internal review and checks. For more information, we recommend reaching out directly to the third-party providers of interest. No BAA is required with Cohere as Cohere does not use or receive PHI (or any other customer data) for this type of deployment.
+At this time, Cohere does not offer a BAA for Cohere-hosted products and applications, such as Cohere's SaaS platform, so these offerings are not suitable for HIPAA-regulated entities.
+Conclusion
+Cohere’s offerings for HIPAA-regulated entities reflect our continued commitment to meeting high standards of data security and supporting healthcare organizations in their mission to deliver innovative, data-driven solutions while safeguarding privacy.
+To explore our full approach to secure AI, governance, and enterprise readiness, visit our
+Trust Center
+.
 Blog
 Written By
 Cohere Team
@@ -21,16 +55,17 @@ AI isn’t a shortcut.
 It’s how business gets ahead.
 Contact sales
 Read this next
+Research
+The Cohere effect: researchers shape AI's understanding of humanity
+Dec 04, 2026
+4 min read
+Enterprise AI
+Secure AI
+Sovereign AI
+Sovereign AI in Germany
+Dec 04, 2026
+8 min read
 Enterprise AI
 What is an agent harness and why does it matter?
 Nov 30, 2026
 7 min read
-Enterprise AI
-AI readiness assessment: Is your enterprise prepared?
-Nov 23, 2026
-10 min read
-Enterprise AI
-Company News
-Crunchbase in North: Private market signals for growth-stage companies
-Nov 17, 2026
-2 min read

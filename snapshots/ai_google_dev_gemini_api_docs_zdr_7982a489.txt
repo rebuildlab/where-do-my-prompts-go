@@ -89,11 +89,26 @@ expire_time
 . To achieve an
 absolute zero-data footprint, do not utilize the cached_
 content feature.
-Implicit In-Memory Caching
-: By default, Gemini models cache data
-in-memory to reduce latency and cost for developers. This data is strictly
-in RAM (not at-rest), isolated at the project level, and has a 24-hour TTL.
-This does not violate zero data retention.
+Implicit caching
+: By default, Gemini models cache prompt prefixes to
+reduce latency and cost (see
+Context caching
+):
+Gemini 3 and earlier models
+: Cached data stays strictly in RAM (not at
+rest), is scoped to your project, and has a 24-hour TTL.
+This does not
+violate zero data retention.
+Gemini 4 models
+: To increase cache hit rates, evicted prefixes may be
+stored at rest in durable storage (SSD) for up to 12 hours. This derived
+cache data uses Google default encryption, is scoped to your project
+(never served to another project), and is never used to train models on
+Paid Services.
+Projects with an approved zero data retention exception
+are opted out of durable storage
+and remain on in-memory (RAM-only)
+caching.
 What's next
 Learn about
 Gen AI Prohibited Use

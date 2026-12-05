@@ -45,6 +45,22 @@ Capacity
 Added to your cluster from spare capacity; refills toward your target
 Scale
 In multiples of 8 GPUs
+Scale
+In multiples of 8 GPUs
+Add preemptible compute
+Learn more
+Preemptible
+Half the on-demand rate
+Commitment
+None. Billed sub-hourly; nodes can be reclaimed with 5 minutes’ notice
+Best for
+Work that can checkpoint or retry: training runs, evals, sweeps, batch inference
+Capacity
+Added to your cluster from spare capacity; refills toward your target
+Scale
+In multiples of 8 GPUs
+Scale
+In multiples of 8 GPUs
 Add preemptible compute
 Learn more
 Everything you need to train at scale
