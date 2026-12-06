@@ -39,7 +39,7 @@ most widely adopted open-source LLM engineering platform
 50,000+
 companies
 , with
-38,240
+38,269
 GitHub stars
 ,
 65M+
