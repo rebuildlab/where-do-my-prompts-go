@@ -2556,7 +2556,6 @@ Model
 Type
 Capabilities
 Cohere-parse-v5
-Preview
 image-to-text
 -
 Input:
@@ -2592,7 +2591,6 @@ No
 Response formats:
 Markdown
 Cohere-rerank-v5-pro
-Preview
 text classification (rerank)
 -
 Input:
@@ -2636,7 +2634,6 @@ No
 Response formats:
 JSON
 Cohere-rerank-v5-fast
-Preview
 text classification (rerank)
 -
 Input:
@@ -2838,7 +2835,6 @@ Yes
 Response formats:
 Text, JSON
 Cohere-Embed-V5-Fast
-Preview
 embeddings
 -
 Input:
@@ -2868,7 +2864,6 @@ zh-cn
 , and
 ar
 Cohere-Embed-V5-Pro
-Preview
 embeddings
 -
 Input:

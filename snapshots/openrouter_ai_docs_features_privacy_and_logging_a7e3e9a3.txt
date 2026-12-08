@@ -12,7 +12,19 @@ This is also available as an account-wide setting in
 your privacy settings
 .
 Data Retention & Logging
-Providers also have their own data retention policies, often for compliance reasons. OpenRouter does not have routing rules that change based on data retention policies of providers, but the retention policies as reflected in each provider’s terms are shown below. Any user of OpenRouter can ignore providers that don’t meet their own data retention requirements.
+Providers also have their own data retention policies, often for compliance reasons. You can enforce
+Zero Data Retention (ZDR)
+routing in your
+privacy settings
+, in
+guardrails
+, or per request with
+provider.zdr: true
+. Whether ZDR-enforced traffic also allows Safety Retention endpoints is configured in your privacy settings and guardrails (and inherited by
+provider.zdr: true
+), and you can ignore individual providers via
+provider routing
+. The default retention policies as reflected in each provider’s terms are shown below.
 The table uses three data policy tiers.
 Zero retention
 (ZDR) means no routine storage after processing.

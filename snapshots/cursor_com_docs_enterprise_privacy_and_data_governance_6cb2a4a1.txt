@@ -3,9 +3,7 @@ Privacy and data governance
 View as Markdown
 On the other surface: the Grok Build TUI's guarantee is
 Zero Data Retention
-, enforced at the team level. The
-enterprise overview
-compares the two.
+, enforced at the team level, so no prompts, code, or responses persist at the inference layer. In the Agents Window, Privacy Mode is a team setting, on by default for Enterprise, that routes requests under zero-data-retention agreements with model providers. Neither covers requests sent with your own API keys.
 For a security review or compliance assessment, you need to know how data flows through Grok Build: what leaves your environment, which guarantees apply, and where that data is stored.
 Two data flows
 There are two ways data leaves your local environment when using Grok Build:
@@ -161,4 +159,4 @@ Slack- or web-triggered Cloud Agents
 Is data residency available outside the US?
 No. Data residency is US-only. To ask about other regions, reach out to your account manager.
 Last updated:
-December 1, 2026
+December 3, 2026
