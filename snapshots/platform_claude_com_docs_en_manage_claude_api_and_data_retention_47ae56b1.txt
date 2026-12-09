@@ -134,6 +134,11 @@ Third-party integrations:
 Data processed by external tools or services connected to your application.
 Claude Code:
 Claude Code is not covered under HIPAA readiness.
+Enterprise Frontier Safeguards
+(EFS):
+EFS is not a
+HIPAA-eligible service
+and is not covered under your Business Associate Agreement (BAA). Do not send protected health information (PHI) to a workspace that uses EFS.
 Beta features:
 Features in beta are generally not covered under the BAA unless explicitly listed as eligible in the
 feature eligibility table

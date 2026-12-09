@@ -21,6 +21,11 @@ Arize AI Achieves ISO/IEC 27001 Certification
 Arize AI Achieves Payment Card Industry Data Security Standard 4.0 Certification
 Arize AI Announces SOC 2 Type II Certification
 Arize AI: Support for EU Data Residency
+Legal documents
+Data Processing Agreement
+Download PDF
+SaaS Services Agreement
+Download PDF
 Security Periodic Table
 Security features at Arize start at a structural level and are deeply embedded throughout the platform. The Arize Security Periodic Table showcases the company’s rigorous operational approach to achieving audibility, prevention, and preparedness.
 See how we use industry-leading practices to implement comprehensive security to protect your company and customer data, and remain confident in our ability to protect your information.

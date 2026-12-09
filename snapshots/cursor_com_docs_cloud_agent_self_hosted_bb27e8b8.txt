@@ -369,6 +369,7 @@ Accessibility
 and
 Screen Recording
 in System Settings.
+Or an x64 Windows worker, started from PowerShell in a signed-in desktop session. The CLI installs the same helper app on first start, and there are no permissions to grant.
 Or a Linux worker with the desktop packages. The worker creates its own desktop or reuses an existing X11 display:
 Bash
 sudo
@@ -387,7 +388,9 @@ xdotool
 xfce4
 See
 Computer use and desktop sharing
-for the macOS permission steps and the full Linux setup.
+for the macOS permission steps, the
+Windows setup and requirements
+, and the full Linux setup.
 Next steps
 Choose where Cloud Agents run
 : compare managed Cloud Agents, My Machines, and pools.
@@ -408,4 +411,4 @@ API reference
 Self-Hosted Machines
 : short answers for setup, pools, integrations, and troubleshooting.
 Last updated:
-November 23, 2026
+December 5, 2026

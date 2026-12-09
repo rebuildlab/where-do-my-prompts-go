@@ -1,5 +1,11 @@
 About GitHub Enterprise Cloud with data residency
 With GitHub Enterprise Cloud, you can have more control over your data without needing to host your own platform.
+View as Markdown
+(opens in new tab)
+Open page in another tab
+Ask Copilot
+(opens in new tab)
+Open directly in Copilot Chat
 In this article
 By default, GitHub stores data for GitHub.com in the USA. When you adopt GitHub Enterprise Cloud with data residency, you can choose where your company's code and data are stored. Your enterprise will be hosted on a dedicated subdomain of GHE.com.
 Data residency makes it easy to separate open source and enterprise work, and helps you meet specific data residency compliance requirements.

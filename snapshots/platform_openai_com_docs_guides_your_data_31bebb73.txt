@@ -243,9 +243,9 @@ None
 Yes
 No
 /v1/chat/completions
-Audio outputs application state is stored for 1 hour to enable
+OpenAI stores audio output as application state for up to 24 hours. You can reuse the audio ID in
 multi-turn conversations
-.
+for 1 hour after generation.
 When Zero Data Retention is enabled for an organization, the
 store
 parameter will always be treated as

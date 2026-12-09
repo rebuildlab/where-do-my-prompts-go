@@ -1,5 +1,11 @@
 Hosting of models for GitHub Copilot
 Learn how different AI models are hosted for GitHub Copilot.
+View as Markdown
+(opens in new tab)
+Open page in another tab
+Ask Copilot
+(opens in new tab)
+Open directly in Copilot Chat
 In this article
 GitHub Copilot can use a variety of AI models. This article explains how these models are hosted and served.
 OpenAI models

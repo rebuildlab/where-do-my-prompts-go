@@ -1,5 +1,11 @@
 About GitHub Copilot on GitHub Enterprise Server
 Most Copilot features require a presence on GitHub Enterprise Cloud, but some features are available on GitHub Enterprise Server.
+View as Markdown
+(opens in new tab)
+Open page in another tab
+Ask Copilot
+(opens in new tab)
+Open directly in Copilot Chat
 In this article
 If your enterprise is primarily hosted on GitHub Enterprise Server, you must take extra steps for your developers to use GitHub Copilot.
 GitHub Copilot is available on GitHub's cloud-hosted platforms: GitHub.com and GHE.com.

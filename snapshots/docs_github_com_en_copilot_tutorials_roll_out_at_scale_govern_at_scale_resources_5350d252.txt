@@ -1,5 +1,11 @@
 Resources for getting approval of GitHub Copilot
 Get ready to adopt Copilot by sending resources to legal and security teams in your company.
+View as Markdown
+(opens in new tab)
+Open page in another tab
+Ask Copilot
+(opens in new tab)
+Open directly in Copilot Chat
 In this article
 Up next
 Choosing your enterprise's plan for GitHub Copilot
