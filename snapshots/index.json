@@ -1,7 +1,7 @@
 {
   "https://ai.google.dev/gemini-api/docs/zdr": {
     "file": "ai_google_dev_gemini_api_docs_zdr_7982a489.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "method": "rendered",
     "sha256": "be3820fde606984769b15038eca0ff44279241973543f4238a46ce8adc0d96a0",
@@ -11,7 +11,7 @@
   },
   "https://ai.google.dev/gemini-api/terms": {
     "file": "ai_google_dev_gemini_api_terms_11700bdb.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "method": "rendered",
     "sha256": "44d294b275cdf70d5e39a1e3f0847f9af6b08693484b1570645a30de41b6eb23",
@@ -21,7 +21,7 @@
   },
   "https://api-docs.deepseek.com/guides/kv_cache": {
     "file": "api_docs_deepseek_com_guides_kv_cache_b8361014.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fe8d0fca5e69c250438650c22b0751659194d8cd965584db51d618a2e881860f",
     "vendors": [
@@ -30,7 +30,7 @@
   },
   "https://arize.com/docs/phoenix/self-hosting": {
     "file": "arize_com_docs_phoenix_self_hosting_656fd4c6.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "4db563415cf6ac6aeaaea1d73220610c65862d3e8a55880f6c77ba8ab1a2033a",
     "vendors": [
@@ -39,7 +39,7 @@
   },
   "https://arize.com/pricing/": {
     "file": "arize_com_pricing_66dab6e2.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d76b34a2218142df3b1f9120ceaab5f1b046e24ac3e01d5d1f0b2a2ec1d7fe4f",
     "vendors": [
@@ -48,7 +48,7 @@
   },
   "https://arize.com/privacy-policy/": {
     "file": "arize_com_privacy_policy_305199dc.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "8163c5929dd1e344def9e3669a9d74b4d88959e3496631e0586ba72bb353b723",
     "vendors": [
@@ -57,7 +57,7 @@
   },
   "https://arize.com/trust-center/": {
     "file": "arize_com_trust_center_9768e540.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "16331feaf32692e732ae64159e438671b807e79006942a27affb6d3e214ba759",
     "vendors": [
@@ -66,7 +66,7 @@
   },
   "https://assets.ctfassets.net/8aevphvgewt8/9rRh60u9m8AJGCKPHSnkI/f665de2992d6aa66bab425d19a559dd1/TPL-202510-GitHubDataProtectionAgreement.pdf": {
     "file": "assets_ctfassets_net_8aevphvgewt8_9rrh60u9m8ajgckphsnki_f665de2992d6aa66bab425d1_98c44479.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "265b40a6f4461c4c0611a3a89adeff6e4bb252391c315fce1bd5629a325a52ca",
     "vendors": [
@@ -75,7 +75,7 @@
   },
   "https://aws.amazon.com/bedrock/faqs/": {
     "file": "aws_amazon_com_bedrock_faqs_f536e07b.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "e5c4571a51c0944e85a464bd8892c74ed53767b619c1b1ac77d35bec00be47f6",
     "vendors": [
@@ -84,7 +84,7 @@
   },
   "https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html": {
     "file": "cdn_deepseek_com_policies_en_us_deepseek_open_platform_terms_of_service_html_537bbfde.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f48bd9185b43027d5f5842710767dcd1c1423d0eafaf624cccc58d5cf5f90885",
     "vendors": [
@@ -93,7 +93,7 @@
   },
   "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html": {
     "file": "cdn_deepseek_com_policies_en_us_deepseek_privacy_policy_html_6591ef74.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cf2faa3a9f3d4612cd2b241872382438f1032b2cf42dfa3731251e0dcbf3c435",
     "vendors": [
@@ -102,7 +102,7 @@
   },
   "https://cdn.deepseek.com/policies/en-US/model-algorithm-disclosure.html": {
     "file": "cdn_deepseek_com_policies_en_us_model_algorithm_disclosure_html_165698a5.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "638425c7db26e92a7231b081de3a9f8a1c279e7eaf18bfef4036bb0118bc9e03",
     "vendors": [
@@ -111,7 +111,7 @@
   },
   "https://cloud.google.com/blog/topics/hybrid-cloud/gemini-is-now-available-anywhere": {
     "file": "cloud_google_com_blog_topics_hybrid_cloud_gemini_is_now_available_anywhere_443e856c.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "81ceee107a1e78024266349119c65504fbb9b4b3eb5a45c0bbb94910e057ea14",
     "vendors": [
@@ -120,7 +120,7 @@
   },
   "https://code.claude.com/docs/en/data-usage": {
     "file": "code_claude_com_docs_en_data_usage_2ed824c5.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "6b97c4959be7b92ad7723a3912a0695661b46e53a210ce7cbacce8ce80c99df6",
     "vendors": [
@@ -129,7 +129,7 @@
   },
   "https://code.claude.com/docs/en/self-hosted-environments": {
     "file": "code_claude_com_docs_en_self_hosted_environments_cf76048a.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "8d2f8cdabb45e89e3b4bd720ab1118c1ca8a4a8292ffbdda62c0663774b19f0d",
     "vendors": [
@@ -138,7 +138,7 @@
   },
   "https://cohere.com/blog/hipaa-business-associate-agreements-for-custom-model-development": {
     "file": "cohere_com_blog_hipaa_business_associate_agreements_for_custom_model_development_3c4c6938.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cdb4050fc4846ff6506ee925f828eb7ed92f63f3941b44ce4ec2227308cb6cda",
     "vendors": [
@@ -147,7 +147,7 @@
   },
   "https://cohere.com/data-usage-policy": {
     "file": "cohere_com_data_usage_policy_1a44d6db.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "7e377f388f836a5613e8c5a596eab763e013df1b07ce6cf3c09039989306ce62",
     "vendors": [
@@ -156,7 +156,7 @@
   },
   "https://cohere.com/privacy": {
     "file": "cohere_com_privacy_5b30cd55.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "67e25ad8040d3be33572a4ab141ad8148e5390746b4c4fe7d9f4e5159169a178",
     "vendors": [
@@ -165,7 +165,7 @@
   },
   "https://cohere.com/security": {
     "file": "cohere_com_security_f89a53ab.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f93c795cc3ee7c5b42d2258cf0de3fd8e9ac09a888f4578b2c599df1332f224b",
     "vendors": [
@@ -174,7 +174,7 @@
   },
   "https://console.groq.com/docs/legal/customer-business-associate-addendum": {
     "file": "console_groq_com_docs_legal_customer_business_associate_addendum_34bb7754.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "7638b489376077e7854e8197b8669e19896f2d63fddbe8f71716598ef46b0829",
     "vendors": [
@@ -183,7 +183,7 @@
   },
   "https://console.groq.com/docs/legal/customer-data-processing-addendum": {
     "file": "console_groq_com_docs_legal_customer_data_processing_addendum_8e18dc52.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fef1afb2ac1cc4b50c66220bb53ef9c6e325b4fc3d2fcf7c03adc65d26b5f4fa",
     "vendors": [
@@ -192,7 +192,7 @@
   },
   "https://console.groq.com/docs/legal/services-agreement": {
     "file": "console_groq_com_docs_legal_services_agreement_27d36aaf.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "1596f5e52ab593e23e647345027b9d59d77efc3014c57b66a3148cd103e6a41e",
     "vendors": [
@@ -201,7 +201,7 @@
   },
   "https://console.groq.com/docs/your-data": {
     "file": "console_groq_com_docs_your_data_371f4297.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "8168f88ca83aa29a8f08ee3ab42defac07a552ea2d845d19116ebedb063595a4",
     "vendors": [
@@ -210,7 +210,7 @@
   },
   "https://cursor.com/data-use": {
     "file": "cursor_com_data_use_01bf409f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "e95ae21fe52168d589bceac3deb95ddeb7d7dca23447c12a4b275fb510a19a02",
     "vendors": [
@@ -219,34 +219,34 @@
   },
   "https://cursor.com/docs/cloud-agent/self-hosted": {
     "file": "cursor_com_docs_cloud_agent_self_hosted_bb27e8b8.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "feb4b0b76ef8ca3527c081114077f20de8cfc6564109f7cfc52076b788bdc528",
+    "sha256": "315b2be94ab279e8dff292a95d16ed88cd4df4a2d230a84c3709e5cfa0a51b7b",
     "vendors": [
       "cursor"
     ]
   },
   "https://cursor.com/docs/enterprise/baa": {
     "file": "cursor_com_docs_enterprise_baa_aff0be55.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "60df450263fea6de2d2ae409b39205fe084efd85b282cec3c94194db60a26038",
+    "sha256": "00327cf22f9f571657f0a3bf25373988ad58d6c4066062b7222b84137e6897eb",
     "vendors": [
       "cursor"
     ]
   },
   "https://cursor.com/docs/enterprise/privacy-and-data-governance": {
     "file": "cursor_com_docs_enterprise_privacy_and_data_governance_6cb2a4a1.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "332db98288f592b4a613364ef717f85cf6c223beca38ad30e3f5f702f38d72e5",
+    "sha256": "e8417f43e9f14c706c32abc0afaece541420723c78d5a34da1e8d70c01e756af",
     "vendors": [
       "cursor"
     ]
   },
   "https://cursor.com/security": {
     "file": "cursor_com_security_ab8a998f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "1c7dbd4c8806732bd57a645065a4f96b75ea533b357e7ff34f7fc3eefb1c2f8e",
     "vendors": [
@@ -255,7 +255,7 @@
   },
   "https://developers.google.com/terms": {
     "file": "developers_google_com_terms_e0804db7.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d87438cb0227cbb24d56ca3f646f9d16428ef15c4e5e937215f92e6dc40cdcb3",
     "vendors": [
@@ -264,16 +264,16 @@
   },
   "https://developers.openai.com/codex/cli/reference": {
     "file": "developers_openai_com_codex_cli_reference_ebe826bc.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "a6cac3be1a508c364749de749e35f3916b998d8f0a5871b181626009d888f8c7",
+    "sha256": "2cf1e034bd3c1d1af33c153817de5deb527a78e0e3277ab6d9cff6e29780cc8d",
     "vendors": [
       "openai-codex"
     ]
   },
   "https://developers.openai.com/codex/enterprise": {
     "file": "developers_openai_com_codex_enterprise_dc57d8da.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "4dce86f9e789e2a080a5df07870fc790e14ba0b705e3f537c365bcf73ca5de3a",
     "vendors": [
@@ -282,7 +282,7 @@
   },
   "https://developers.openai.com/codex/pricing": {
     "file": "developers_openai_com_codex_pricing_91566121.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "142a8c552670153316b286203e5ce2eab033d294e66c40f6b0aae5347838e7db",
     "vendors": [
@@ -291,7 +291,7 @@
   },
   "https://devin.ai/blog/self-hosted-deployment-maintenance-mode": {
     "file": "devin_ai_blog_self_hosted_deployment_maintenance_mode_08759fe9.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "38614e31679817aab5b477e86d2d608304087f590588b139688d8286b5a2efb6",
     "vendors": [
@@ -300,7 +300,7 @@
   },
   "https://devin.ai/blog/windsurf-wave-10-ux-enterprise": {
     "file": "devin_ai_blog_windsurf_wave_10_ux_enterprise_134ff5d0.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cf03967ef05b7f3f48e007e30bd0308a581837e1f44e35f46885b7bda8953765",
     "vendors": [
@@ -309,7 +309,7 @@
   },
   "https://devin.ai/windsurf/msa": {
     "file": "devin_ai_windsurf_msa_1898d338.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "3a68b0d9500449a3b01c05a320573ab708337b9144ffbd92d38639dd74dc94ac",
     "vendors": [
@@ -318,7 +318,7 @@
   },
   "https://docs.anthropic.com/en/docs/build-with-claude/data-residency": {
     "file": "docs_anthropic_com_en_docs_build_with_claude_data_residency_24ca6933.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fc98324d946001c1a57f316945bbc307adddfa2a81276f6cf120742448e2e53d",
     "vendors": [
@@ -328,16 +328,16 @@
   },
   "https://docs.anthropic.com/en/docs/build-with-claude/zero-data-retention": {
     "file": "docs_anthropic_com_en_docs_build_with_claude_zero_data_retention_fbfaa208.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "f19c95ea8455d682798cfb3b350863f6aa67477b7c898b9cf919d560594b97d1",
+    "sha256": "e636410702a22d71e9986d31fac076bc7fd972da0cd3d66d880f8f6b7b70f16c",
     "vendors": [
       "anthropic-api"
     ]
   },
   "https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html": {
     "file": "docs_aws_amazon_com_bedrock_latest_userguide_abuse_detection_html_f67aed20.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "92986adae1493d9dfa49d68c43276e193ee82edaf55576a3ff369f23c3dec634",
     "vendors": [
@@ -346,7 +346,7 @@
   },
   "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html": {
     "file": "docs_aws_amazon_com_bedrock_latest_userguide_what_is_bedrock_html_f43337c9.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "562c5387d67e6e9d3bbb9eefd65d692a6ee50bbd07b7b8ea6d7395dbfebf6bba",
     "vendors": [
@@ -355,7 +355,7 @@
   },
   "https://docs.devin.ai/desktop/controls": {
     "file": "docs_devin_ai_desktop_controls_534dff9b.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "824b6f16802fd6ddb3ef9461238887fdeec20815c846cc4b9e9cc5fb7c037436",
     "vendors": [
@@ -364,7 +364,7 @@
   },
   "https://docs.fireworks.ai/accounts/data-residency": {
     "file": "docs_fireworks_ai_accounts_data_residency_1134fe79.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "0ba6871aa04f7e2e0f1076fb349bfbf5fdc82d63349e14e1481efc12c224fce3",
     "vendors": [
@@ -373,7 +373,7 @@
   },
   "https://docs.fireworks.ai/ecosystem/integrations/byoc/overview": {
     "file": "docs_fireworks_ai_ecosystem_integrations_byoc_overview_fcd1f8e4.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "de2b4f0a650a41034be36bdf8fa1b8bd6394791f45d589a728676bf2cc42e6d5",
     "vendors": [
@@ -382,7 +382,7 @@
   },
   "https://docs.fireworks.ai/faq/enterprise/compliance/certifications": {
     "file": "docs_fireworks_ai_faq_enterprise_compliance_certifications_1c02fd98.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "1c716967b84589ff36d46ecd8047960e5447518e17a25aa9a5b2c9a44d87ed02",
     "vendors": [
@@ -391,7 +391,7 @@
   },
   "https://docs.fireworks.ai/guides/security_compliance/data_handling": {
     "file": "docs_fireworks_ai_guides_security_compliance_data_handling_c95939fb.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "63ddc7e2e4cb9ff5235e98b5c48d0e3aadf14141f38825f8dcf759948b4ce632",
     "vendors": [
@@ -400,7 +400,7 @@
   },
   "https://docs.github.com/en/copilot/reference/ai-models/model-hosting": {
     "file": "docs_github_com_en_copilot_reference_ai_models_model_hosting_f2c245aa.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "8ad36c8ad4e29f28da08b25ab09e1ed9ea7a9eb03801bba94639aa6d79707beb",
     "vendors": [
@@ -409,14 +409,14 @@
   },
   "https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/govern-at-scale/resources-for-approval": {
     "file": "docs_github_com_en_copilot_tutorials_roll_out_at_scale_govern_at_scale_resources_5350d252.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "836a0bb12224f5efbb0988f1e17ecc1b3ab0b21e66f4249b432bae06e9a5f6c5",
     "vendors": []
   },
   "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency": {
     "file": "docs_github_com_en_enterprise_cloud_latest_admin_data_residency_about_github_ent_68c25729.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "ef2123048648f6e5f919f6df25c79988ee8e9e0daff4cc870cb4e1ffedb13967",
     "vendors": [
@@ -425,7 +425,7 @@
   },
   "https://docs.github.com/en/enterprise-server@3.22/copilot/copilot-on-ghes/about-copilot-on-ghes": {
     "file": "docs_github_com_en_enterprise_server_3_22_copilot_copilot_on_ghes_about_copilot__4e2a1dd0.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d2379124dfafb2d44129fd31d48f1c31d5f8f7fdc0d64d7d81bf7e575d3a5841",
     "vendors": [
@@ -434,7 +434,7 @@
   },
   "https://docs.helicone.ai/faq/compliance": {
     "file": "docs_helicone_ai_faq_compliance_53a8b153.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "de1472764c05b6a927c79a31e35b5d76db433a12c16de63730c55571e18ab889",
     "vendors": [
@@ -443,7 +443,7 @@
   },
   "https://docs.helicone.ai/getting-started/self-host/overview": {
     "file": "docs_helicone_ai_getting_started_self_host_overview_c5223511.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "045a2c9a26313e6db3e2a519f1f6b4ca260247b1b6ad36c83a8ad599ef2331f5",
     "vendors": [
@@ -452,7 +452,7 @@
   },
   "https://docs.helicone.ai/references/data-autonomy": {
     "file": "docs_helicone_ai_references_data_autonomy_05a74b36.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "28b6d62a1b8bb35763a3aec58428d0b1ed24ecca4548be910926cd9fe4f55544",
     "vendors": [
@@ -461,7 +461,7 @@
   },
   "https://docs.langchain.com/langsmith/cloud": {
     "file": "docs_langchain_com_langsmith_cloud_cec61318.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fd2ef3c789c986a726541c2df9da4a031cda0c678f80dff7aea5cbcb580d4fb8",
     "vendors": [
@@ -470,7 +470,7 @@
   },
   "https://docs.langchain.com/langsmith/regions-faq": {
     "file": "docs_langchain_com_langsmith_regions_faq_b91f9c70.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "276b3f533f51097bced6ee2954d51a3bb5e9610ceb1f81eb7eff052e1ca020f9",
     "vendors": [
@@ -479,16 +479,16 @@
   },
   "https://docs.langchain.com/langsmith/self-hosted": {
     "file": "docs_langchain_com_langsmith_self_hosted_59b90cde.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "c27751ac1ee5f0459ecc8d31074d6f2af9182964080c4407d87945bbdb925bc7",
+    "sha256": "2abc22380b73ee872ba0033b815fdf8778573c94b655c569d5e49433cb4d120f",
     "vendors": [
       "langsmith"
     ]
   },
   "https://docs.mistral.ai/deployment/self-deployment": {
     "file": "docs_mistral_ai_deployment_self_deployment_82078148.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "8f13948836988649652c3a2acc5c5b25a09e9f03bf7f312beaa4e0c8a445ec42",
     "vendors": [
@@ -497,7 +497,7 @@
   },
   "https://docs.ollama.com/cloud": {
     "file": "docs_ollama_com_cloud_8ca47722.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "6abe51da0995044cb3eedb797ea098d6aa446d5a072f958035ec64b9f7c42f91",
     "vendors": [
@@ -506,7 +506,7 @@
   },
   "https://docs.smith.langchain.com/administration/concepts": {
     "file": "docs_smith_langchain_com_administration_concepts_3b41c82f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f4aabdd08576d964747d0e11e77005a1a9e7e896a086f8e42692dad94e045d59",
     "vendors": [
@@ -515,7 +515,7 @@
   },
   "https://docs.together.ai/docs/zero-data-retention": {
     "file": "docs_together_ai_docs_zero_data_retention_27e724e1.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "6c941e37a77b6101c76fdfd522ae0e666667027bb046ebb75daf570d6b0e2eac",
     "vendors": [
@@ -524,7 +524,7 @@
   },
   "https://docs.windsurf.com/windsurf/security": {
     "file": "docs_windsurf_com_windsurf_security_a6231a2f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "3c3e3816d1c0c9e89d6b185767e748612859b5b15b1c5fd19a3a50bd76002548",
     "vendors": [
@@ -533,25 +533,25 @@
   },
   "https://docs.x.ai/console/faq/security": {
     "file": "docs_x_ai_console_faq_security_9e7f01be.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "b54767986682c8ce7964a8bf4fd82b1dc3e2bf54f092e137ed957bf321edaff9",
+    "sha256": "7b8664c22b57ca8dcbe58e39f70263051d3a12ec32b4b653a2b28bf65101f805",
     "vendors": [
       "xai"
     ]
   },
   "https://docs.x.ai/docs/key-information/regions": {
     "file": "docs_x_ai_docs_key_information_regions_eb5faf67.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "4c85e009470875d9ab8a5d3757bce097bd861e3c8d1b263b6ae917ea1f9b4046",
+    "sha256": "d6d924e44c09bc475c1d869a04343ab125c1d83feb2543bdabfbcdb51aeabd10",
     "vendors": [
       "xai"
     ]
   },
   "https://fireworks.ai/privacy-policy": {
     "file": "fireworks_ai_privacy_policy_24cba4dd.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "3038f0e487dca69580bbc913abee5a401de9704d58d601f25e9fb8c729869b77",
     "vendors": [
@@ -560,14 +560,14 @@
   },
   "https://fireworks.ai/security/bulletins/october-2026-security-incident": {
     "file": "fireworks_ai_security_bulletins_october_2026_security_incident_56aecd74.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "10e92a4276d6eb5058993b38f1a91c6ecd21280422141df8b205dedbf6faf571",
+    "sha256": "eac9b0ed541902946dd8721398bc97e6f0ab7f86d36b62958e03ec499c00f436",
     "vendors": []
   },
   "https://github.blog/changelog/2024-12-06-the-latest-github-and-github-copilot-soc-reports-are-now-available/": {
     "file": "github_blog_changelog_2024_12_06_the_latest_github_and_github_copilot_soc_report_b0fff6b4.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "94b7c139544a6159a5285a45721b656e83e2921a93937ee86f0a464f909c987f",
     "vendors": [
@@ -576,7 +576,7 @@
   },
   "https://github.com/features/copilot": {
     "file": "github_com_features_copilot_ec57d26d.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d4b6fa8f0a5b00ecee141a68f5a5a710d884973f39515ec3a93a139f6aab3c7c",
     "vendors": [
@@ -585,7 +585,7 @@
   },
   "https://groq.com/security": {
     "file": "groq_com_security_e7aafd4a.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f156e22b288068405945bca4a413460d4f0aa6b3d4fb9d6cf23a6131ac1a6550",
     "vendors": [
@@ -594,34 +594,34 @@
   },
   "https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr": {
     "file": "help_mistral_ai_en_articles_347612_can_i_activate_zero_data_retention_zdr_1a3e324e.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "109ee5ea5c932565c4366768c57fe8bdf57726126f396655933d072f778a0923",
+    "sha256": "d24c8a7b99ba44f4ac34cef64a174c50c6c9847a93d5d22945a50d5936b20e53",
     "vendors": [
       "mistral"
     ]
   },
   "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models": {
     "file": "help_mistral_ai_en_articles_347617_do_you_use_my_user_data_to_train_your_artific_13048cf7.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "35c64c20896cf7aac3a746217c056380bf8966c40537d6848fb200c5e98b2a87",
+    "sha256": "aa245c44c2cc7594f9b42924ac92e41bebd853555ec103a1540c061e64be271d",
     "vendors": [
       "mistral"
     ]
   },
   "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data": {
     "file": "help_mistral_ai_en_articles_347629_where_do_you_store_my_data_or_my_organization_2f805101.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "1d0bfd12c866545513493ac746df5ad7886df7f87f833dbf949f96523c71617b",
+    "sha256": "28dc2691a0491bed54edd81e8c0211e1721f116ab6e6307a63096191053715d6",
     "vendors": [
       "mistral"
     ]
   },
   "https://help.mistral.ai/en/articles/347638-do-you-have-soc-2-or-iso-27001-certification": {
     "file": "help_mistral_ai_en_articles_347638_do_you_have_soc_2_or_iso_27001_certification_ffa1613e.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "6c3a342989df4089abb9e64e499742f34bc07bf7d7e873e01a27e1dc8e4eb2dd",
     "vendors": [
@@ -630,25 +630,25 @@
   },
   "https://huggingface.co/deepseek-ai": {
     "file": "huggingface_co_deepseek_ai_a544e39d.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "d998bfa0718d2ef98ba8bd89f6fdd25b56f9239f6e133ee50065114ee2658ecc",
+    "sha256": "ba184fb0d5f43889cca6d4aa8114acfa14f6081ed3500ac7e7a2f68162a8031a",
     "vendors": [
       "deepseek"
     ]
   },
   "https://huggingface.co/xai-org/grok-2": {
     "file": "huggingface_co_xai_org_grok_2_4ebd8248.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "af24c61304c73d6a96badc9e1db9590633b1fd0a9c26dd560465230417e5748f",
+    "sha256": "e7b5225cb3c3bdbcf9107a6f4258b74a9a5c13ef7240fb4492331ee5107e12e1",
     "vendors": [
       "xai"
     ]
   },
   "https://langfuse.com/docs/data-retention": {
     "file": "langfuse_com_docs_data_retention_be5e9d24.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "3a9292bec592bc1700e44ae5fa84076901100bd3fcd6584a3abd9beae2f13682",
     "vendors": [
@@ -657,16 +657,16 @@
   },
   "https://langfuse.com/security": {
     "file": "langfuse_com_security_89b00596.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "8084a45b374a8a1ce6e696e8e4a9ec048dab4e04ce5447546b7492dcb75d5147",
+    "sha256": "050c76c2aea69c7406c8b0a43a69185d012f0b709c821838478350e97c949943",
     "vendors": [
       "langfuse"
     ]
   },
   "https://langfuse.com/security/data-regions": {
     "file": "langfuse_com_security_data_regions_eb737ac9.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f97f3b6ebf3bbd3e6b45b604399fbf205909ee0c4b4574528653541edf446bb1",
     "vendors": [
@@ -675,7 +675,7 @@
   },
   "https://langfuse.com/security/hipaa": {
     "file": "langfuse_com_security_hipaa_6189f807.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "30e260531d5efef3f47e07f6a536199f5771cd76a811ca80fca0114e5b0c8243",
     "vendors": [
@@ -684,7 +684,7 @@
   },
   "https://langfuse.com/security/privacy-faq": {
     "file": "langfuse_com_security_privacy_faq_c139a89f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "7be31436ad6473b73ca534a2f293b3cf8c696d1ebfe7657ef3844da04d668c43",
     "vendors": [
@@ -693,7 +693,7 @@
   },
   "https://langfuse.com/self-hosting": {
     "file": "langfuse_com_self_hosting_487a2dc4.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "f9edb937c07b99c4325f89b234b322b2085d021af9819313ab0c1e2b4d468c19",
     "vendors": [
@@ -702,7 +702,7 @@
   },
   "https://learn.chatgpt.com/docs/hipaa-configuration": {
     "file": "learn_chatgpt_com_docs_hipaa_configuration_1fe7d55e.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "b350c69b2a1fe3de6dea3a47ca5339a6e7fbb4364e74e3fcc36eb0f742cd2ed8",
     "vendors": [
@@ -711,7 +711,7 @@
   },
   "https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy": {
     "file": "learn_microsoft_com_en_us_azure_ai_foundry_responsible_ai_openai_data_privacy_08f95072.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cf9de420e4c1b1a690e3b1c59437f234db8bbb52bf926b56b6092059a180f1b6",
     "vendors": [
@@ -720,7 +720,7 @@
   },
   "https://learn.microsoft.com/en-us/azure/compliance/offerings/cloud-services-in-audit-scope": {
     "file": "learn_microsoft_com_en_us_azure_compliance_offerings_cloud_services_in_audit_sco_ac9518f3.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "c9c8b4c120bc9278d073de5de8490698305dc560df6c09cd8f9c83066e0b8f25",
     "vendors": [
@@ -729,7 +729,7 @@
   },
   "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us": {
     "file": "learn_microsoft_com_en_us_azure_compliance_offerings_offering_hipaa_us_1b36b146.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fe05e37fdec5caee57019cd4a6e0967163a4a62f028b10f2ac88ac2c08b34577",
     "vendors": [
@@ -738,7 +738,7 @@
   },
   "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure?pivots=azure-openai": {
     "file": "learn_microsoft_com_en_us_azure_foundry_foundry_models_concepts_models_sold_dire_ae02181d.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "7615df5616ec92028c399628d83aa7c441b5819ee67b390744eb69e6f264d6b1",
     "vendors": [
@@ -747,7 +747,7 @@
   },
   "https://legal.mistral.ai/terms/data-processing-addendum/": {
     "file": "legal_mistral_ai_terms_data_processing_addendum_f4796a7f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "4310ec646d6f9e1280cdb57500c60b2589537267576bbc2cdba5dcc50cdaafcd",
     "vendors": [
@@ -756,7 +756,7 @@
   },
   "https://legal.mistral.ai/terms/privacy-policy/?lang=en": {
     "file": "legal_mistral_ai_terms_privacy_policy_lang_en_2aa1418f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "06b24e6cc42291c20830050fb611ab55042615978e8ee752d8264568c4931ea3",
     "vendors": [
@@ -765,7 +765,7 @@
   },
   "https://lp.jetbrains.com/ai-ides-faq/": {
     "file": "lp_jetbrains_com_ai_ides_faq_3f79e33f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "eb08555e33f1e3124b57a1b9fbf5d43708a103f13484507d38f9cc85406b010d",
     "vendors": [
@@ -774,7 +774,7 @@
   },
   "https://ollama.com/cloud": {
     "file": "ollama_com_cloud_57b7bd75.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "1019c252baadf58ba87155cf3cb642391f172cdffdf8a9a93c427156cea4e9c6",
     "vendors": [
@@ -783,7 +783,7 @@
   },
   "https://ollama.com/privacy": {
     "file": "ollama_com_privacy_a17cead2.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "ad0477532e8401a561ef5d64da4921abd708ae5d4ccffcdbaeabadad31242382",
     "vendors": [
@@ -792,7 +792,7 @@
   },
   "https://openai.com/enterprise-privacy/": {
     "file": "openai_com_enterprise_privacy_8dd13697.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "993cbb199d7b3cb3dc47c98e01e7c916512f1ff5ffb2b164b8fc3bd2fc12e385",
     "vendors": [
@@ -801,7 +801,7 @@
   },
   "https://openai.com/open-models/": {
     "file": "openai_com_open_models_1e4f1d84.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cf12c756d1d54bce2f49ade14a4c90b2c8e95aca6818556c9ae6fdbecd35cc27",
     "vendors": [
@@ -810,7 +810,7 @@
   },
   "https://openrouter.ai/docs/features/privacy-and-logging": {
     "file": "openrouter_ai_docs_features_privacy_and_logging_a7e3e9a3.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d97dbf0136c748ddb0eb8aaa815a5ec311fcd210a43b775bf97518bf57be9ca3",
     "vendors": [
@@ -819,7 +819,7 @@
   },
   "https://openrouter.ai/docs/features/zdr": {
     "file": "openrouter_ai_docs_features_zdr_71ab3739.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "df2dc4ed8296edc7418680fe9eb7cccd180dd2861bfc7dcbcce2139c542f92b4",
     "vendors": [
@@ -828,7 +828,7 @@
   },
   "https://openrouter.ai/enterprise": {
     "file": "openrouter_ai_enterprise_1425707a.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "95ca3faa781394828d32939333ac4b9fe6023793df958d9d7d50e382dcdd6d0b",
     "vendors": [
@@ -837,7 +837,7 @@
   },
   "https://openrouter.ai/privacy": {
     "file": "openrouter_ai_privacy_2e6609e5.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "18f4a98185001df1af88bed288a86897a942bad91aa61cb9ab5f52843846861a",
     "vendors": [
@@ -846,25 +846,25 @@
   },
   "https://platform.claude.com/docs/en/about-claude/models/overview": {
     "file": "platform_claude_com_docs_en_about_claude_models_overview_1779fb13.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "53af318adb7ca64a4640cbe3528a862fcbf54b2a314497425d48541df76bea29",
+    "sha256": "832e990701c48562bb4e245857381198710355c56221b8e0b93b393d5cc812d0",
     "vendors": [
       "anthropic-api"
     ]
   },
   "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention": {
     "file": "platform_claude_com_docs_en_manage_claude_api_and_data_retention_47ae56b1.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "f19c95ea8455d682798cfb3b350863f6aa67477b7c898b9cf919d560594b97d1",
+    "sha256": "e636410702a22d71e9986d31fac076bc7fd972da0cd3d66d880f8f6b7b70f16c",
     "vendors": [
       "anthropic-api"
     ]
   },
   "https://platform.openai.com/docs/guides/your-data": {
     "file": "platform_openai_com_docs_guides_your_data_31bebb73.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "aef240d5a6005efd3e398f3bed85f9688be281288aba4ec4f544f54d3b3cafda",
     "vendors": [
@@ -873,7 +873,7 @@
   },
   "https://privacy.anthropic.com/en/articles/10015870-what-certifications-has-anthropic-obtained": {
     "file": "privacy_anthropic_com_en_articles_10015870_what_certifications_has_anthropic_obt_d5b36be1.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "20d909bd8058325467c24f7ca76b4b3e2281da58c53309b0b99fce148c315c84",
     "vendors": [
@@ -883,9 +883,9 @@
   },
   "https://privacy.anthropic.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data": {
     "file": "privacy_anthropic_com_en_articles_7996866_how_long_do_you_store_my_organization__d41bf307.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
-    "sha256": "e8aa60d02bee1293c3723fd3f5e3c1957638035c1c439a466baad955291589de",
+    "sha256": "a78fa87cb4c9d5d127cd377bb86dfc0856d99be1b5041437cfe7f7a63fac090c",
     "vendors": [
       "anthropic-api",
       "claude-code"
@@ -893,7 +893,7 @@
   },
   "https://privacy.anthropic.com/en/articles/7996868-is-my-data-used-for-model-training": {
     "file": "privacy_anthropic_com_en_articles_7996868_is_my_data_used_for_model_training_39be2864.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "9b9ce8e2b4c50937b6752abb10afe3f48b4824f94ee38912340f32f1cf7430b9",
     "vendors": [
@@ -902,15 +902,15 @@
   },
   "https://trust.mistral.ai/": {
     "file": "trust_mistral_ai_460b0243.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "method": "rendered",
-    "sha256": "92786531130a0f5fd02bd00c415a4fa73d19aa73c820c114c701bffa7582cb25",
+    "sha256": "b951de0d96a49afffe0c8f3ae2ae8f5b848feeeb8d401372f12cca650dcced02",
     "vendors": []
   },
   "https://trustcenter.cohere.com/subprocessors": {
     "file": "trustcenter_cohere_com_subprocessors_1e299b3b.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "1a65b3a255ba56aafe828f7760489ab713fdeb39cc932aec7309284b46cfee9e",
     "vendors": [
@@ -919,7 +919,7 @@
   },
   "https://windsurf.com/security": {
     "file": "windsurf_com_security_49862162.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "d3547f5fdbd3f709841cb06e5e2987c205902ed3cc59579863c97a6a6bf8d951",
     "vendors": [
@@ -928,14 +928,14 @@
   },
   "https://www.braintrust.dev/blog/security-data-control": {
     "file": "www_braintrust_dev_blog_security_data_control_66b94a49.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "711c891a8b120248c3a151ac89110cae9450dd293fdc163b95d4107bd028002c",
     "vendors": []
   },
   "https://www.braintrust.dev/docs/guides/self-hosting": {
     "file": "www_braintrust_dev_docs_guides_self_hosting_51b6a980.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "b7fac1149254e6f4dd71544be52c4e6644b2b361899d0df424581ca0e3bc683a",
     "vendors": [
@@ -944,7 +944,7 @@
   },
   "https://www.braintrust.dev/docs/security": {
     "file": "www_braintrust_dev_docs_security_bd8ac548.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "e62daa14995f8f74ca730deab39b21d6f5772be19b09e810d4af51084b89c05f",
     "vendors": [
@@ -953,7 +953,7 @@
   },
   "https://www.braintrust.dev/legal/dpa": {
     "file": "www_braintrust_dev_legal_dpa_a555c991.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "01065ef76a9f036edc3700492eb38af458a48f111dbe0aae8385278b26eeba28",
     "vendors": [
@@ -962,7 +962,7 @@
   },
   "https://www.braintrust.dev/legal/msa": {
     "file": "www_braintrust_dev_legal_msa_01d4272f.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "68a2b423917a58d14a4bd84e09f142261fb4705b2e95507728935ac85a4fdcde",
     "vendors": [
@@ -971,7 +971,7 @@
   },
   "https://www.helicone.ai/pricing": {
     "file": "www_helicone_ai_pricing_cce4a7fe.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "39e70ce1933d5842d306c5ac4d867bd6d4e30368bda235862ae254d9d83b9f02",
     "vendors": [
@@ -980,7 +980,7 @@
   },
   "https://www.jetbrains.com/help/ai/data-collection-and-use-policy.html": {
     "file": "www_jetbrains_com_help_ai_data_collection_and_use_policy_html_ccbf3ebc.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "fe20063aa7008296c1766fbc50ac2cd205fda8f4d0a0ccde147f0abac3ba1940",
     "vendors": [
@@ -989,7 +989,7 @@
   },
   "https://www.jetbrains.com/help/ide-services/aie-on-premises.html": {
     "file": "www_jetbrains_com_help_ide_services_aie_on_premises_html_fd80baa2.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "cf8a5d7a974103779ba1e47914a43878a57e4b36c6fbb1ec3ac94a83023f0bf9",
     "vendors": [
@@ -998,7 +998,7 @@
   },
   "https://www.jetbrains.com/legal/docs/privacy/third-parties/": {
     "file": "www_jetbrains_com_legal_docs_privacy_third_parties_0e5bfcd0.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "9658a9d25b2d660c2c8f354f74e2a91e6c88885fa532468044121f1738cb4ddd",
     "vendors": [
@@ -1007,7 +1007,7 @@
   },
   "https://www.jetbrains.com/legal/docs/privacy/trust-center/": {
     "file": "www_jetbrains_com_legal_docs_privacy_trust_center_9b92a0b7.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "90ab539ec3f53b13c6f3b525132f5a7cefb01d04ddc9b99b3ecbbae1a678ac38",
     "vendors": [
@@ -1016,7 +1016,7 @@
   },
   "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai-platform/": {
     "file": "www_jetbrains_com_legal_docs_terms_jetbrains_ai_platform_509fa218.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "57d3f02674bf861010f613c1cc0918f1363a051c264a7dab6a98fe60effe0efc",
     "vendors": [
@@ -1025,7 +1025,7 @@
   },
   "https://www.langchain.com/langsmith/observability": {
     "file": "www_langchain_com_langsmith_observability_5dafe46a.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "aa9c740196189cdf9192845abfe3f11ef7cda93ddf49ee3f8c43675964540827",
     "vendors": [
@@ -1034,7 +1034,7 @@
   },
   "https://www.together.ai/blog/introducing-the-together-enterprise-platform": {
     "file": "www_together_ai_blog_introducing_the_together_enterprise_platform_fa956cce.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "9cc42419ff00bd4535542a32559839957035eca7731fb4ed44a22a84e73db074",
     "vendors": [
@@ -1043,7 +1043,7 @@
   },
   "https://www.together.ai/blog/soc-2-compliance": {
     "file": "www_together_ai_blog_soc_2_compliance_516c62e6.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "08734c6c6bf074a5d1c247f60735ffabf812f55ef92988678416f8e5da635945",
     "vendors": [
@@ -1052,7 +1052,7 @@
   },
   "https://www.together.ai/gpu-clusters": {
     "file": "www_together_ai_gpu_clusters_26ca165b.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "e7a70e46501a420fe10544fa00b3d377a47090381abb64cdc6f6877ac6cae484",
     "vendors": [
@@ -1061,7 +1061,7 @@
   },
   "https://www.together.ai/privacy": {
     "file": "www_together_ai_privacy_c848f318.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "5612e94f1fe109ec313671e5796f0c973de361a68afe306c7e183145142ad4ed",
     "vendors": [
@@ -1070,7 +1070,7 @@
   },
   "https://www.together.ai/terms-of-service": {
     "file": "www_together_ai_terms_of_service_8b4ef833.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "0e0a04cb22fc35e3b0a6e52554e7b3d22b72b7fd0c4e51f0e8eb41dabf82c9ac",
     "vendors": [
@@ -1079,7 +1079,7 @@
   },
   "https://x.ai/legal/terms-of-service-enterprise": {
     "file": "x_ai_legal_terms_of_service_enterprise_ff1a49a2.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "bca6ce567d097cf777125cf8f2b0c71ab7a0b4833edeee268b63c56a93b254a1",
     "vendors": [
@@ -1088,7 +1088,7 @@
   },
   "https://x.ai/security": {
     "file": "x_ai_security_81fbd7f5.txt",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_error": null,
     "sha256": "a2ad9e1b9e9ed1b819baec12d8ca7e1a3511f2400f914234f0d80ae326ebae44",
     "vendors": [

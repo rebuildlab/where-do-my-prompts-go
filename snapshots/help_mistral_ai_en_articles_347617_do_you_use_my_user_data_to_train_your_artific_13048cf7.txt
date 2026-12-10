@@ -11,12 +11,11 @@ used for training purposes
 . That’s why
 we offer various controls
 listed below for managing your user data.
-Exception for Labs and Public Preview models: the training opt-out does not apply to Labs and Public Preview models, whichever subscription plan you adhere to. When using these models, your data may be used for training, and cannot be excluded via the opt-out controls.
 Controls on Vibe
 Controls may vary
 depending on your Vibe plan
 :
-Vibe (Free, Pro, Teams, Student)
+Vibe
 Input and output data are
 used by default
 to train our artificial intelligence models,

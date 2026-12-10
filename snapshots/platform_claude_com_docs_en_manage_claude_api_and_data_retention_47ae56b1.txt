@@ -582,6 +582,14 @@ Endpoint
 ZDR eligible (Legacy and EFS)
 HIPAA eligible
 Details
+Async tools
+/v1/messages
+with the wait tool or
+status: "running"
+tool results
+Yes
+No
+Without a message thread, async tools add no storage of their own. On a message thread, which isn’t ZDR eligible, the thread’s own retention applies to the whole conversation, running calls included.
 Bash tool
 /v1/messages
 with

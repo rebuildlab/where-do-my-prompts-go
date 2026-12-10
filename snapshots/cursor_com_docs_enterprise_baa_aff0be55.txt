@@ -1,5 +1,7 @@
 Enterprise
+Security and compliance
 HIPAA Business associate agreements
+·
 View as Markdown
 Grok Build supports HIPAA Business Associate Agreements (BAAs) for Enterprise customers.
 Organizations that are covered entities or business associates under HIPAA can request a BAA as part of their Enterprise agreement. A signed BAA is required before submitting protected health information (PHI) to Grok Build.
@@ -56,5 +58,3 @@ How do you get security and compliance documents?
 Visit the
 Trust Center
 to request access to available security and compliance documents.
-Last updated:
-November 23, 2026

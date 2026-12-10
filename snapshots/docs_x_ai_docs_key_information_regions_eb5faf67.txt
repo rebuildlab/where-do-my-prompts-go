@@ -1,28 +1,92 @@
 Advanced API usage
+Run in production
 Regional endpoints
+·
 View as Markdown
 Create API key
 Meet grok-4.7
-https://api.x.ai
+https:/
+/
+api.
+x.
+ai
 is the global endpoint. SpaceXSI may route requests between regions for capacity or reliability, so the processing location is not guaranteed.
 If you need API request handling and model inference to happen in the United States, use the US regional endpoint,
-https://us.api.x.ai/v1
+https:/
+/
+us.
+api.
+x.
+ai/
+v1
 . It is available to every team, and your existing API keys work on both endpoints.
 The US endpoint currently serves two models,
-grok-4.7
+grok-4.
+7
 and
-grok-4.6
+grok-4.
+6
 , and none of the image generation or video generation APIs. Token usage costs 10% more than on the global endpoint. The US guarantee covers API request handling, inference, moderation, and retained request data. It does not cover Files, Collections, server-side tools, or the network path from your systems to SpaceXSI. See
 What the guarantee covers
 .
 Using the US endpoint
 Point your client at
-https://us.api.x.ai/v1
+https:/
+/
+us.
+api.
+x.
+ai/
+v1
 ; the Python SDK (
-xai_sdk
+xai_
+sdk
 ) takes the bare host,
-us.api.x.ai
+us.
+api.
+x.
+ai
 .
+import
+{ Grok }
+from
+'@grok/sdk'
+;
+const
+client
+=
+new
+Grok
+({
+baseURL
+:
+'https://us.api.x.ai/v1'
+,
+});
+const
+response
+=
+await
+client
+.
+responses
+.create
+({
+model
+:
+'grok-4.7'
+,
+input
+:
+'Explain latency versus throughput in two sentences.'
+,
+});
+console
+.log
+(
+response
+.toText
+());
 import
 { createXai }
 from
@@ -38,10 +102,16 @@ xai
 =
 createXai
 ({
-apiKey: process.env.
+apiKey
+:
+process
+.
+env
+.
 XAI_API_KEY
 ,
-baseURL:
+baseURL
+:
 'https://us.api.x.ai/v1'
 ,
 });
@@ -53,17 +123,20 @@ text
 await
 generateText
 ({
-model:
+model
+:
 xai
 (
 'grok-4.7'
-),
-prompt:
+)
+,
+prompt
+:
 'Explain latency versus throughput in two sentences.'
 ,
 });
-console.
-log
+console
+.log
 (text);
 import
 os
@@ -73,10 +146,13 @@ import
 OpenAI
 client
 =
-OpenAI(
+OpenAI
+(
 api_key
 =
-os.getenv(
+os.
+getenv
+(
 "XAI_API_KEY"
 ),
 base_url
@@ -86,7 +162,12 @@ base_url
 )
 response
 =
-client.responses.create(
+client
+.
+responses
+.
+create
+(
 model
 =
 "grok-4.7"
@@ -109,10 +190,16 @@ client
 new
 OpenAI
 ({
-apiKey: process.env.
+apiKey
+:
+process
+.
+env
+.
 XAI_API_KEY
 ,
-baseURL:
+baseURL
+:
 'https://us.api.x.ai/v1'
 ,
 });
@@ -120,26 +207,30 @@ const
 response
 =
 await
-client.responses.
-create
+client
+.
+responses
+.create
 ({
-model:
+model
+:
 'grok-4.7'
 ,
-input:
+input
+:
 'Explain latency versus throughput in two sentences.'
 ,
 });
-console.
-log
-(response.output_text);
+console
+.log
+(
+response
+.output_text);
 curl
 https://us.api.x.ai/v1/responses
 \
 -H
-"Authorization: Bearer
-$XAI_API_KEY
-"
+"Authorization: Bearer $XAI_API_KEY"
 \
 -H
 "Content-Type: application/json"
@@ -156,15 +247,20 @@ xai_sdk
 import
 Client
 from
-xai_sdk.chat
+xai_sdk
+.
+chat
 import
 user
 client
 =
-Client(
+Client
+(
 api_key
 =
-os.getenv(
+os.
+getenv
+(
 "XAI_API_KEY"
 ),
 api_host
@@ -174,24 +270,44 @@ api_host
 )
 chat
 =
-client.chat.create(
-model
+client
+.
+chat
+.
+create
+(model
 =
 "grok-4.7"
 )
-chat.append(user(
+chat
+.
+append
+(
+user
+(
 "Explain latency versus throughput in two sentences."
 ))
 print
-(chat.sample().content)
+(chat.
+sample
+().content)
 Model availability
-grok-4.7
+grok-4.
+7
 and
-grok-4.6
+grok-4.
+6
 are currently the only models available on the US endpoint; the
 models page in the console
 and
-GET https://us.api.x.ai/v1/models
+GET https:/
+/
+us.
+api.
+x.
+ai/
+v1/
+models
 always show the current list. Requesting a model that is not on that list, including
 grok-latest
 , fails with
@@ -218,7 +334,13 @@ Pricing
 page.
 What the guarantee covers
 When you call
-https://us.api.x.ai/v1
+https:/
+/
+us.
+api.
+x.
+ai/
+v1
 , SpaceXSI guarantees that the following happen in the United States:
 Handling of the request by SpaceXSI's API servers.
 Inference for the model you request.
@@ -250,11 +372,11 @@ What the guarantee covers
 .
 Do prompt caches carry over between endpoints?
 Prompt cache hits are not guaranteed across endpoints. Keep each conversation on one endpoint and set a
-prompt_cache_key
+prompt_
+cache_
+key
 so its requests are routed together.
 Does zero data retention apply on the US endpoint?
 Yes.
 Zero Data Retention
 is a team-level setting, so it applies to every request your team makes regardless of the endpoint.
-Last updated:
-November 30, 2026

@@ -1,10 +1,10 @@
 By default,
-your data is hosted in the European Economic Area (EEA)
+your data is hosted in the European Union
 .
 You may, however,
-explicitly use our US API endpoint
-, in which case
-your inference requests are processed in the United States
+explicitely use our US API endpoint
+and in such a case
+your data is hosted in the United States
 .
 📌 Depending on the feature you use,
 your data can be temporarily transferred outside of the European Union
@@ -28,7 +28,7 @@ data encryption
 🔑 If you use our Enterprise solutions, you can deactivate some of the features that involve data transfers outside of the EU at organization level. Please contact us for more info.
 Did this answer your question?
 Related Articles
-Do you use my user data to train your Artificial Intelligence models?
+How do you ensure the security of user data?
 How long do you store my data?
 How can I exercise my GDPR rights?
 Where can I find your DPA (Data Processing Agreement)?

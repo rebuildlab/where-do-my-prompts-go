@@ -1,8 +1,10 @@
 Cloud Agents
 Self-hosted machines
+Self-hosted machines
+·
 View as Markdown
 Self-Hosted Machines moves Cloud Agent tool execution to a machine you manage. Your team still uses Cloud Agents through the desktop app,
-cursor.com/agents
+the Grok Build web app
 , and
 mobile
 . Grok Build runs the agent loop, inference, and planning. Your worker performs file edits and terminal commands. It also runs computer-use tools and local MCP servers.
@@ -55,30 +57,56 @@ also applies to Self-Hosted Machines. When enabled,
 code sent from the worker is not used for training by Grok Build or model
 providers.
 Workers need outbound HTTPS access to:
-api2.cursor.sh
+api2.
+cursor.
+sh
 and
-api2direct.cursor.sh
+api2direct.
+cursor.
+sh
 for the agent session
-api3.cursor.sh
+api3.
+cursor.
+sh
 for worker metrics
-downloads.cursor.com
+downloads.
+cursor.
+com
 for the CLI installer and updates
-agent-stores.s3.us-east-1.amazonaws.com
+agent-stores.
+s3.
+us-east-1.
+amazonaws.
+com
 for agent store sync and artifact uploads, including screenshots
-cloud-agent-artifacts.s3.us-east-1.amazonaws.com
+cloud-agent-artifacts.
+s3.
+us-east-1.
+amazonaws.
+com
 for artifact uploads when the agent's store isn't available
 See
 Networking
 for a connectivity check and what breaks when each host is blocked.
 No inbound ports, public IPs, or VPN tunnels are required. If you use a proxy, set
-HTTPS_PROXY
+HTTPS_
+PROXY
 or
-https_proxy
+https_
+proxy
 in the worker environment.
 To disable artifact uploads, block outbound traffic to both artifact hosts on the worker. Workers upload artifacts to
-agent-stores.s3.us-east-1.amazonaws.com
+agent-stores.
+s3.
+us-east-1.
+amazonaws.
+com
 and use
-cloud-agent-artifacts.s3.us-east-1.amazonaws.com
+cloud-agent-artifacts.
+s3.
+us-east-1.
+amazonaws.
+com
 only when the agent's store isn't available, so blocking
 cloud-agent-artifacts
 alone doesn't stop uploads. Blocking both only prevents artifacts from uploading. The agent continues to work, including tool calls and results, but its artifacts won't appear in pull requests or the dashboard.
@@ -112,9 +140,29 @@ cursor-agent
 , the CLI that runs self-hosted workers, to start a worker on your machine.
 cursor-agent worker start
 opens a long-lived outbound HTTPS connection to Grok Build's backend, and Grok Build sends agent tool calls over that connection. Grok Build never connects into your network: the outbound connection from your machine to Grok Build is all that's required.
-Forward
-Return
-Inference (LLM) loop
+Grok Build cloud
+Agents Window
+Web and desktop
+Agent loop
+Runs the model and keeps state
+Model
+Inference
+Your network
+Outbound HTTP/2
+One outbound HTTP/2 connection, opened by the worker
+Your network
+Stays on your machines
+Repos
+Secrets
+Build caches
+Worker
+Runs each tool call
+Tools
+Terminal
+Filesystem
+Browser
+Tools run on your worker.
+It dials out to Grok Build; nothing dials in.
 Workers come in two configurations:
 My Machines.
 Best for personal workflows and one-offs: your devbox, a spare VM, or a machine with state you don't want to recreate. Connect a machine to your account. Multiple agents can run on the same machine. See
@@ -142,7 +190,8 @@ A repo-backed pool worker or a My Machines worker uses the checkouts it already 
 sessionStart
 hook
 receives every repository in the request as
-repo_urls
+repo_
+urls
 and
 repos
 , so it can clone the ones the worker doesn't have.
@@ -168,7 +217,10 @@ Install script and startup commands
 A
 sessionStart
 hook in
-.cursor/hooks.json
+.
+cursor/
+hooks.
+json
 ,
 --on-session-start
 on pool workers, or the worker image
@@ -184,13 +236,20 @@ The machine's firewall or HTTPS proxy
 Environment-scoped secrets
 Secrets on the machine, or team and user secrets through Secret sync
 MCP server limits in
-environment.json
+environment.
+json
 Your team's
 MCP servers
 , available to every run with no per-environment limit
-.cursor/environment.json
+.
+cursor/
+environment.
+json
 in the repository
-.cursor/hooks.json
+.
+cursor/
+hooks.
+json
 in the worker directory
 Live workspace
 Start a Linux worker with
@@ -223,13 +282,26 @@ Grok Build 3.25 or later.
 The worker installs only server builds whose published signature verifies. Older Grok Build versions show "Update Grok Build to 3.25 or later to open this workspace."
 Server download.
 When the desktop app opens one of its agents, the worker downloads the server build for that Grok Build version from
-downloads.cursor.com
+downloads.
+cursor.
+com
 , falling back to
-cursor.blob.core.windows.net
+cursor.
+blob.
+core.
+windows.
+net
 , into
-~/.cursor-server/bin/<commit>/
+~/
+.
+cursor-server/
+bin/
+<commit>/
 , once per version, and runs it on
-127.0.0.1
+127.
+0.
+0.
+1
 . Workspace traffic uses the worker's existing outbound connection, so no inbound ports open.
 The live workspace runs as the worker's OS user. Anyone who can open one of
 the worker's agents gets a terminal and file access as that user: the agent's
@@ -237,9 +309,12 @@ owner, plus teammates when a team admin turns on
 Allow VM sharing
 in the
 Cloud Agents dashboard
-. Tasks and
-settings in the repository also run as that user, including tasks that run
-when the workspace opens. The worker serves only agents it's already running.
+. On a
+restricted pool
+,
+each of them also needs to be on the pool's list. Tasks and settings in the
+repository also run as that user, including tasks that run when the workspace
+opens. The worker serves only agents it's already running.
 Troubleshoot the live workspace
 Why does the workspace say Worker offline?
 The agent's worker isn't connected to Grok Build. Start the worker again. The
@@ -264,9 +339,15 @@ another agent or worker process on the machine is still running a copy of
 that build, end that session or stop that worker, then retry. A download
 whose bytes don't match fails again on retry. If the log shows the download
 itself failed, allow outbound HTTPS to
-downloads.cursor.com
+downloads.
+cursor.
+com
 and
-cursor.blob.core.windows.net
+cursor.
+blob.
+core.
+windows.
+net
 .
 Grok Build provides no mirror.
 Supported deployment patterns
@@ -317,7 +398,11 @@ https://cursor.com/install
 |
 bash
 On Windows, run
-irm 'https://cursor.com/install?win32=true' | iex
+irm 'https:/
+/
+cursor.
+com/
+install?win32=true' | iex
 in PowerShell. The Grok Build TUI installer doesn't install
 cursor-agent
 .
@@ -410,5 +495,3 @@ API reference
 : endpoints for workers, pools, the pending-request queue (list, SSE watch, claim, and release), and worker tokens.
 Self-Hosted Machines
 : short answers for setup, pools, integrations, and troubleshooting.
-Last updated:
-December 5, 2026

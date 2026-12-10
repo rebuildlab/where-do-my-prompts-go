@@ -1,5 +1,7 @@
 Enterprise
+Security and compliance
 Privacy and data governance
+·
 View as Markdown
 On the other surface: the Grok Build TUI's guarantee is
 Zero Data Retention
@@ -158,5 +160,3 @@ Slack- or web-triggered Cloud Agents
 : The region of the issuing command can't be guaranteed.
 Is data residency available outside the US?
 No. Data residency is US-only. To ask about other regions, reach out to your account manager.
-Last updated:
-December 3, 2026

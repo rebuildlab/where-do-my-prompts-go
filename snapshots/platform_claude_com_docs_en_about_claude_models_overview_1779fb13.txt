@@ -387,6 +387,29 @@ code_execution.supported
 as
 false
 .
+Each model’s
+capabilities
+object also includes
+async_tools
+, which reports whether the model supports
+async tools
+. With async tools, you answer a slow tool call right away and send its result later. When
+async_tools.supported
+is
+false
+, a request returns a 400 error if it has the
+wait_20261101
+tool or a
+tool_result
+block with
+status: "running"
+. Even when
+supported
+is
+true
+, the API can still reject such a request for another reason. Examples are a call that
+can’t be async
+and an organization with HIPAA readiness enabled.
 The API reference lists the List Models endpoint’s parameters and full response.
 Prompt and output performance
 Current Claude models excel in:

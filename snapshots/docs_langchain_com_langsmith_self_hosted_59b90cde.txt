@@ -60,6 +60,9 @@ Optional
 KEDA, an ingress, and a control plane and data plane. To run Agent Servers without a control plane, see
 standalone servers
 .
+LangSmith Managed Agents
+Optional in LangSmith v0.18 or later
+Agent Server hosting and a container registry for agent images. Connections, sandboxes, schedules, and Slack apps also need their services enabled. Use LangSmith Managed Agents CLI and SDK v0.11 or later.
 Architecture
 A self-hosted LangSmith instance runs a set of application services backed by several storage services. When you enable
 SmithDB

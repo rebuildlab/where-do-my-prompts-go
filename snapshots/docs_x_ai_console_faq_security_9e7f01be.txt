@@ -1,5 +1,6 @@
 FAQ
 Security
+·
 View as Markdown
 Create API key
 Meet grok-4.7
@@ -18,13 +19,183 @@ Do you have audit logs?
 Team admins are able to view an audit log of user interactions. This lists all of the user interactions with our API server. You can view it at
 Grok Console -> Audit Log
 .
+Audit Log
+Showing team member activity for
+Feb 3 - 9
+Feb 3 - 9
+140
+70
+0
+140
+03 Feb 11:54:40
+05 Feb 17:40:00
+07 Feb 16:42:10
+10 Feb 01:49:05
+Exact Event ID
+Search description
+Select user
+Event ID
+Event Time
+Description
+User
+e2fb2170-203f-4c7b-97ba-48ed410c9969
+14:11:28, Feb 7, 2025
+ListModelsForTeam
+Alex Kim
+18136744-e47d-45ea-a392-d4bf24426fb6
+14:11:27, Feb 7, 2025
+GetTeamAndRole
+Alex Kim
+2e814cd8-8406-4b1d-bc95-100f05ce0799
+14:11:26, Feb 7, 2025
+ListModelsForTeam
+Alex Kim
+bd448143-6645-4026-88ab-00a825b2b592
+14:11:26, Feb 7, 2025
+GetTeamAndRole
+Alex Kim
+513fd7ff-4884-4b92-ab09-7d8a42e37731
+14:11:21, Feb 7, 2025
+GetAmountToPay 2/2025
+Alex Kim
+7eb1cef5-9d6f-4012-b7c9-b5a63fd9a6a4
+14:11:21, Feb 7, 2025
+ListUsers
+Alex Kim
 The admin can also search by Event ID, Description, or User to filter the results shown. For example, this is to filter by description matching
 ListApiKeys
 :
+Exact Event ID
+ListApiKeys
+Select user
+Event ID
+Event Time
+Description
+396a0920-029c-41ce-8b72-cec642619e07
+15:12:41, Feb 7, 2025
+ListApiKeys
+d1f913a0-5eb9-42f3-ad2a-97a9f16d2d7f
+15:12:41, Feb 7, 2025
+ListApiKeys
+2018f662-6a4b-4b28-bf8f-cd8cd2d0ecbe
+15:12:40, Feb 7, 2025
+ListApiKeys
+681da6f9-4272-4b2c-9c4b-69c8bc0987ca
+15:03:59, Feb 7, 2025
+ListApiKeys
+fb70d816-041c-4019-98c3-422d1f777481
+15:03:58, Feb 7, 2025
+ListApiKeys
+9ceb014a-88c4-4474-945d-e96c89fa05f2
+14:11:24, Feb 7, 2025
+ListApiKeys
+37955035-e099-4d53-a05d-fd3d6c8059ad
+14:11:19, Feb 7, 2025
+ListApiKeys
+8e6689f5-f375-4ea6-b9e8-afdf24aded01
+14:11:19, Feb 7, 2025
+ListApiKeys
 You can also view the audit log across a range of dates with the time filter:
+Audit Log
+Showing team member activity for
+Feb 3 - 9
+Feb 3 - 9
+140
+70
+0
+140
+03 Feb 11:54:40
+05 Feb 17:40:00
+07 Feb 16:42:10
+10 Feb 01:49:05
+Exact Event ID
+Search description
+Select user
+Event ID
+Event Time
+Description
+User
+e2fb2170-203f-4c7b-97ba-48ed410c9969
+14:11:28, Feb 7, 2025
+ListModelsForTeam
+Alex Kim
+18136744-e47d-45ea-a392-d4bf24426fb6
+14:11:27, Feb 7, 2025
+GetTeamAndRole
+Alex Kim
+2e814cd8-8406-4b1d-bc95-100f05ce0799
+14:11:26, Feb 7, 2025
+ListModelsForTeam
+Alex Kim
+bd448143-6645-4026-88ab-00a825b2b592
+14:11:26, Feb 7, 2025
+GetTeamAndRole
+Alex Kim
+513fd7ff-4884-4b92-ab09-7d8a42e37731
+14:11:21, Feb 7, 2025
+GetAmountToPay 2/2025
+Alex Kim
+7eb1cef5-9d6f-4012-b7c9-b5a63fd9a6a4
+14:11:21, Feb 7, 2025
+ListUsers
+Alex Kim
+Today
+Yesterday
+This week
+Last week
+This month
+Last month
+Last 3 months
+Year to date
+February 2025
+Mo
+Tu
+We
+Th
+Fr
+Sa
+Su
+27
+28
+29
+30
+31
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+1
+2
+00:00
+3 Feb
+23:59
+9 Feb
+Apply
 How can I securely manage my API keys?
 Treat your Grok API keys as sensitive information, like passwords or credit card details. Do not share keys between teammates to avoid unauthorized access. Store keys securely using environment variables or secret management tools. Avoid committing keys to public repositories or source code.
 Rotate keys regularly for added security. If you suspect a compromise, log into the Grok Console first. Ensure you are viewing the correct team, as API keys are tied to specific teams. Navigate to the "API Keys" section via the sidebar. In the API Keys table, click the vertical ellipsis (three dots) next to the key. Select "Disable key" to deactivate it temporarily or "Delete key" to remove it permanently. Then, click the "Create API Key" button to generate a new one and update your applications.
 SpaceXSI partners with GitHub's Secret Scanning program to detect leaked keys. If a leak is found, we disable the key and notify you via email. Monitor your account for unusual activity to stay protected.
-Last updated:
-November 23, 2026
