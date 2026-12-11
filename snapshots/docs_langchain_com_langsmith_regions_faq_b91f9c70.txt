@@ -1,6 +1,8 @@
-See the
-cloud architecture reference
-for additional details.
+For each region’s URLs and where it stores your data, see
+Cloud regions
+. For the cloud services that run in each region, see
+Cloud architecture
+.
 Legal and compliance
 What privacy and data protection frameworks does LangSmith, including its regional instances, comply with?
 LangSmith complies with the General Data Protection Regulation (GDPR) and other laws and regulations applicable to the LangSmith service. We are also SOC 2 Type 2 certified and are HIPAA compliant. You can request more information about our security policies and posture at
@@ -33,9 +35,9 @@ LangSmith does not support this at the moment, but if you are interested, please
 support.langchain.com
 and share your use case.
 What data will be stored in my selected region?
-See the
-cloud architecture reference
-for details.
+See
+Regional storage
+.
 How can I see my organization’s region?
 Open the LangSmith UI, and check the hostname in your browser’s address bar. Each region has its own hostname:
 LangSmith region

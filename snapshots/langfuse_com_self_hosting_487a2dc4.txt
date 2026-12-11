@@ -44,7 +44,7 @@ Model requests → AI Gateway
 Requests → Langfuse Web
 VPC / on-premises
 AI Gateway
-Optional (beta)
+Optional
 langfuse/ai-gateway
 Resolve + traces
 Langfuse Web
@@ -76,7 +76,7 @@ Application Containers
 Langfuse Web: The main web application serving the Langfuse UI and APIs.
 Langfuse Worker: A worker that asynchronously processes events.
 Langfuse AI Gateway
-(optional, beta): Relays model requests from applications and coding agents to LLM providers and records them in Langfuse.
+(optional): Relays model requests from applications and coding agents to LLM providers and records them in Langfuse.
 Storage Components
 :
 Postgres
@@ -134,7 +134,7 @@ Langfuse supports many configuration options and self-hosted features.
 For more details, please refer to the
 configuration guide
 .
-AI Gateway (beta)
+AI Gateway
 Authentication & SSO
 Automated Access Provisioning
 Caching

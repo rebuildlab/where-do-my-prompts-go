@@ -1,9 +1,8 @@
 Arize Trust Center
 Arize’s mission is to make AI work – and work for the people. Security, privacy, and compliance is necessarily at the heart of everything we do. Here is an overview of security efforts at Arize.
-SOC ll Compliant
+SOC II Compliant
 PCI DSS Compliant
 ISO/IEC 27001 Certified
-A-LIGN ISO 27001
 GDPR Compliant
 HIPAA Compliant
 Clone Guard Certified

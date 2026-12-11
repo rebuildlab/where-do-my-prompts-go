@@ -31,11 +31,13 @@ Several retention models sit outside the Legacy ZDR and HIPAA arrangements descr
 Compliance API
 follows its own retention model. The
 Activity Feed
-retains data for 6 years. Chat, file, and project content from claude.ai follows your organization’s retention policy set in
-claude.ai > Organization settings > Data and privacy
-, unless a user deletes it sooner.
+retains data for 6 years. Chat, file, and project content from claude.ai follows your organization’s retention policy unless a user deletes it sooner. The policy is set on the
+Data and privacy
+page under
+Organization settings
+in claude.ai.
 Local session transcripts
-come from sessions on users’ machines, in apps such as Cowork and Claude Code. These transcripts are stored for 6 years by default, or for your organization’s custom conversation retention period when a finite one is set (the same claude.ai setting).
+come from sessions on users’ machines, in apps such as Cowork and Claude Code. These transcripts are stored for 6 years by default. If your organization sets a finite custom conversation retention period (the same claude.ai setting), they’re stored for that period instead.
 Remote session transcripts
 (Cowork in the cloud and Claude Tag) have no default retention period. See
 Retention and deletion
