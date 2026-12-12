@@ -692,7 +692,8 @@ OpenTelemetry export
 /v1/organizations/telemetry_destinations
 Yes
 No
-Beta. Spans have the same ZDR eligibility as the feature that produces them. HIPAA organizations can export metadata. SDK spans go directly from your environment to your exporter. After delivery, the data is held by the service that you chose, outside Anthropic, under that service’s retention and access controls.
+Beta.
+Spans have the same ZDR eligibility as the feature that produces them. HIPAA organizations can export metadata. SDK spans go directly from your environment to your exporter. After delivery, the data is held by the service that you chose, outside Anthropic, under that service’s retention and access controls.
 User profiles
 /v1/user_profiles
 No

@@ -11,16 +11,15 @@ Resources
 View all
 Compliance Reports
 Statement of Applicability (Mistral AI)
-View 1 more
+SOC 2 Type II - Full Report (Mistral AI)
 Other documents
 Certificate of Cyber Insurance (Mistral AI)
 Penetration Testing Report 2026
 Incident Reports
 MAI-2026-002 - Mini Shai-Hulud security incident
 Opens in new tab
-Other resources
 Controls
-Updated 11 minutes ago
+Updated 1 minute ago
 View all
 Infrastructure security
 Access control procedures established

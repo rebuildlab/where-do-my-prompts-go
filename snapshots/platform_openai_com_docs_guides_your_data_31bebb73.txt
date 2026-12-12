@@ -321,6 +321,8 @@ Hosted Shell
 and
 Code Interpreter
 may write temporary application state to the container filesystem (backed by ephemeral block storage) while the container is active. Container data is deleted when the container expires or is explicitly deleted.
+Hosted video processing
+uses a temporary copy of the uploaded video. With Zero Data Retention enabled, OpenAI deletes this copy after each read. The Files API keeps the original upload until you delete it or it expires.
 Prompt caching may store encrypted key/value tensors in GPU-local storage as application state. This data is stored on the local GPU machines and is not retained after the 24-hour expiration. For
 gpt-5.5
 and

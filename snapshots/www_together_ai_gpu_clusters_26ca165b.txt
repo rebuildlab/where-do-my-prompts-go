@@ -174,6 +174,7 @@ Checking…
 Checking…
 Request Capacity
 Capacity is checked live and refreshes every minute.
+*Promotion valid for new 31–90 day H100 reservations starting 12/10–12/19/2026 (PT). The promo rate applies for the full reservation and cannot be combined with custom or contract pricing.
 Need more GPU capacity?
 Reserve a dedicated cluster for 3–90 days, or talk to our team about GB200 and GB300 NVL72, larger clusters and longer terms.
 Contact Us

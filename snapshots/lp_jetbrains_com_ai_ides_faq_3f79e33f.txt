@@ -17,28 +17,11 @@ Your existing subscriptions
 Use the provider accounts and subscriptions you already have, or configure a provider in Air in IDEs. A JetBrains AI subscription is supported but not required.
 IDE tools for agent changes
 Agent sessions run in the same IDE as the rest of your work. Use code insight, refactorings, the debugger, and version control on the code an agent produces, and review, edit, or revert each change before you keep it.
+Agents running in parallel
+Run several agent sessions at the same time and follow them in one tool window, where you can see which agents are working and which need your input. Give each session its own Git worktree so that the changes of parallel sessions do not collide.
 Presets for different tasks
 Save an agent, model, and operation mode as a named preset and reuse it instead of configuring each session. For example, keep one preset for small changes and another for larger, multi-step work.
-Comparison with AI Assistant
-JetBrains also ships
-AI Assistant
-â a collection of AI-powered features that includes coding agents, AI Chat, in-editor code completion, and code insights. Air in IDEs is a separate plugin and does not replace or disable AI Assistant.
-Air in IDEs and AI Assistant cover different parts of AI-powered development:
-Air in IDEs
-AI Assistant
-Primary focus
-Provides an agentic workspace for running external or self-hosted coding agents and reusing their existing configurations, provider accounts, and subscriptions.
-Provides JetBrains AI features, including AI Chat, in-editor code completion, next edit suggestions, code insights, and coding agents.
-Agents
-Detects coding agents already installed on your machine and makes them available in the IDE. You can also install ACP agents from the registry.
-Includes a set of bundled agents and lets you install additional ACP-compatible agents when needed.
-AI access
-Depending on the agent and your setup, uses JetBrains AI, a provider configured in Air in IDEs, or an existing agent authorization. Air in IDEs does not provide AI models of its own and does not require a JetBrains AI subscription.
-Connects to JetBrains AI models through a JetBrains AI subscription. Other supported activation options include your own API keys and provider accounts.
-Workspace
-Treats agents and their sessions as units of work. Sessions can use a structured chat or an agent's terminal interface and include presets, session diffs, parallel runs, and dedicated management views.
-Integrates AI Chat, agents, and inline assistance into the editor and existing IDE tool windows as companion features.
-How Air in IDEs works
+How it works
 Air in IDEs runs agents on your machine and communicates with ACP-compatible agents through the
 Agent Client Protocol (ACP)
 . CLI agents run in their own terminal interface. Because ACP is a standard interface, compatible agents can work without a dedicated integration.
@@ -77,15 +60,92 @@ An administrator can make the policies of the organization mandatory on managed 
 For more information, refer to
 Manage Air in IDEs on user machines
 .
-Air in IDEs FAQ
-What will happen to the existing AI Assistant plugin?
-The existing
+Air in IDEs and AI Assistant
+JetBrains has offered
 AI Assistant
-plugin remains available and supported as a separate plugin. Air in IDEs is an experiment for evaluating a different approach to agentic development, and your feedback helps shape its direction.
+â a collection of AI-powered features that includes coding agents, AI Chat, in-editor code completion, and code insights. JetBrains is now focusing its development efforts on JetBrains Air. As part of this transition, AI Assistant is no longer supported or updated after January 8, 2027.
+After this date, AI Assistant remains available on JetBrains Marketplace for IDE versions 2026.3 and earlier, but it receives no updates or fixes, and some features stop working as JetBrains AI services change. To continue using agents and AI features in your IDE, switch to Air in IDEs. For instructions, refer to
+Migrate from AI Assistant to Air in IDEs
+.
+The following table shows where to find the AI Assistant features in Air in IDEs:
+AI Assistant
+Air in IDEs
+AI Chat
+in the
+Chat
+mode
+Each conversation is a session with an agent. To ask questions without changes to your code, select a mode that does not allow changes, for example,
+Read-only
+for Codex. For more information, refer to
+Configure agent settings
+.
+AI Chat
+next to the editor
+Sessions with agents open in editor tabs by default, or in a tool window next to the editor. For more information, refer to
+Open sessions in the tool window
+.
+History of
+AI Chat
+Sessions are saved and listed in the
+Agent Sessions
+tool window, where you can manage them. For more information, refer to
+Manage agent sessions
+.
+Coding agents, such as Junie, Claude Agent, or Codex
+Air in IDEs detects the agents that are installed on your machine, and you can install more agents from the agent registry. For more information, refer to
+Browse, install, and update agents
+.
+AI actions in the editor, such as
+Explain Code
+,
+Write Documentation
+,
+Generate Unit Tests
+, or the inline prompt
+Press
+Ctrl
+twice to open the global prompt. It attaches the current file and selection as context and suggests common requests, such as
+Explain code
+. For more information, refer to
+Use prompt suggestions
+.
+Cloud code completion and next edit suggestions
+Available when you sign in with a JetBrains AI license or an organization workspace, without AI Assistant. In IDE version 2026.2, only next edit suggestions are available. To turn them on and choose the languages, go to
+Settings | Editor | General | Code Completion | Inline
+.
+Commit message generation
+An agent drafts a commit message based on the changes that you select, and you review it before you commit. For more information, refer to
+Generate a commit message
+.
+JetBrains AI license and quota
+Agents that support JetBrains AI work with your JetBrains AI license and quota. For more information, refer to
+Use JetBrains AI
+and
+Check how many AI credits are left
+.
+API keys of AI providers
+You can use your own API keys of AI providers, such as Anthropic, OpenAI, Gemini, or OpenRouter. For more information, refer to
+Use a configured AI provider
+.
+Local models, for example, through Ollama or LM Studio
+Not supported.
+If you miss a feature, share your feedback: click
+Settings
+at the bottom of the
+Agent Sessions
+tool window and select
+Submit Feedback
+.
+FAQ
+What will happen to the existing AI Assistant plugin?
+AI Assistant is no longer supported or updated after January 8, 2027. After this date, the plugin receives no fixes or new releases. Switch to Air in IDEs before the end of support. For details, refer to
+Air in IDEs and AI Assistant
+.
 How do I return to AI Assistant?
 If you switched to Air in IDEs from AI Assistant, you can make AI Assistant available again without disabling Air in IDEs. For instructions, refer to
 Return to AI Assistant
 .
+After January 8, 2027, you can still return to AI Assistant in the IDE versions that it supports, but the plugin receives no fixes or support.
 Which AI subscriptions and providers does Air in IDEs currently support?
 Air in IDEs supports JetBrains AI for
 compatible agents
@@ -160,6 +220,6 @@ Manage agent sessions
 â track running sessions and return to previous ones.
 Review and commit changes
 â review changes with code notes, generate commit messages, and resolve merge conflicts with an agent.
-02 December 2026
+10 December 2026
 Troubleshooting
 Quickstart guide

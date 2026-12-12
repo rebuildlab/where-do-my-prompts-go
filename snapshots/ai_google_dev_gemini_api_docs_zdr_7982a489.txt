@@ -128,6 +128,19 @@ expand_less
 Training restriction
 Customer data retention and achieving zero data retention
 What's next
+forum
+Chat with Gemini developers on
+Google AI Forum
+list
+Check out our
+changelog
+spark
+LLM? Read
+llms.txt
+markdown
+View page in
+Markdown
+Was this helpful?
 Press / to filter
 Enable Build notifications
 Disable Build notifications
