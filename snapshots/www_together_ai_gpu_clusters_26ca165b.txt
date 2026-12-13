@@ -114,6 +114,10 @@ VAST simplifies operations
 VAST's disaggregated architecture separates compute from storage for straightforward capacity expansion and a unified namespace. Built for enterprise environments where operational simplicity and broad feature coverage matter most.
 On-demand hourly rates and reserved capacity
 All prices are per GPU per hour.
+Limited offer
+Save 5% on H100 reservations
+Reserve for 31–90 days at $3.28 per GPU-hour (normally $3.45) for clusters starting by December 19.*
+Reserve now
 Hardware
 Preemptible
 ON-Demand
