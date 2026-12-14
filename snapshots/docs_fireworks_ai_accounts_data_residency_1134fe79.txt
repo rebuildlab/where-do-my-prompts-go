@@ -110,9 +110,7 @@ set to that region, or to a single region inside it. See
 Regions
 .
 Check what you already have before you save the setting:
-firectl
-deployment
-list
+firectl deployment list
 New deployments outside the region are rejected
 when you create them. The console’s deployment-create page shows a warning when a region is set.
 An account without allocated capacity in the region cannot create dedicated deployments there
@@ -143,21 +141,11 @@ open in console
 Select the region and save. The console asks you to confirm that your clients already use the endpoint and models shown for that region.
 Configure with firectl
 Set the region:
-firectl
-policy
-inference-and-dedicated-training-location
-set
-US
+firectl policy inference-and-dedicated-training-location set US
 Inspect the current setting:
-firectl
-policy
-inference-and-dedicated-training-location
-get
+firectl policy inference-and-dedicated-training-location get
 Remove the restriction and return the account to unrestricted serving:
-firectl
-policy
-inference-and-dedicated-training-location
-clear
+firectl policy inference-and-dedicated-training-location clear
 firectl policy residency
 is retired.
 Earlier firectl versions named this command
@@ -174,17 +162,11 @@ in
 updateMask
 :
 curl
--X
-PATCH
-\
-"https://api.fireworks.ai/v1/accounts/${
-ACCOUNT_ID
-}/policySettings?updateMask=residency"
+-X PATCH \
+"https://api.fireworks.ai/v1/accounts/${ACCOUNT_ID}/policySettings?updateMask=residency"
 \
 -H
-"Authorization: Bearer ${
-FIREWORKS_API_KEY
-}"
+"Authorization: Bearer ${FIREWORKS_API_KEY}"
 \
 -H
 "Content-Type: application/json"
