@@ -106,6 +106,7 @@ Audit logs
 4x+ included usage than Pro
 $70 monthly total credits for Pro+
 Access to Copilot Fusion Standard, High, and Max
+Best value
 Max
 For sustained, high-volume agent workflows with GitHub Copilot.
 $
@@ -117,7 +118,6 @@ Everything in Pro+ and:
 Priority access to new models and features
 2.9x+ included usage than Pro+
 $200 monthly total credits for Max
-Best value
 Compare all plan features
 Build what’s next
 Whether you're charged with scaling enterprise operations or boosting developer productivity, GitHub Copilot equips you to build what’s next.

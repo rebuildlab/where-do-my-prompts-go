@@ -222,7 +222,9 @@ HIPAA readiness controls can take up to an hour to apply after you accept the ag
 HIPAA error handling
 for the error and the client-side tool exception.
 Get help enabling in the Console
-If you’re an organization admin, whom to contact depends on the
+If you’re an organization admin,
+whom to contact
+depends on the
 HIPAA compliance
 card:
 If the
@@ -230,7 +232,8 @@ Enable
 button is disabled, contact
 Anthropic support
 or your account team.
-If you can’t see the card, contact the
+If you can’t see the card
+, contact the
 Anthropic sales team
 . Anthropic executes the BAA and enables HIPAA readiness for your organization.
 Contact sales (custom BAA)

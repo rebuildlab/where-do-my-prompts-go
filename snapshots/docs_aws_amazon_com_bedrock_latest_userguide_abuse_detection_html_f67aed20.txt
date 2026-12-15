@@ -19,10 +19,13 @@ For abuse detection purposes related to the following models, we will store inpu
 outputs as follows:
 For all OpenAI models other than GPT OSS Safeguard 120B, GPT OSS Safeguard
 20B, gpt-oss-120b, and gpt-oss-20b, classifier-flagged traffic will be retained
-for up to 30 days for automated offline abuse detection. Eligible customers may
-request full ZDR through their AWS account team.
+for up to 30 days for automated offline abuse detection. Eligible customers can
+turn on zero data retention (ZDR). For more information, see
+Zero data retention (ZDR) for OpenAI models (preview)
+.
 The following exception applies:
-GPT-6 Cyber requires data retention. OpenAI requires
+GPT-6 Cyber requires data retention. ZDR isn't
+available for this model. OpenAI requires
 that Amazon Bedrock keep the inputs and outputs that it retains from this model
 for 30 days. For more
 information about storing them in your own Amazon S3 bucket, see the public

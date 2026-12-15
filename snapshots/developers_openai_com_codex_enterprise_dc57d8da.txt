@@ -228,7 +228,7 @@ Review bundled skills, connectors, MCP servers, hooks, and the data and
 actions each capability requires.
 Test it with non-sensitive data and the least access it needs.
 Record who owns re-review and retirement.
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 in Codex in the ChatGPT desktop app, and through the Codex CLI plugin browser.
 They aren’t available in the IDE extension.
 ChatGPT and Codex share one universal public plugin directory; workspace
@@ -268,7 +268,7 @@ the organization’s retention policy, and test collection and deletion
 workflows against the current contract.
 Step 8: Verify and maintain the rollout
 Have a pilot user
-start a new Work task and continue it on another device
+start a new cloud task in the desktop app and continue it on another device
 .
 With the computer connected, check approvals, filesystem access, and network
 restrictions using an allowed action and a blocked action. Disconnect the

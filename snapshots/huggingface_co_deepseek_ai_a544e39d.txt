@@ -1,27 +1,25 @@
 AI & ML interests
 None defined yet.
 Recent Activity
-GeeeekExplorer
+msr2000
+updated
+a collection
+about 21 hours ago
+DeepSeek-V4
+doubility123
 new
 activity
-about 1 month ago
-deepseek-ai/DeepSeek-V4.1-Flash
+about 23 hours ago
+deepseek-ai/DeepSeek-V4.1-Flash-1214
 :
-Sync the chat template with the 16 October encoding.py, make it load in llama.cpp and transformers.js, and add a response template
-GeeeekExplorer
+Update README.md
+kaidong
 new
 activity
-about 1 month ago
-deepseek-ai/DeepSeek-V4.1-Flash-1017
+about 23 hours ago
+deepseek-ai/DeepSeek-V4.1-Flash-1214
 :
-Add a response template
-GeeeekExplorer
-new
-activity
-about 1 month ago
-deepseek-ai/DeepSeek-V4.1-Flash-1017
-:
-Add chat template
+Update README.md
 View all activity
 Papers
 DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression
@@ -41,7 +39,7 @@ Updated
 Jun 28
 •
 •
-83
+84
 2B
 •
 Updated
@@ -70,7 +68,7 @@ Updated
 Apr 27
 •
 •
-376
+378
 Text Generation
 •
 291B
@@ -86,7 +84,7 @@ Updated
 Apr 27
 •
 •
-367
+370
 Text Generation
 •
 1.6T
@@ -103,7 +101,7 @@ Updated
 Jun 28
 •
 •
-83
+84
 2B
 •
 Updated
@@ -132,7 +130,7 @@ Updated
 Apr 27
 •
 •
-376
+378
 Text Generation
 •
 291B
@@ -148,7 +146,7 @@ Updated
 Apr 27
 •
 •
-367
+370
 Text Generation
 •
 1.6T
@@ -177,7 +175,16 @@ Chat with DeepSeek Coder 33B
 🐬
 Generate code snippets and programming help via chat
 models
-106
+107
+Image-Text-to-Text
+•
+763B
+•
+Updated
+about 23 hours ago
+•
+•
+•
 Image-Text-to-Text
 •
 763B
@@ -205,7 +212,7 @@ Sep 1
 •
 •
 •
-905
+907
 Text Generation
 •
 1.7T
@@ -215,7 +222,7 @@ Aug 13
 •
 •
 •
-886
+889
 Text Generation
 •
 304B
@@ -242,7 +249,7 @@ Updated
 Jul 4
 •
 •
-545
+544
 2B
 •
 Updated
@@ -257,14 +264,7 @@ Jun 28
 •
 •
 4
-2B
-•
-Updated
-Jun 28
-•
-•
-3
-View 106
+View 107
 models
 datasets
 2

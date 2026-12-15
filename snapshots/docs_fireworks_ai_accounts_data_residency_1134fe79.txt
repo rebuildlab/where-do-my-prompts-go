@@ -2,8 +2,6 @@ Inference and Dedicated Training Location restricts inference and dedicated trai
 It does not change how your requests are routed. Turning it on will not move existing traffic into the region. This setting
 enforces
 all requests to be in the set region, and rejects the ones that are not.
-Enterprise feature.
-Inference and Dedicated Training Location is available on Enterprise accounts. Contact your Fireworks representative if you need this enabled.
 Only account
 Admins
 can change the location setting. Other roles can view the current setting but cannot change it.
@@ -81,6 +79,9 @@ None
 is the default. For a region that is not listed, contact
 sales
 .
+Using the US endpoint (
+us.api.fireworks.ai
+) for Serverless inference requires a US router.
 Before you switch it on
 A change to this setting takes effect as soon as you save it, and anything that does not match the region is rejected.
 Serverless
@@ -110,7 +111,9 @@ set to that region, or to a single region inside it. See
 Regions
 .
 Check what you already have before you save the setting:
-firectl deployment list
+firectl
+deployment
+list
 New deployments outside the region are rejected
 when you create them. The console’s deployment-create page shows a warning when a region is set.
 An account without allocated capacity in the region cannot create dedicated deployments there
@@ -141,11 +144,21 @@ open in console
 Select the region and save. The console asks you to confirm that your clients already use the endpoint and models shown for that region.
 Configure with firectl
 Set the region:
-firectl policy inference-and-dedicated-training-location set US
+firectl
+policy
+inference-and-dedicated-training-location
+set
+US
 Inspect the current setting:
-firectl policy inference-and-dedicated-training-location get
+firectl
+policy
+inference-and-dedicated-training-location
+get
 Remove the restriction and return the account to unrestricted serving:
-firectl policy inference-and-dedicated-training-location clear
+firectl
+policy
+inference-and-dedicated-training-location
+clear
 firectl policy residency
 is retired.
 Earlier firectl versions named this command
@@ -162,11 +175,17 @@ in
 updateMask
 :
 curl
--X PATCH \
-"https://api.fireworks.ai/v1/accounts/${ACCOUNT_ID}/policySettings?updateMask=residency"
+-X
+PATCH
+\
+"https://api.fireworks.ai/v1/accounts/${
+ACCOUNT_ID
+}/policySettings?updateMask=residency"
 \
 -H
-"Authorization: Bearer ${FIREWORKS_API_KEY}"
+"Authorization: Bearer ${
+FIREWORKS_API_KEY
+}"
 \
 -H
 "Content-Type: application/json"
