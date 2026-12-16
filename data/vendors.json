@@ -28,10 +28,10 @@
     },
     "retention": {
      "value": "30 days",
-     "detail": "Abuse monitoring logs up to 30 days. Stateful endpoints (Assistants, Conversations, vector stores, files) keep application state until you delete it.",
+     "detail": "Abuse monitoring logs up to 30 days. Stateful endpoints (Assistants, Conversations, vector stores, files) keep application state until you delete it. Audio output is stored as application state for up to 24 hours; the audio ID can be reused in multi-turn conversations for 1 hour after generation.",
      "quote": "By default, abuse monitoring logs are generated for all API feature usage and retained for up to 30 days, unless longer retention is required by law, or is reasonably necessary to protect our services or any third party from harm.",
      "source": "https://platform.openai.com/docs/guides/your-data",
-     "checked": "2026-10-21"
+     "checked": "2026-12-09"
     },
     "zdr": {
      "value": "on approval",
@@ -129,10 +129,10 @@
     },
     "hipaa_baa": {
      "value": "yes",
-     "detail": "Self-serve: eligible orgs sign the BAA and enable HIPAA readiness in the Claude Console. HIPAA readiness is permanent once enabled.",
-     "quote": "Eligible organizations can review and execute the BAA and enable HIPAA readiness directly from the Claude Console.",
+     "detail": "Self-serve: eligible orgs sign the BAA and enable HIPAA readiness in the Claude Console. HIPAA readiness is permanent once enabled. Enterprise Frontier Safeguards (EFS) is not a HIPAA-eligible service and is not covered under a Business Associate Agreement (BAA); do not send protected health information (PHI) to a workspace that uses EFS.",
+     "quote": "Eligible organizations can review and execute the BAA and enable HIPAA readiness directly from the Claude Console. … Enterprise Frontier Safeguards (EFS): EFS is not a HIPAA-eligible service and is not covered under your Business Associate Agreement (BAA). Do not send protected health information (PHI) to a workspace that uses EFS.",
      "source": "https://docs.anthropic.com/en/docs/build-with-claude/zero-data-retention",
-     "checked": "2026-10-21"
+     "checked": "2026-12-09"
     },
     "self_host": {
      "value": "no (hosted only)",
@@ -951,25 +951,25 @@
      "checked": "2026-10-21"
     },
     "retention": {
-     "value": "not logged by default",
-     "detail": "OpenRouter says it does not log prompts by default (prompt logging is opt-in). Provider-side retention varies by provider and is shown per endpoint.",
-     "quote": "Prompts are not logged by default.",
+     "value": "not logged by default (CSAM-flagged content kept)",
+     "detail": "OpenRouter says it does not log prompts by default (prompt logging is opt-in). It now also keeps content that is flagged for CSAM review. Provider-side retention varies by provider and is shown per endpoint.",
+     "quote": "Prompts are not logged by default, and OpenRouter retains content only if you opt in to logging or it is flagged for CSAM review.",
      "source": "https://openrouter.ai/enterprise",
-     "checked": "2026-10-21"
+     "checked": "2026-10-28"
     },
     "zdr": {
-     "value": "yes (routing filter)",
-     "detail": "Can enforce ZDR-only routing globally, per model group, per guardrail or per request. Endpoints with unclear policies are assumed to retain and train.",
-     "quote": "If OpenRouter is not able to establish or ascertain a clear policy for a provider or endpoint, we take a conservative stance and assume that the endpoint both retains and trains on data and mark it as such.",
+     "value": "yes (routing filter, provider.zdr; CSAM exception)",
+     "detail": "Can enforce ZDR-only routing in privacy settings, in guardrails, or per request with provider.zdr: true. Endpoints with unclear policies are assumed to retain and train. OpenRouter's own ZDR promise now has an exception: content can be kept when needed for CSAM review, reporting and legal preservation.",
+     "quote": "If OpenRouter is not able to establish or ascertain a clear policy for a provider or endpoint, we take a conservative stance and assume that the endpoint both retains and trains on data and mark it as such. … For inference content covered by OpenRouter’s ZDR policy, we do not retain prompts or responses after processing, except when you explicitly choose to have us store them or when retention is needed for CSAM review, reporting, and related legal preservation. … You can enforce Zero Data Retention (ZDR) routing in your privacy settings, in guardrails, or per request with provider.zdr: true.",
      "source": "https://openrouter.ai/docs/features/zdr",
-     "checked": "2026-10-21"
+     "checked": "2026-12-08"
     },
     "abuse_monitoring": {
-     "value": "depends on provider",
-     "detail": "Some providers that don't train still retain data for abuse scanning.",
-     "quote": "we do have some endpoints & providers who do not train on your data but do retain it (e.g. to scan for abuse or for legal reasons).",
+     "value": "CSAM screening on all requests, including ZDR; otherwise depends on provider",
+     "detail": "OpenRouter says it will screen every inference request, ZDR traffic included, for CSAM while the request is in flight. Flagged content may be kept for human review, reporting and preservation where the law requires it. The page calls this a planned update dated 27 Oct 2026 and gives no separate start date. Beyond that, some providers that don't train still retain data for abuse scanning.",
+     "quote": "OpenRouter will screen all inference requests, including ZDR traffic, for child sexual abuse material (CSAM) in flight. Content flagged as potential CSAM may be retained for human review, reporting, and preservation where required by law. … we do have some endpoints & providers who do not train on your data but do retain it (e.g. to scan for abuse or for legal reasons).",
      "source": "https://openrouter.ai/docs/features/zdr",
-     "checked": "2026-10-21"
+     "checked": "2026-10-28"
     },
     "residency": {
      "value": "EU or US (Business/Enterprise)",

@@ -1,12 +1,68 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "vendor": "Mistral AI (Studio / API)",
+      "slug": "mistral",
+      "field": "trains_by_default",
+      "summary": "Removed the Labs and Public Preview exception from the training article. The training opt-out no longer has that exception; the article no longer says Labs and Public Preview models are excluded from the opt-out.",
+      "source": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models"
+    },
+    {
+      "date": "2026-12-09",
+      "vendor": "OpenAI API",
+      "slug": "openai-api",
+      "field": "retention",
+      "summary": "Audio output is now stored as application state for up to 24 hours (was 1 hour). The audio ID can be reused in multi-turn conversations for 1 hour after generation.",
+      "source": "https://platform.openai.com/docs/guides/your-data"
+    },
+    {
+      "date": "2026-12-09",
+      "vendor": "Anthropic API (Claude)",
+      "slug": "anthropic-api",
+      "field": "hipaa_baa",
+      "summary": "Enterprise Frontier Safeguards (EFS) is not a HIPAA-eligible service and is not covered under a BAA; do not send PHI to a workspace that uses EFS. The HIPAA BAA field remains yes for eligible organizations.",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/zero-data-retention"
+    },
+    {
+      "date": "2026-12-08",
+      "vendor": "OpenRouter",
+      "slug": "openrouter",
+      "field": "zdr",
+      "summary": "ZDR routing can be enforced in privacy settings, in guardrails, or per request with provider.zdr: true.",
+      "source": "https://openrouter.ai/docs/features/privacy-and-logging"
+    },
+    {
       "date": "2026-12-01",
       "vendor": "Anthropic API (Claude)",
       "slug": "anthropic-api",
       "field": "zdr",
       "summary": "The Claude API page now describes three data-handling arrangements: legacy zero data retention (Legacy ZDR), HIPAA readiness, and Enterprise Frontier Safeguards (EFS ZDR), which is in beta. While EFS ZDR rolls out, references to \"ZDR\" elsewhere in Anthropic's documentation mean Legacy ZDR. Covered Models still require 30-day retention and are not available under Legacy ZDR unless Anthropic expressly authorizes it.",
       "source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+    },
+    {
+      "date": "2026-10-28",
+      "vendor": "OpenRouter",
+      "slug": "openrouter",
+      "field": "zdr",
+      "summary": "OpenRouter's own ZDR policy now has a CSAM exception: content can be kept when needed for CSAM review, reporting and legal preservation. ZDR-only routing is still available.",
+      "source": "https://openrouter.ai/docs/features/zdr"
+    },
+    {
+      "date": "2026-10-28",
+      "vendor": "OpenRouter",
+      "slug": "openrouter",
+      "field": "abuse_monitoring",
+      "summary": "OpenRouter announced CSAM screening of all inference requests, including ZDR traffic, in flight. Flagged content may be kept for human review and reporting. Provider-side abuse retention still varies.",
+      "source": "https://openrouter.ai/docs/features/zdr"
+    },
+    {
+      "date": "2026-10-28",
+      "vendor": "OpenRouter",
+      "slug": "openrouter",
+      "field": "retention",
+      "summary": "Prompts are still not logged by default, but OpenRouter now also keeps content flagged for CSAM review.",
+      "source": "https://openrouter.ai/enterprise"
     },
     {
       "date": "2026-10-25",
