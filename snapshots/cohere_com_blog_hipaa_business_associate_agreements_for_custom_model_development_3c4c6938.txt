@@ -55,6 +55,10 @@ AI isn’t a shortcut.
 It’s how business gets ahead.
 Contact sales
 Read this next
+Enterprise AI
+Air-gapped AI: How it works, security benefits, and limitations
+Dec 16, 2026
+8 min read
 Research
 How Cohere’s AI helps Lemy support frontline workers
 Dec 07, 2026
@@ -64,7 +68,3 @@ AI for Developers
 Introducing Transcribe 2 — the new frontier for open-weight speech recognition
 Dec 07, 2026
 8 min read
-Research
-The Cohere effect: researchers shape AI's understanding of humanity
-Dec 04, 2026
-4 min read

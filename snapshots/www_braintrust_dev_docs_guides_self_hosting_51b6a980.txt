@@ -39,6 +39,8 @@ Upgrade to Terraform module v6
 : Move AWS API traffic from Lambda to ECS.
 Upgrade to Terraform module v7
 : Route AWS API traffic to ECS and deploy the Gateway by default.
+Upgrade to Terraform module v8
+: Upgrade your AWS data plane and choose a Loop sandbox migration path.
 How it works
 Braintrust’s architecture has two main components:
 The

@@ -3,7 +3,9 @@ Pricing
 .
 Contact our sales team
 if you want a license key to trial LangSmith in your environment.
-Self-hosted LangSmith runs the LangSmith platform in your own infrastructure so that trace and operational data stay in your environment. The base installation includes
+Self-hosted LangSmith runs the LangSmith platform in your own infrastructure so that trace and operational data stay in your environment. For what LangChain provides and what you own, see the
+self-hosted shared responsibility model
+. The base installation includes
 observability
 ,
 evaluation

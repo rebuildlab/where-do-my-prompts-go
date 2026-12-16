@@ -9,7 +9,7 @@ Zero Data Retention does not apply to Batch API, which requires dataset storage
 Zero Data Retention does not apply to Responses API when the API request has
 store=True
 (the default)
-Enterprise account admins can additionally turn on the
+Account admins can additionally turn on the
 Zero Data Retention policy
 to reject requests and jobs that would persist or log customer content.
 Response API data retention

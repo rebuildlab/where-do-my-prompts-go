@@ -36,7 +36,7 @@ Audit & Access Logs
 Workload isolation
 Dedicated workloads run in logically isolated environments, preventing cross-customer access or data leakage.
 Secure Training
-Fireworks enables secure model training, including fine-tuning and reinforcement learning, while maintaining customer control over sensitive components and data. Training workflows can persist datasets, checkpoints, traces, and trained model artifacts. Enterprise account admins can turn on the
+Fireworks enables secure model training, including fine-tuning and reinforcement learning, while maintaining customer control over sensitive components and data. Training workflows can persist datasets, checkpoints, traces, and trained model artifacts. Account admins can turn on the
 Zero Data Retention policy
 for Training to reject training jobs and dataset uploads.
 Customer-Controlled Architecture:

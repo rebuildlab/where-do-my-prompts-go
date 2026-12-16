@@ -1,3 +1,4 @@
+Documentation index: https://learn.microsoft.com/llms.txt
 Read in English
 Edit
 Note
@@ -51,8 +52,10 @@ Azure OpenAI in Azure Government
 Model highlights
 Models
 Description
-GPT-6.2 series
+GPT-6.3 series
 NEW
+gpt-6.3-astra
+GPT-6.2 series
 gpt-6.2-astra
 ,
 NEW
@@ -76,7 +79,6 @@ gpt-5.6-terra
 ,
 gpt-5.6-luna
 GPT-chat-latest (preview)
-NEW
 gpt-chat-latest
 Preview
 GPT-5.5 series
@@ -268,6 +270,51 @@ Preview lifecycle
 and standard notice periods. The team is also evaluating ways to simplify how customers access continuously updated models over time, but current behavior remains unchanged as that work continues.
 Caution
 Microsoft doesn't recommend using preview models in production. Preview model deployments are upgraded to either future preview versions or to the latest stable, generally available version. Models that are designated preview don't follow the standard Azure OpenAI model lifecycle.
+GPT-6.3
+For information about model availability across all regions, grouped by deployment category, see
+Region availability for Foundry Models sold by Azure
+.
+Capabilities
+Model ID
+Description
+Context Window
+Max Output Tokens
+Training Data (up to)
+gpt-6.3-astra
+(2026-12-11)
+-
+Reasoning
+-
+Responses API
+.
+-
+Persistent reasoning
+(experimental, Responses API only).
+-
+Multi-agent orchestration
+(preview).
+- Chat Completions API.
+- Structured outputs.
+- Text and image input with text output.
+- Functions, tools, and parallel tool calling (Responses API only).
+- Reasoning effort and verbosity.
+-
+Computer use
+-
+Full summary of capabilities
+.
+1,050,000
+Input: 922,000
+Output: 128,000
+128,000
+May 2026
+Note
+At launch, Microsoft Foundry accepts only text and images for
+gpt-6.3-astra
+but not audio or video. The model itself supports text, images, and audio input. To handle video input, the Responses API extracts the audio track and samples image frames, then sends both to the model.
+Enabling
+text watermarking
+might affect performance. Test it with your workload to assess the impact.
 GPT-6.2
 For model availability across all regions, grouped by deployment category, see
 Region availability for Foundry Models sold by Azure

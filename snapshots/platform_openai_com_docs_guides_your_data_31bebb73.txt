@@ -243,6 +243,36 @@ None
 Yes
 No
 /v1/chat/completions
+The
+store
+parameter controls whether the API saves a chat completion for later retrieval, distillation, or evals. It doesn’t change
+abuse monitoring retention
+.
+If you omit
+store
+, the API uses the
+API call logging
+setting for your project in
+Data controls
+. Set
+store: false
+to skip saving a completion for a specific request, even when the project setting would otherwise save it.
+API call logging setting
+Effective value when you omit
+store
+Enabled per call (default for new organizations)
+false
+Enabled for all projects
+true
+Enabled for selected projects
+true
+for selected projects,
+false
+for others
+Disabled
+false
+, even if you send
+store: true
 OpenAI stores audio output as application state for up to 24 hours. You can reuse the audio ID in
 multi-turn conversations
 for 1 hour after generation.

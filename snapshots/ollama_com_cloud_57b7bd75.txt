@@ -1,58 +1,57 @@
 Pricing
 Pay as you go
-$0
 Pay per token for every cloud model.
-Includes:
+$0
+Get started
+No commitment. Cancel anytime.
 Run models locally
 No subscription
 3 concurrent requests
 No service fees
-Get started
 Pro
-Max
-$20
-/ mo. or $200/yr billed
-annually
+For building every day.
 $16.67
-/ mo. billed annually
-For shorter, well-defined day-to-day tasks
-$100
-/ mo.
-For power users who run multiple agents simultaneously
+/month
+$20
+/month
+Get Pro
+Get Pro
+$200 billed annually.
+No commitment. Cancel anytime.
 Everything in Pay as you go, plus:
 $60 of usage credits per month
 Access to larger pro models
-Fast mode
-(coming soon)
-Get Pro
+Max
+For running multiple agents simultaneously.
+$100
+/month
+Get Max
+No commitment. Cancel anytime.
 Everything in Pro, plus:
 $300 of usage credits per month
 Early access to the newest models
 10 concurrent requests
-Get Max
 Team
-Early access
+One account for your team with shared billing, usage and spend tracked by user and API key.
 $500
-/ mo.
-For teams scaling with open models
+/month
+Get Team
+No commitment. Cancel anytime.
 Everything in Pro, plus:
 Unlimited users
 $1,000 of usage credits per month, shared across the team
 Centralized billing and administration
 Priority support
-Shared projects, skills, and instructions
-(coming soon)
-Get Team
+Shared projects, skills, and instructions (coming soon)
 Enterprise
+Control who uses which models and what they spend with SSO and reserved capacity.
 Custom
-For larger teams with volume usage pricing
+Contact us
 Everything in Team, plus:
-Model access controls
-Limit team access to specific models
+Model access controls: limit team access to specific models
 Set cost budgets for users and API keys
 Private Slack channel with dedicated support
 Custom security questionnaires
-Contact us
 Model pricing
 Pay as you go with usage credits. Prices are per million tokens.
 Off-peak pricing apply outside 12:00 and 18:00 UTC on weekdays and all day on weekends.
@@ -183,8 +182,7 @@ Does joining a team change my personal account?
 Ollama creates a separate team account for you when you join. You can switch between your team and personal accounts with the same login.
 Models
 Which models are available?
-See the full list of cloud-enabled models
-here
+Browse all cloud-enabled models
 .
 Do models support tool calling?
 Yes. Cloud models that are trained to support tools are tested for tool calling and with real agent workflows before they go live. If something isn't working, let us know at
@@ -209,7 +207,6 @@ How do usage credits work?
 Every plan, including Pay as you go, can buy usage credits. Ollama uses included plan credits first, then draws from the purchased usage credit balance. Team usage draws from one balance shared by the organization.
 How do I know when I've hit my limit?
 Check your usage
-here
 anytime. On paid plans, Ollama sends an email reminder at 90% of your included monthly usage. You can turn this off in settings.
 How many requests can I run at once?
 Concurrency limits ensure dedicated capacity for workflows that need multiple requests running simultaneously. Pay as you go and Pro include 3 concurrent requests, and Max and Team 10.

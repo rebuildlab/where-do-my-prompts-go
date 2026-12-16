@@ -137,7 +137,7 @@ Only where the job runs is enforced.
 Where its checkpoints and outputs are stored is not.
 Configure in the console
 Account admins can set the location restriction in the Fireworks console at
-Settings → Governances → Inference and Dedicated Training Location
+Settings → Governance → Inference and Dedicated Training Location
 (
 open in console
 ).
