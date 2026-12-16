@@ -43,9 +43,21 @@ Remote session transcripts
 Retention and deletion
 . The Compliance API does not capture local sessions for which ZDR is in effect. For organizations with HIPAA readiness enabled, it captures Cowork and Claude Code local sessions only and stores their transcripts for 30 days.
 Legacy zero data retention (Legacy ZDR)
-Under a Legacy ZDR arrangement, Anthropic does not store customer prompts or responses at rest after the API response is returned. To request ZDR for your organization, contact the
+Under a Legacy ZDR arrangement, Anthropic does not store customer prompts or responses at rest after the API response is returned, except where needed to comply with law or combat misuse. For what Anthropic still retains under a ZDR agreement, see Anthropic’s
+zero data retention article
+.
+Whom to contact for ZDR depends on your platform:
+Claude API:
+Contact the
 Anthropic sales team
-. ZDR is enabled per organization; each new organization requires ZDR to be enabled separately by your account team, and enablement does not automatically extend to other organizations under the same account.
+.
+Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS:
+Contact your Anthropic account representative.
+Claude in Microsoft Foundry:
+See
+Legacy ZDR on Claude in Microsoft Foundry
+, which also says where ZDR is enabled.
+On the Claude API, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed), ZDR is enabled for each organization. Your Anthropic account team must enable it for each new organization. ZDR does not automatically extend to other organizations under the same account.
 Organizations with a ZDR arrangement cannot call the Claude API directly from a browser: the API rejects their cross-origin (CORS) requests. To call the API from a web application, send the requests from your own back end. See
 Browser-based applications
 .
@@ -62,10 +74,16 @@ What Legacy ZDR does not cover
 .
 Claude Platform on AWS:
 Claude Platform on AWS
-follows the same data retention policy as the first-party Claude API. ZDR is available on request; contact your Anthropic account representative to enable it.
+follows the same data retention policy as the first-party Claude API. ZDR is available on request.
 Claude Models on Google Cloud (Anthropic managed):
 Claude Models on Google Cloud (Anthropic managed)
-follows the same data retention policy as the first-party Claude API. ZDR is available on request; contact your Anthropic account representative to enable it.
+follows the same data retention policy as the first-party Claude API. ZDR is available on request.
+Claude in Microsoft Foundry:
+Legacy ZDR is available on
+Claude in Microsoft Foundry
+to eligible customers, on request and subject to Anthropic’s approval. For details, see
+Legacy ZDR on Claude in Microsoft Foundry
+.
 What Legacy ZDR does not cover
 Claude Console:
 Any usage in the Claude Console, including playground.
@@ -122,8 +140,10 @@ HIPAA readiness on Claude Models on Google Cloud (Anthropic managed)
 .
 Claude in Microsoft Foundry:
 Claude in Microsoft Foundry
-(Hosted on Anthropic or Hosted on Azure) is an eligible service for customers with a BAA with Anthropic plus the HIPAA configuration enabled on the Azure subscription. Request the HIPAA configuration through your Anthropic account team. For requirements and covered features, see the
-HIPAA Implementation Guide
+is an eligible service under either
+hosting option
+when you meet the HIPAA readiness requirements for Microsoft Foundry. For those requirements, whom to ask, and where to find the covered features, see
+HIPAA readiness on Claude in Microsoft Foundry
 .
 What HIPAA readiness does not cover
 Claude consumer products:
@@ -293,12 +313,15 @@ Data retention
 page (
 platform.claude.com/data-controls/retention
 ) and select the workspace from the dropdown menu at the top of the page.
-2
-Turn on 30-day data retention
-
 In the default workspace, 30-day retention can also cover
 requests from people who didn’t choose a workspace
 .
+2
+Turn on 30-day data retention
+
+If your
+Business Associate Agreement (BAA)
+covers protected health information (PHI) only when you use ZDR, don’t send PHI through a workspace with 30-day retention.
 Select
 Standard data retention
 (30-day retention) and click
@@ -451,9 +474,7 @@ MCP tunnels
 /v1/tunnels
 No
 No
-Research preview. The MCP tunnels security page describes the data-flow boundary and subprocessor details.
-Learn more
-about MCP tunnels (ZDR)
+Research preview. The Security model section of the MCP tunnels on Claude Platform page describes the data-flow boundary and subprocessor details.
 Mid-conversation system messages
 /v1/messages
 with
@@ -713,7 +734,6 @@ OpenTelemetry export
 /v1/organizations/telemetry_destinations
 Yes
 No
-Beta.
 Spans have the same ZDR eligibility as the feature that produces them. HIPAA organizations can export metadata. SDK spans go directly from your environment to your exporter. After delivery, the data is held by the service that you chose, outside Anthropic, under that service’s retention and access controls.
 User profiles
 /v1/user_profiles
@@ -735,7 +755,9 @@ Nothing blocks the request unless the
 feature eligibility table
 says otherwise. Features marked “No” for Legacy ZDR are fundamentally stateful: the Batch API stores your jobs, the Files API stores your files, and code execution runs in persistent containers. Data for these features is retained according to the feature’s documented policy. Using them is a choice to step outside your Legacy ZDR arrangement for that specific data.
 Contact your Anthropic account representative to discuss deletion options for non-ZDR features.
-ZDR prevents customer data from being stored at rest after the API response is returned. HIPAA readiness involves a broader set of privacy and security safeguards that protect PHI throughout its lifecycle, including encryption, access controls, and audit logging. Under HIPAA readiness, data can be retained with these safeguards in place rather than requiring immediate deletion. The two arrangements cover different feature sets; see the
+ZDR prevents customer prompts and responses from being stored at rest after the API response is returned, except where needed to comply with law or combat misuse. Under
+HIPAA readiness
+, data can be retained with safeguards that protect PHI. The two arrangements cover different feature sets. See the
 feature eligibility table
 .
 No. HIPAA-ready API access is designed as an alternative to ZDR for organizations handling PHI. With HIPAA readiness enabled, you get access to supported API features while maintaining the privacy and security protections that HIPAA requires.
@@ -785,8 +807,10 @@ For full details on ZDR for Claude Code on Claude Enterprise, including disabled
 Claude Code ZDR documentation
 . That documentation applies to Claude Enterprise organizations only and does not describe the Legacy ZDR arrangement for the Claude API.
 No, Claude for Excel is not currently ZDR-eligible.
-To request a ZDR arrangement, contact the
+On the Claude API, contact the
 Anthropic sales team
+. For other platforms, see
+Legacy zero data retention (Legacy ZDR)
 .
 Related resources
 Privacy Policy

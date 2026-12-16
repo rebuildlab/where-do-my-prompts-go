@@ -169,6 +169,9 @@ minimum versions for self-hosting dependencies
 . To provision the cluster, datastores, and Helm release together, use
 Deploy with Terraform
 instead of the Helm-only guide.
+To install through a guided console instead of editing Helm values yourself, use
+Mission Control
+. Its guided install has its own version and storage requirements, so check them before you start.
 2
 (Optional) Add features
 After the base platform is running, enable the optional features your use case requires from the

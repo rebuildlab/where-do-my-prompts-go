@@ -47,8 +47,8 @@ JetBrains AI Platform Terms of Service
 apply.
 Air in IDEs does not enable AI features automatically and requires no login until you authorize an agent.
 Control over AI in the IDE
-Organizations can manage Air in IDEs centrally through
-JetBrains Console
+Organizations can manage Air in IDEs centrally through the
+JetBrains Air web app
 or
 JetBrains IDE Services
 and control which agents and providers are available to their users:
@@ -149,7 +149,7 @@ After January 8, 2027, you can still return to AI Assistant in the IDE versions 
 Which AI subscriptions and providers does Air in IDEs currently support?
 Air in IDEs supports JetBrains AI for
 compatible agents
-, as well as a set of third-party providers configured with the credentials they require. You can also use an agentâs own authorization when supported.
+, as well as a set of third-party providers configured with the credentials they require. You can also use an agent's own authorization when supported.
 A Claude subscription cannot be used to authorize Claude Agent in the chat
 surface
 . To use Claude Agent, select JetBrains AI or configure Anthropic API-key authentication with API billing.
@@ -175,7 +175,7 @@ JetBrains IDE Services
 and disables
 AI Enterprise
 in the profile assigned to you, Air in IDEs is disabled in the same way.
-If your organization manages AI access in JetBrains Console and turns it off for you, you lose access to the organization workspace: you can no longer spend its credits or start cloud runs. After you restart the IDE, the organization workspace no longer appears among the authorization sources. Air in IDEs does not switch to another authorization source automatically. Depending on the AI settings of your organization, other authorization methods, such as the own authorization of an agent or a third-party provider, can remain available.
+If your organization manages AI access in the JetBrains Air web app and turns it off for you, you lose access to the organization workspace: you can no longer spend its credits or start cloud runs. After you restart the IDE, the organization workspace no longer appears among the authorization sources. Air in IDEs does not switch to another authorization source automatically. Depending on the AI settings of your organization, other authorization methods, such as the own authorization of an agent or a third-party provider, can remain available.
 To request access, contact your organization administrator.
 For instructions on turning off Air in IDEs on specific machines or enforcing the policies of your organization, refer to
 Manage Air in IDEs on user machines
@@ -221,5 +221,5 @@ Manage agent sessions
 Review and commit changes
 â review changes with code notes, generate commit messages, and resolve merge conflicts with an agent.
 10 December 2026
-Troubleshooting
+Quickstart for organizations
 Quickstart guide

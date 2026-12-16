@@ -1,4 +1,6 @@
-Copyright (c) 2023, Intercom, Inc. (legal@intercom.io) with Reserved Font Name "Inter".
+Copyright (c) 2023, Intercom, Inc. (
+legal@intercom.io
+) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 Skip to main content
 English

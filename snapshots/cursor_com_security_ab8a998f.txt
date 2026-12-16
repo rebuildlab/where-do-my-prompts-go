@@ -1,6 +1,6 @@
 Keeping your source code and developer environment secure is important to us. This page outlines how we approach security for Cursor.
-Please submit potential vulnerabilities via email to
-security-reports@cursor.com
+Please submit potential vulnerabilities through our public bug bounty program on
+HackerOne
 . For any other security-related questions, contact us at
 security@cursor.com
 .
@@ -64,10 +64,10 @@ You can delete your account at any time from the Settings dashboard -- see our
 account deletion guide
 for instructions.
 For additional assistance with account deletion, contact customer support at
-hi@cursor.com
+privacy@spacexsi.com
 .
 #
 Vulnerability disclosures
-If you believe you have found a vulnerability in Cursor, please submit a report to
-security-reports@cursor.com
-. We acknowledge vulnerability reports within 5 business days and address them as soon as we are able. Critical incidents are communicated via email to affected users.
+If you believe you have found a vulnerability in Cursor, please submit a report through our public bug bounty program on
+HackerOne
+. See the program policy for scope, submission requirements, and response timelines. Critical incidents are communicated via email to affected users.
