@@ -8,16 +8,16 @@ Meet grok-4.7
 https:/
 /
 api.
-x.
-ai
+grok.
+com
 is the global endpoint. SpaceXSI may route requests between regions for capacity or reliability, so the processing location is not guaranteed.
 If you need API request handling and model inference to happen in the United States, use the US regional endpoint,
 https:/
 /
 us.
 api.
-x.
-ai/
+grok.
+com/
 v1
 . It is available to every team, and your existing API keys work on both endpoints.
 The US endpoint currently serves two models,
@@ -35,8 +35,8 @@ https:/
 /
 us.
 api.
-x.
-ai/
+grok.
+com/
 v1
 ; the Python SDK (
 xai_
@@ -44,8 +44,8 @@ sdk
 ) takes the bare host,
 us.
 api.
-x.
-ai
+grok.
+com
 .
 import
 { Grok }
@@ -60,7 +60,7 @@ Grok
 ({
 baseURL
 :
-'https://us.api.x.ai/v1'
+'https://us.api.grok.com/v1'
 ,
 });
 const
@@ -112,7 +112,7 @@ XAI_API_KEY
 ,
 baseURL
 :
-'https://us.api.x.ai/v1'
+'https://us.api.grok.com/v1'
 ,
 });
 const
@@ -157,7 +157,7 @@ getenv
 ),
 base_url
 =
-"https://us.api.x.ai/v1"
+"https://us.api.grok.com/v1"
 ,
 )
 response
@@ -200,7 +200,7 @@ XAI_API_KEY
 ,
 baseURL
 :
-'https://us.api.x.ai/v1'
+'https://us.api.grok.com/v1'
 ,
 });
 const
@@ -227,7 +227,7 @@ console
 response
 .output_text);
 curl
-https://us.api.x.ai/v1/responses
+https://us.api.grok.com/v1/responses
 \
 -H
 "Authorization: Bearer $XAI_API_KEY"
@@ -265,7 +265,7 @@ getenv
 ),
 api_host
 =
-"us.api.x.ai"
+"us.api.grok.com"
 ,
 )
 chat
@@ -304,8 +304,8 @@ GET https:/
 /
 us.
 api.
-x.
-ai/
+grok.
+com/
 v1/
 models
 always show the current list. Requesting a model that is not on that list, including
@@ -338,8 +338,8 @@ https:/
 /
 us.
 api.
-x.
-ai/
+grok.
+com/
 v1
 , SpaceXSI guarantees that the following happen in the United States:
 Handling of the request by SpaceXSI's API servers.

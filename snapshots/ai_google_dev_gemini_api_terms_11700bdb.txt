@@ -415,18 +415,14 @@ Grounding with Google Maps
 Hardware Safety
 Disclaimers
 forum
-Chat with Gemini developers on
-Google AI Forum
+Developer forum
 list
-Check out our
-changelog
+Changelog
 spark
-LLM? Read
 llms.txt
 markdown
-View page in
-Markdown
-Was this helpful?
+View Markdown
+Helpful?
 Press / to filter
 Enable Build notifications
 Disable Build notifications

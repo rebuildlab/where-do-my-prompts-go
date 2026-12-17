@@ -10,7 +10,7 @@ Zero Data Retention does not apply to Responses API when the API request has
 store=True
 (the default)
 Account admins can additionally turn on the
-Zero Data Retention policy
+Data Retention Controls
 to reject requests and jobs that would persist or log customer content.
 Response API data retention
 For the Response API specifically, Fireworks retains conversation data with the following policy when the API request has

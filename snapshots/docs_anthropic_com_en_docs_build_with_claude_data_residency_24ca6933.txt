@@ -1,29 +1,24 @@
-Data residency
 Models
-
 All latest models
-
-Limited support for other models; see details
+Some other models
 APIs
-
 Messages API
-
 Managed Agents
-Cloud platforms
-
+Platforms
 Claude API
-
 Claude Platform on AWS
-
-Claude Models on Google Cloud
+Google Cloud
 Anthropic managed
-Data handling
-
 ZDR
-ZDR eligible
-
+Eligible
 HIPAA
-HIPAA eligible
+Eligible
+Pricing
+See rates
+
+Availability details
+Details
+
 
 Usage differs by product
 
@@ -723,8 +718,6 @@ inference_geo
 let
 client
 =
-anthropic
-::
 Client
 ::
 from_env
@@ -745,21 +738,33 @@ params
 =
 MessageCreateParams
 ::
-new
+builder
+()
+.
+model
 (
 Model
 ::
 ClaudeOpus5_5
-, [
-question
-],
+)
+.
+max_tokens
+(
 1024
 )
+.
+messages
+([
+question
+])
 .
 inference_geo
 (
 "us"
-);
+)
+.
+build
+();
 let
 response
 =
@@ -1056,98 +1061,88 @@ Learn about workspace configuration.
 Usage and Cost Analytics API
 Track usage and costs by inference geo.
 Availability
-Data residency
 Cloud platform
 Claude API
 APIs
-
 Messages API
-
 Managed Agents
-Models
-
-Claude Fable 5.2, Fable 5.1, Fable 5
-
-Claude Mythos 5.2, Mythos 5.1, Mythos 5, Mythos Preview
-
-Claude Opus 5.5, Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
-
-Claude Sonnet 5.5, Sonnet 5, Sonnet 4.6
-
+Latest models
+Claude Fable 5.2
+Claude Mythos 5.2
+Claude Opus 5.5
+Claude Sonnet 5.5
 Claude Haiku 5.5
+Additional models
+Claude Fable 5.1, Fable 5
+Claude Mythos 5.1, Mythos 5, Mythos Preview
+Claude Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
+Claude Sonnet 5, Sonnet 4.6
 Claude Platform on AWS
 APIs
-
 Messages API
 Workspace geo is not configurable.
-
 Managed Agents
 Workspace geo is not configurable; Managed Agents sessions there run with workspace geo “us”.
-Models
-
-Claude Fable 5.2, Fable 5.1, Fable 5
-
-Claude Opus 5.5, Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
-
-Claude Sonnet 5.5, Sonnet 5, Sonnet 4.6
-
+Latest models
+Claude Fable 5.2
+Claude Opus 5.5
+Claude Sonnet 5.5
 Claude Haiku 5.5
+Additional models
+Claude Fable 5.1, Fable 5
+Claude Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
+Claude Sonnet 5, Sonnet 4.6
 Claude Models on Google Cloud (Anthropic managed)
 API
-
 Messages API
-Models
-
-Claude Fable 5.2, Fable 5.1, Fable 5
-
-Claude Mythos 5.2, Mythos 5.1, Mythos 5
-
-Claude Opus 5.5, Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
-
-Claude Sonnet 5.5, Sonnet 5, Sonnet 4.6
-
+Latest models
+Claude Fable 5.2
+Claude Mythos 5.2
+Claude Opus 5.5
+Claude Sonnet 5.5
 Claude Haiku 5.5
+Additional models
+Claude Fable 5.1, Fable 5
+Claude Mythos 5.1, Mythos 5
+Claude Opus 5, Opus 4.8, Opus 4.7, Opus 4.6
+Claude Sonnet 5, Sonnet 4.6
 Note
 Workspace geo and the workspace’s inference geo settings are not configurable.
 Data handling
 Data handling overview
 
-Applicable endpoints
+Endpoints
 /v1/messages
 with
 inference_geo
 Zero data retention
-
 Eligible
 Excludes
 Covered Models
 HIPAA
-
 Eligible
 Was this page helpful?
-Data residency
+
+Discuss with Claude
+Open as Markdown
 Models
-
 All latest models
-
-Limited support for other models; see details
+Some other models
 APIs
-
 Messages API
-
 Managed Agents
-Cloud platforms
-
+Platforms
 Claude API
-
 Claude Platform on AWS
-
-Claude Models on Google Cloud
+Google Cloud
 Anthropic managed
-Data handling
-
 ZDR
-ZDR eligible
-
+Eligible
 HIPAA
-HIPAA eligible
+Eligible
+Pricing
+See rates
+
+Availability details
+Details
+

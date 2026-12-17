@@ -22,7 +22,9 @@ Run several agent sessions at the same time and follow them in one tool window, 
 Presets for different tasks
 Save an agent, model, and operation mode as a named preset and reuse it instead of configuring each session. For example, keep one preset for small changes and another for larger, multi-step work.
 How it works
-Air in IDEs runs agents on your machine and communicates with ACP-compatible agents through the
+Air in IDEs runs agents on your machine, or on JetBrains infrastructure with
+cloud runs
+. It communicates with ACP-compatible agents through the
 Agent Client Protocol (ACP)
 . CLI agents run in their own terminal interface. Because ACP is a standard interface, compatible agents can work without a dedicated integration.
 Agents become available to Air in IDEs in two ways:
@@ -121,7 +123,7 @@ JetBrains AI license and quota
 Agents that support JetBrains AI work with your JetBrains AI license and quota. For more information, refer to
 Use JetBrains AI
 and
-Check how many AI credits are left
+Track AI credits and session cost
 .
 API keys of AI providers
 You can use your own API keys of AI providers, such as Anthropic, OpenAI, Gemini, or OpenRouter. For more information, refer to
@@ -137,15 +139,18 @@ tool window and select
 Submit Feedback
 .
 FAQ
-What will happen to the existing AI Assistant plugin?
-AI Assistant is no longer supported or updated after January 8, 2027. After this date, the plugin receives no fixes or new releases. Switch to Air in IDEs before the end of support. For details, refer to
+Can I keep using AI Assistant?
+Yes, but AI Assistant is no longer supported or updated after January 8, 2027. After this date, it stays available for IDE versions 2026.3 and earlier, without fixes or support. For details, refer to
 Air in IDEs and AI Assistant
 .
-How do I return to AI Assistant?
 If you switched to Air in IDEs from AI Assistant, you can make AI Assistant available again without disabling Air in IDEs. For instructions, refer to
 Return to AI Assistant
 .
-After January 8, 2027, you can still return to AI Assistant in the IDE versions that it supports, but the plugin receives no fixes or support.
+How can I access Air in IDEs?
+How you get Air in IDEs depends on the version of your IDE:
+In 2026.2 versions of JetBrains IDEs, you need to install the Air in IDEs plugin from JetBrains Marketplace.
+Starting from version 2026.3, the plugin is bundled with JetBrains IDEs, so you do not need to install it.
+The plugin is available in JetBrains IDEs except for Android Studio. It does not require a separate license.
 Which AI subscriptions and providers does Air in IDEs currently support?
 Air in IDEs supports JetBrains AI for
 compatible agents
@@ -156,38 +161,12 @@ surface
 To use your Claude subscription, run Claude Code in the terminal surface, which Air in IDEs opens as a full-screen editor tab. For more information, refer to
 Use Claude subscription
 .
-How can I access Air in IDEs?
-How you get Air in IDEs depends on the version of your IDE:
-In 2026.2 versions of JetBrains IDEs, you need to install the Air in IDEs plugin from JetBrains Marketplace.
-Starting from version 2026.3, the plugin is bundled with JetBrains IDEs, so you do not need to install it.
-The plugin does not require a separate license. Depending on the agent and your setup, you can use JetBrains AI, a third-party provider account, or the existing agent configuration.
-Can my organization turn off Air in IDEs?
-Yes. The result depends on how your organization manages AI access:
-If your organization manages AI access through IDE licenses and disables AI for the license assigned to you, Air in IDEs stays available only for agents of your own: custom ACP agents in
-acp.json
-and agents installed from the catalog, except Junie. These agents work only through their own authorization, and JetBrains AI and Junie are unavailable.
-If you have no such agents, Air in IDEs is turned off. To use Air in IDEs, add an agent to
-acp.json
-and restart the IDE. For more information, refer to
-Can I use custom ACP agents if AI is disabled in my license?
-If your organization manages AI access through
-JetBrains IDE Services
-and disables
-AI Enterprise
-in the profile assigned to you, Air in IDEs is disabled in the same way.
-If your organization manages AI access in the JetBrains Air web app and turns it off for you, you lose access to the organization workspace: you can no longer spend its credits or start cloud runs. After you restart the IDE, the organization workspace no longer appears among the authorization sources. Air in IDEs does not switch to another authorization source automatically. Depending on the AI settings of your organization, other authorization methods, such as the own authorization of an agent or a third-party provider, can remain available.
-To request access, contact your organization administrator.
-For instructions on turning off Air in IDEs on specific machines or enforcing the policies of your organization, refer to
-Manage Air in IDEs on user machines
-.
 How do I turn off Air in IDEs?
 Disable the Air in IDEs plugin in the IDE settings. For instructions, refer to
 Disable Air in IDEs
-. If you are an organization administrator, you can also turn off Air in IDEs on specific machines or enforce the policies of your organization. For instructions, refer to
-Manage Air in IDEs on user machines
+. To turn off Air in IDEs for the users of your organization, refer to
+Control over AI in the IDE
 .
-Which IDEs are supported?
-The plugin is available in JetBrains IDEs except for Android Studio.
 Does Air in IDEs work in China?
 Yes. The plugin is distributed without geographic restrictions. However, due to
 territorial restrictions
@@ -208,18 +187,18 @@ actions in the IDE, or create an issue in our
 YouTrack
 .
 Next steps
-Key concepts
-â learn the terms used across this documentation, such as agents, sessions, presets, and skills.
 Quickstart guide
-â select an agent and run your first task.
+â run your first task with an agent.
 Start or continue a session
-â start a session from the toolbar, the tool window, or the global prompt.
+â choose where a session starts and where the agent runs.
 Interact with the agent
-â describe a task, insert reusable prompts, and answer questions an agent asks during a session.
+â work with the agent during a session.
 Manage agent sessions
-â track running sessions and return to previous ones.
+â track running sessions and return to earlier ones.
 Review and commit changes
-â review changes with code notes, generate commit messages, and resolve merge conflicts with an agent.
-10 December 2026
+â review and commit the changes of an agent.
+Key concepts
+â learn the terms used in this documentation.
+17 December 2026
 Quickstart for organizations
 Quickstart guide

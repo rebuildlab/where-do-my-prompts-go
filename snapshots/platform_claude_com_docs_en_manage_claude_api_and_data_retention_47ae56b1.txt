@@ -245,9 +245,7 @@ HIPAA readiness controls can take up to an hour to apply after you accept the ag
 HIPAA error handling
 for the error and the client-side tool exception.
 Get help enabling in the Console
-If you’re an organization admin,
-what to do
-depends on the
+If you’re an organization admin, what to do depends on the
 HIPAA compliance
 card:
 If the
@@ -256,9 +254,7 @@ button is disabled, contact
 Anthropic support
 or your account team.
 If your company confirmed that the organization doesn’t process PHI, the Claude Console hides the card. Use a separate organization for workloads that process PHI.
-If you can’t see the card
-for another reason
-, contact the
+If you can’t see the card for another reason, contact the
 Anthropic sales team
 . Anthropic executes the BAA and enables HIPAA readiness for your organization.
 Contact sales (custom BAA)
@@ -302,6 +298,9 @@ Enterprise Frontier Safeguards
 }
 }
 The 30-day data retention requirement applies wherever Covered Models are offered. On the Claude API (including Claude Platform on AWS), Anthropic handles retained data. On Amazon Bedrock and Google Cloud’s Agent Platform, retained data stays within your cloud provider’s environment; review each platform’s documentation for enablement steps.
+An organization that already has Legacy ZDR can
+apply for a data retention exemption
+to use supported Covered Models under it for internal use. The application covers the Claude API, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed).
 Enable 30-day retention for a workspace
 Organizations with a Legacy ZDR arrangement can use
 Covered Models
@@ -822,3 +821,6 @@ Files API reference
 Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.
 Trust Center
 Was this page helpful?
+
+Discuss with Claude
+Open as Markdown

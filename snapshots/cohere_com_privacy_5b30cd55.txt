@@ -1,6 +1,4 @@
 Skip to content
-Transcribe 2 is here: the most accurate open-weight speech recognition model. Now available in Nano.
-Learn more
 Products
 Products
 Solutions
@@ -18,6 +16,8 @@ Request a demo
 Platform
 North
 Enterprise-ready AI for business
+North Code
+Enterprise AI coding platform
 Compass
 Intelligent search and discovery
 Model Vault
@@ -38,10 +38,8 @@ Parse
 New
 Document parsing model
 Embed
-New
 Semantic representation model
 Rerank
-New
 Retrieval optimization model
 Models Overview
 Product
@@ -49,8 +47,8 @@ Products Overview
 Total Cost of AI Ownership
 Pricing
 Featured
-North 2: Cohere's latest platform update — with 15+ new
-features
+Meet North Code, sovereign AI coding for the
+enterprise
 Deploy
 Private Deployments
 On-prem or isolated VPCs
@@ -88,12 +86,12 @@ agents
 Blog
 The latest news, launches, and insights
 Read more
+Introducing North Code: The sovereign AI coding platform, built for enterprise
+control
 Cohere Expands Its Sovereign AI Platform with AISLE and
 cubic
 Cohere to acquire AISLE to advance cyber-resilient sovereign
 AI
-North 2: Enterprise AI without
-compromises
 Research
 Cohere Labs
 Cohere’s ML research lab
@@ -129,6 +127,8 @@ Request a demo
 Platform
 North
 Enterprise-ready AI for business
+North Code
+Enterprise AI coding platform
 Compass
 Intelligent search and discovery
 Model Vault
@@ -149,10 +149,8 @@ Parse
 New
 Document parsing model
 Embed
-New
 Semantic representation model
 Rerank
-New
 Retrieval optimization model
 Models Overview
 Product
@@ -160,8 +158,8 @@ Products Overview
 Total Cost of AI Ownership
 Pricing
 Featured
-North 2: Cohere's latest platform update — with 15+ new
-features
+Meet North Code, sovereign AI coding for the
+enterprise
 Deploy
 Private Deployments
 On-prem or isolated VPCs
@@ -199,12 +197,12 @@ agents
 Blog
 The latest news, launches, and insights
 Read more
+Introducing North Code: The sovereign AI coding platform, built for enterprise
+control
 Cohere Expands Its Sovereign AI Platform with AISLE and
 cubic
 Cohere to acquire AISLE to advance cyber-resilient sovereign
 AI
-North 2: Enterprise AI without
-compromises
 Research
 Cohere Labs
 Cohere’s ML research lab
@@ -233,6 +231,7 @@ Ready to put AI to work?
 Request a demo
 Platforms
 North
+North Code
 Compass
 Product Overview
 Models
@@ -284,6 +283,7 @@ Privacy Policy
 Terms of Use
 Platforms
 North
+North Code
 Compass
 Product Overview
 Models
@@ -335,6 +335,7 @@ Privacy Policy
 Terms of Use
 Platforms
 North
+North Code
 Compass
 Product Overview
 Models

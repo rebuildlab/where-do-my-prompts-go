@@ -69,7 +69,7 @@ enabled or with the
 HIPAA configuration
 applied.
 Model inference
-: sessions use the Anthropic API unless you configure a runner to
+: sessions use the Anthropic API by default. You can configure a runner to
 send model requests to Amazon Bedrock or Google Cloud’s Agent Platform
 . Session content goes to Anthropic in both cases. On a runner configured this way,
 server-managed settings
