@@ -27,13 +27,23 @@ and
 Why self-host
 .
 How self-hosted environments work
-Self-hosting has three parts:
+Self-hosting has three required parts and a recommended
+self-hosted Agent Proxy
+:
 Environment
 : a named destination that cloud sessions can be sent to. Your organization creates environments in claude.ai admin settings, and each one groups a set of runners.
 Runner
 : a program running on hosts inside your network. Runners execute the sessions; the idea is the same as a self-hosted CI runner.
 Session
 : one Claude Code task a developer started.
+Self-hosted Agent Proxy
+: a proxy you run in your network that adds saved credentials to sessions’ requests. Use one by default, unless
+its limits
+rule it out. It’s in public beta, needs
+Claude Tag
+, and
+sends request details to Anthropic
+.
 When a developer starts a cloud session, the session-start UI shows an environment picker listing Anthropic-hosted environments alongside any your organization has created. If they choose yours, Anthropic’s control plane places the session on your environment’s queue, where a runner claims it, clones the repository the developer chose, and starts a Claude Code process on your host to run it. The runner authenticates to your git host with credentials you configure;
 Configure git
 covers the options. Sessions reach your internal services from inside your network, and your git host the same way when it’s internal; the traffic to Anthropic, queue polling, the session’s event stream, and by default model inference, is outbound HTTPS to
@@ -41,6 +51,7 @@ api.anthropic.com
 , with the short list of further hosts sessions can reach in
 Network requirements
 . Anthropic never connects into your network.
+This diagram shows network paths without a self-hosted Agent Proxy:
 The two Claude Code boxes in the diagram are session processes: one runner executing two sessions at once, up to its configured capacity. A runner serves one
 owner
 at a time and locks to that owner when it claims its first session, so checked-out code never mixes between owners;
@@ -86,9 +97,11 @@ or an
 dispatch
 , can run in self-hosted environments.
 Claude Tag
-sessions can run in them too, but Claude can’t use
-Access bundles
-in those sessions yet.
+sessions can run in them too, but Claude can use
+Claude Tag bundles
+in those sessions only through a
+self-hosted Agent Proxy
+.
 Claude Security
 and
 Code Review
@@ -269,6 +282,38 @@ Long-lived responses
 : if a runner picks up a session but Claude never answers its first message, your proxy may be the cause. See
 A session is picked up, but Claude never answers its first message
 .
+Network paths with a self-hosted Agent Proxy
+When you point a runner at a
+self-hosted Agent Proxy
+, the runner
+registers
+and polls through it by default. Claude Code on that runner sends each session’s requests to the Agent Proxy, requests to
+api.anthropic.com
+included. Apply the
+runner egress rule
+to each runner, because only that rule stops a session from reaching other hosts directly.
+This diagram shows network paths with a self-hosted Agent Proxy:
+Check how the self-hosted Agent Proxy works with
+Anthropic-managed git
+and with a corporate egress proxy:
+Anthropic-managed git
+: the self-hosted Agent Proxy
+relays GitHub traffic
+to Anthropic in place of the
+session child’s WebSocket connection
+.
+Corporate egress proxy
+: the self-hosted Agent Proxy is separate from your corporate egress proxy. The runner and its sessions connect to the Agent Proxy directly and ignore
+HTTPS_PROXY
+for it. You can’t combine the runner’s
+--agent-proxy-url
+flag with
+--proxy-authorization-command
+or
+--proxy-authorization-file
+. See
+Runner requirements behind the Agent Proxy
+.
 What stays on your infrastructure
 Repository checkouts, build artifacts, secrets, and any files a session creates or modifies stay on the machines you provision. The conversation itself, including prompts, responses, and tool results, goes to
 api.anthropic.com
@@ -280,12 +325,25 @@ sends model requests to Amazon Bedrock or Google Cloud’s Agent Platform
 api.anthropic.com
 in the session’s event stream.
 A self-hosted environment moves session execution into your network. The control plane remains Anthropic-hosted: session orchestration, queueing, and the claude.ai interface continue to run on Anthropic’s infrastructure.
+When sessions go through a
+self-hosted Agent Proxy
+, Anthropic also receives the proxy’s
+checks
+and the
+GitHub traffic the proxy relays
+. What it receives can include secrets your sessions send, such as cookies, API keys in headers, and query-string tokens. See
+What the self-hosted Agent Proxy sends to Anthropic
+.
 Get started
 The self-hosted environments pages are organized by what you’re doing:
 Quickstart
 : install Claude Code, create an environment, start a runner, and route your first session
 Deploy to production
 : security hardening, network egress, git credentials, Kubernetes and Compose recipes, known issues, and troubleshooting
+Self-hosted Agent Proxy
+: run a proxy in your network that adds credentials from your
+Claude Tag bundles
+to sessions’ requests
 Customize sessions
 : wrapper scripts for per-session credentials, lifecycle hooks, on-demand runners, MCP servers, and permissions
 Test end to end

@@ -102,7 +102,7 @@ Data Retention
 Organization, workspace, or environment
 Usage Limits
 Organization or workspace
-Plans and Billing, Credits, Invoices
+Plans and Pricing, Credit Grants, Invoices
 Organization
 User management: Invite User to Organization
 Organization*

@@ -60,15 +60,15 @@ AI & Machine Learning
 Infrastructure Modernization
 Google Distributed Cloud - GDC
 Related articles
+Hybrid & Multicloud
+Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox
+By Muninder Sambi • 6-minute read
+Hybrid & Multicloud
+Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud
+By Muninder Sambi • 9-minute read
 Networking
 Introducing source-based NAT rules: Deterministic egress on one managed gateway
 By Udit Bhatia • 5-minute read
 Networking
 Simplifying multicloud networking to Azure with partner Cross-Cloud Interconnect
 By Himanshu Mehra • 3-minute read
-Networking
-Simplifying last mile cloud connectivity with Lumen and partner Cross-Cloud Interconnect
-By Himanshu Mehra • 3-minute read
-Infrastructure Modernization
-Introducing VMware solution on Google Cloud
-By Sunny Dua • 8-minute read
