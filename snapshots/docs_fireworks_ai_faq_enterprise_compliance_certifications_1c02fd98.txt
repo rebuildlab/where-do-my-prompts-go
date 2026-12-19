@@ -110,6 +110,11 @@ Regulatory Alignment
 Documentation and audit reports are available in our
 Trust Center
 .
+ZDR and Platform Maintenance
+In some cases, for performance improvement or infrastructure stability reasons
+, Fireworks might send the request simultaneously to two servers running different code versions. This is a common distributed system technique sometimes referred to as “shadow testing or canary.” Both destinations satisfy the same ZDR requirements and are processed immediately without delay. Only system performance metrics are compared across the servers.
+Due to the distributed system nature, Fireworks might store intermediate processing results
+(e.g. an intermediate model activation buffer) in volatile memory only for up to 5 minutes. In normal request processing, these buffers are released before request completion. Up to 5 minutes retention applies when some infrastructure failures occur and parts of the processing need to be retried.
 Was this page helpful?
 ⌘
 I

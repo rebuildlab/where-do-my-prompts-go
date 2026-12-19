@@ -1117,7 +1117,7 @@ with
 inference_geo
 Zero data retention
 Eligible
-Excludes
+Restrictions apply to
 Covered Models
 HIPAA
 Eligible

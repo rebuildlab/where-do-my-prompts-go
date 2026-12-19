@@ -71,4 +71,3 @@ Arize partners help implement protective measures to ensure comprehensive securi
 Bug Bounty
 We host a year-round bug bounty program facilitated by Yogosha. Find security issues and get rewarded by joining the Yogosha Strike Force.
 Join Yogosha
-Report an issue

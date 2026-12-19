@@ -69,10 +69,13 @@ Sign up
 AX Enterprise
 For custom plans
 Request demo
+Core Platform
 Signal
 Custom Managed Agents
 -
+Not included
 -
+Not included
 Span volume
 Included 25k/month
 Included 50k/month
@@ -87,7 +90,9 @@ Retention
 Custom
 Projects
 -
+Not included
 -
+Not included
 Custom
 Users
 Unlimited
@@ -111,11 +116,14 @@ Unlimited
 Unlimited
 Data Fabric
 -
+Not included
 -
+Not included
 Deployment
 SaaS
 SaaS
 SaaS or Self-Hosted
+Agents
 Alyx
 Signal
 10 issues / mo
@@ -123,10 +131,14 @@ Signal
 Unlimited
 Custom Managed Agents
 -
+Not included
 -
+Not included
 Repo Access
 -
+Not included
 -
+Not included
 Unlimited
 Customize AI Provider
 Arize-managed
@@ -134,19 +146,25 @@ Arize-managed
 Bring your own key + Arize-managed
 Swarm observability across managed and third-party agents
 -
+Not included
 -
+Not included
+Observability
 OpenTelemetry compliant
 Token, latency, and cost tracking
 Session support
 Multi-modal tracing support (image, voice, pdf)
 Data Fabric
 -
+Not included
 -
+Not included
 Agent trajectory visualizations (path and graph)
 Custom dashboards
 Custom metrics
 Custom monitors
 Custom views on traces
+Evaluation
 Online evals on traces/spans
 Unlimited
 Unlimited
@@ -157,7 +175,9 @@ Unlimited
 Unlimited
 Custom code evaluators
 -
+Not included
 -
+Not included
 Align evaluators
 Trace Evals: Evaluate agent trajectories
 Session Evals: Evaluate multi-turn conversations
@@ -166,6 +186,7 @@ Agent Experimentation: Run your agent in playground
 Multi-modal evaluation (image, voice, pdf)
 Human annotations and feedback
 Labeling queues
+Experimentation
 Playgrounds
 Unlimited
 Unlimited
@@ -186,22 +207,33 @@ Prompt serving and versioning
 Trace replay in playground
 Multi-prompt comparison
 Prompt Learning (PL) optimization
+Security
 Self-hosted deployments
 -
+Not included
 -
+Not included
 Enterprise SSO
 -
+Not included
 -
+Not included
 Audit logs
 -
+Not included
 -
+Not included
 SOC 2 Type II
 -
+Not included
 GDPR
 -
+Not included
 HIPAA
 -
+Not included
 -
+Not included
 Data region
 US or EU or CA
 US or EU or CA
@@ -211,32 +243,44 @@ Organization and space RBAC
 1 org, 2 spaces
 Multiple orgs, multiple spaces
 Service accounts
+Support
 Troubleshooting support
 Community
 Email
 Dedicated
 Industry education workshops
 -
+Not included
 -
+Not included
 Invites to exclusive event
 Arize Customer Advisory Board
 -
+Not included
 -
+Not included
 Exclusive invite
 Onboarding kickoffs
 -
+Not included
 -
+Not included
 SLAs
 -
+Not included
 Standard
 Custom
 Need something different?
 Arize for startups
 AI applications are business-critical regardless of company size. Use Arize to empower your AI initiatives from the start — at the right price. Apply for startup pricing to trace, evaluate, and iterate on your LLM applications.
 Apply now
+:
+Arize for startups
 Arize Phoenix
 Phoenix is our open-source, local-first platform for tracing, evaluation, experimentation, and prompt iteration. Stay local, stay open, and move to Arize AX only when you need it.
 Learn more
+:
+Arize Phoenix
 Start your AI observability journey.
 Book a demo
 Get started

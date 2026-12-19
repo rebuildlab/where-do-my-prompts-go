@@ -34,7 +34,7 @@ The weights are licensed under the
 Grok 2 Community License Agreement
 .
 Downloads last month
-3,399
+3,444
 Inference Providers
 NEW
 This model isn't deployed.

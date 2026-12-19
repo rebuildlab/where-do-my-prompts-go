@@ -338,6 +338,11 @@ Standard data retention
 (30-day retention) and click
 Save
 . A confirmation dialog box then asks you to review and accept the terms that apply to data retention for the workspace. Data retention turns on for the workspace only after you accept them.
+To use PHI with a model that requires 30-day retention, contact
+Anthropic support
+or your account team about a separate
+HIPAA-ready organization
+. Don’t send PHI until they confirm it’s ready.
 3
 Verify
 Reload the page and confirm that the workspace has
