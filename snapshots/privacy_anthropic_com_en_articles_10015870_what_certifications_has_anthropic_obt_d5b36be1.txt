@@ -16,5 +16,5 @@ Business Associate Agreements (BAA) for Commercial Customers
 I have a zero data retention agreement with Anthropic. What products does it apply to?
 Does Anthropic Act as a Data Processor or Controller?
 How does Anthropic Interviewer collect and use my data?
-Anthropic Interviewer sessions completed after March 23, 2026
+Anthropic Interviewer sessions completed after September 29, 2026
 Did this answer your question?
