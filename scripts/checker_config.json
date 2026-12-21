@@ -1,5 +1,8 @@
 {
-  "_comment": "ignore_patterns are regexes stripped from each line before comparing, to cut noise from counters and timestamps. extra_urls are checked even if no vendor field cites them.",
+  "_comment": "ignore_patterns are regexes stripped from each line before comparing, to cut noise from counters and timestamps. ignore_reorder_urls are URL substrings where moving an identical block of lines (no text changes) is not a diff. extra_urls are checked even if no vendor field cites them.",
+  "ignore_reorder_urls": [
+    "https://cohere.com/data-usage-policy"
+  ],
   "ignore_patterns": [
     "\\b\\d{1,3}(,\\d{3})+\\b(?=\\s*(GitHub stars|companies|SDK installs|Docker pulls))",
     "\\b\\d+(\\.\\d+)?[MK]\\+?\\s*(SDK installs per month|Docker pulls)",

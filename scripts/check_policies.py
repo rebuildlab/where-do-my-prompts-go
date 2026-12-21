@@ -105,6 +105,22 @@ def normalise(text, patterns):
     return "\n".join(out)
 
 
+def is_reorder_noise(url, prev, cur, cfg):
+    """True when a listed URL only moved an identical block of lines.
+
+    A page that alternates the position of a section reads as a delete plus an
+    insert to a line diff. Only URLs in ignore_reorder_urls get this exemption,
+    and only when every line (including repeats) is present in both versions;
+    any edited, added or removed line stays a normal diff.
+    """
+    if prev == cur:
+        return False
+    markers = cfg.get("ignore_reorder_urls", [])
+    if not any(marker in url for marker in markers):
+        return False
+    return sorted(prev.split("\n")) == sorted(cur.split("\n"))
+
+
 def fetch(url):
     r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"},
                      timeout=45)
@@ -279,10 +295,14 @@ def main():
                 created.append(url)
                 print(f"NEW   {url}")
             elif prev != text:
-                diff = list(difflib.unified_diff(prev.split("\n"), text.split("\n"),
-                                                 "previous", "current", lineterm="", n=2))
-                changed.append((url, slugs, diff))
-                print(f"DIFF  {url}  ({sum(1 for d in diff if d[:1] in '+-')} lines)")
+                if is_reorder_noise(url, prev, text, cfg):
+                    same += 1
+                    print(f"REORDER {url}  (same lines moved; not a policy change)")
+                else:
+                    diff = list(difflib.unified_diff(prev.split("\n"), text.split("\n"),
+                                                     "previous", "current", lineterm="", n=2))
+                    changed.append((url, slugs, diff))
+                    print(f"DIFF  {url}  ({sum(1 for d in diff if d[:1] in '+-')} lines)")
             else:
                 same += 1
             if url not in cited:

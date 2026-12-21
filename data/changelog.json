@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "date": "2026-12-19",
+      "vendor": "Anthropic API (Claude)",
+      "slug": "anthropic-api",
+      "field": "hipaa_baa",
+      "summary": "Added PHI guidance for 30-day-retention workspaces: if your BAA covers PHI only when you use ZDR, don't send PHI through a workspace with 30-day retention. To use PHI with a model that requires 30-day retention, contact Anthropic support or your account team about a separate HIPAA-ready organization, and don't send PHI until they confirm it's ready. Claude in Microsoft Foundry is an eligible service under either hosting option when you meet the HIPAA readiness requirements for Microsoft Foundry. The HIPAA BAA field remains yes for eligible organizations.",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/zero-data-retention"
+    },
+    {
+      "date": "2026-12-17",
+      "vendor": "Anthropic API (Claude)",
+      "slug": "anthropic-api",
+      "field": "zdr",
+      "summary": "Legacy ZDR now says Anthropic does not store customer prompts or responses at rest after the API response is returned, except where needed to comply with law or combat misuse. Existing Legacy ZDR organizations can apply for a data retention exemption to use supported Covered Models under it for internal use. Legacy ZDR is also available on Claude in Microsoft Foundry to eligible customers, on request and subject to Anthropic's approval.",
+      "source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+    },
+    {
       "date": "2026-12-10",
       "vendor": "Mistral AI (Studio / API)",
       "slug": "mistral",

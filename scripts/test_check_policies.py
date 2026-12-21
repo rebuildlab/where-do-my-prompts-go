@@ -4,7 +4,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_policies import is_challenge, merge_index_urls, needs_render
+from check_policies import (is_challenge, is_reorder_noise, load_config,
+                            merge_index_urls, needs_render)
 
 
 def test_index_urls_are_not_dropped():
@@ -38,8 +39,31 @@ def test_challenge_page_is_not_a_document():
     assert not is_challenge("Security at Mistral AI\nWelcome to Mistral Trust Center")
 
 
+def test_reordered_block_is_ignored_only_for_listed_url():
+    cfg = {"ignore_reorder_urls": ["https://cohere.com/data-usage-policy"]}
+    block = [
+        "Enterprise Data Commitments",
+        "Data Handling and Retention",
+        "We automatically delete logged prompts and generations after 30 days.",
+        "Privacy and Security Compliance",
+    ]
+    faq = [
+        "Enterprise Data Commitments FAQ",
+        "What is Cohere’s approach to privacy compliance?",
+    ]
+    prev = "\n".join(["Last Update: December 5, 2025", *block, *faq])
+    cur = "\n".join(["Last Update: December 5, 2025", *faq, *block])
+    url = "https://cohere.com/data-usage-policy"
+    assert is_reorder_noise(url, prev, cur, cfg)
+    assert not is_reorder_noise("https://example.com/policy", prev, cur, cfg)
+    assert not is_reorder_noise(url, prev, cur.replace("30 days", "60 days"), cfg)
+    assert not is_reorder_noise(url, prev, prev, cfg)
+    assert url in load_config()["ignore_reorder_urls"]
+
+
 if __name__ == "__main__":
     test_index_urls_are_not_dropped()
     test_needs_render_covers_empty_shell_and_bot_wall()
     test_challenge_page_is_not_a_document()
+    test_reordered_block_is_ignored_only_for_listed_url()
     print("ok")
