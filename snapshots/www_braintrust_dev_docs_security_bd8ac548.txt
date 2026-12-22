@@ -113,7 +113,9 @@ Configure image rendering in
 organization settings
 . This protection applies organization-wide to all logs, experiments, and playgrounds.
 Link confirmation
-Links in logged content and Loop chat open in a new tab. When a link’s text doesn’t show its destination, Braintrust asks you to confirm the full address before it opens.
+By default, members of your organization can open external links in traces and spans without confirmation. In
+organization settings
+, you can block external links or require confirmation when the link text doesn’t show the destination hostname. Viewers outside your organization still need to confirm links with hidden destinations.
 Code execution
 Braintrust provides several
 function types

@@ -149,6 +149,32 @@ Self-hosted Instances
 Alternatively, you can self-host Langfuse for full control over your data and infrastructure. For installation and configuration, see:
 Self-hosting guide
 .
+FAQ
+Is the EU region hosted in Ireland or Frankfurt?
++
+In Ireland (AWS
+eu-west-1
+). Frankfurt (AWS
+eu-central-1
+) only holds the daily Postgres backup copy described in
+Cross-Region Backup
+. Tracing data and media stay in Ireland.
+Where can I find the subprocessors, the DPA, and GDPR information?
++
+See the
+subprocessor list
+, the
+DPA
+, and the
+GDPR page
+.
+Does the data access window of my plan delete older data?
++
+No. The data access window, for example 30 days on the Hobby plan, limits how much history you can view. Langfuse only deletes data on a schedule if you configure
+data retention
+for a project. See
+data access vs. data retention
+.
 Contact
 For questions about data regions or availability, please
 talk to us

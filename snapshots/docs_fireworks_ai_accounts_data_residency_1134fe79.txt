@@ -95,15 +95,11 @@ us.api.fireworks.ai
 for your account’s inference requests.
 nexus model list
 and harness catalog pickers show available US-only routers at US rates. Restart the harness to load the updated settings.
-inference_geo
-is honored, not overridden.
-Send
-"us"
-to serve one request only from US deployments of that model. If the model has none, the request returns
-404
-with an
-inference_geo
-error. For an account-wide rule, use Inference and Dedicated Training Location instead.
+To serve requests from the US, use the US endpoint (
+us.api.fireworks.ai
+) with a
+US router
+rather than per-request parameters.
 Dedicated deployments
 Every dedicated deployment must run in the selected region. Create it with
 --region
@@ -214,9 +210,7 @@ Nexus
 outside the US.
 US is the only region Nexus supports. Any other region rejects
 auto
-, and the Anthropic, OpenAI, and Amazon Bedrock models that route through it. See
-Enterprise Controls
-.
+, and the Anthropic, OpenAI, and Amazon Bedrock models that route through it.
 The third-party model catalog API.
 ListThirdPartyModels
 and
@@ -236,12 +230,12 @@ deployments run in your own cloud account, so Fireworks cannot enforce where the
 Related
 US-only Serverless
 — endpoint and model IDs for the US region
-Enterprise features
-— overview of Enterprise administration capabilities
 Managing users
 — account roles and permissions
 Data Security
 — encryption, retention, and access controls
+Data handling
+— how Fireworks processes and stores data
 Was this page helpful?
 ⌘
 I

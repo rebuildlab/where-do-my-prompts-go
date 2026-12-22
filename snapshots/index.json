@@ -4,7 +4,7 @@
     "last_checked": "2026-12-22",
     "last_error": null,
     "method": "rendered",
-    "sha256": "a96c17aaf5ebb789b9df9c39044229fed2227b5d6ea352733f58314b7ad66a52",
+    "sha256": "7015b179fda277902a57f4ef939f77afa7c2eca736712f3e7d61cbc3c1cfa60f",
     "vendors": [
       "gemini-api"
     ]
@@ -131,7 +131,7 @@
     "file": "code_claude_com_docs_en_self_hosted_environments_cf76048a.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "d31a73c1bd3de2f3340b388d21cfd2b86708d6f09e141cb6e137b3ca2932d8a2",
+    "sha256": "d8e70a92ef7ccfaeb82ac999af1f6564efe3a9519c5bca7edde0b32bd79b5d34",
     "vendors": [
       "claude-code"
     ]
@@ -140,7 +140,7 @@
     "file": "cohere_com_blog_hipaa_business_associate_agreements_for_custom_model_development_3c4c6938.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "88f933dfc08f6c03dd1c4fa47f3630808c719c281fab15364dd05983c27a6aeb",
+    "sha256": "16b6637e8f363622c49db99edd9978a8b13359584db507e127a21b12b8aa5679",
     "vendors": [
       "cohere"
     ]
@@ -330,7 +330,7 @@
     "file": "docs_anthropic_com_en_docs_build_with_claude_zero_data_retention_fbfaa208.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "07ff2d8630e948a73650a816a2362b60ac15707d24de709b59659d75aa4d83f6",
+    "sha256": "731937c6b1df577d3d542baa5654a6c5c55c033d69af052ded45c03784cc9577",
     "vendors": [
       "anthropic-api"
     ]
@@ -339,7 +339,7 @@
     "file": "docs_aws_amazon_com_bedrock_latest_userguide_abuse_detection_html_f67aed20.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "cf6142c8658ced2f3240ca0d48117976c420c65638827e63df79c9bfd24e060b",
+    "sha256": "e090cdc925e23da781555f1f3edaccac6349fd0c51546ef077c39ae5ff52f818",
     "vendors": [
       "aws-bedrock"
     ]
@@ -366,7 +366,7 @@
     "file": "docs_fireworks_ai_accounts_data_residency_1134fe79.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "b76dbd618f5f30b79a45674ec5ac04442e38d0181e2089b05feb0191f17ed360",
+    "sha256": "53fd8741dc439e032ef773c7255e91be3ae4e0284691c233432e3874d1a52002",
     "vendors": [
       "fireworks-ai"
     ]
@@ -463,7 +463,7 @@
     "file": "docs_langchain_com_langsmith_cloud_cec61318.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "3da2b088f1ccb5568110735ee88ccc6c0daa8d3a5710a093f808528aa9b4241f",
+    "sha256": "59b4faaceee6d249a7bf5e0fda5cc44da36fe9af6245c5f86cb9f98cbb85c0de",
     "vendors": [
       "langsmith"
     ]
@@ -632,7 +632,7 @@
     "file": "huggingface_co_deepseek_ai_a544e39d.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "b965e242cc5cd1b27ce4fd0b11dddf8c038b8c18283503bb816a285c8d435350",
+    "sha256": "49a301fb324de4e33d1413837283959fca8edd3ef63463ec06fa20dee7cfb48d",
     "vendors": [
       "deepseek"
     ]
@@ -641,7 +641,7 @@
     "file": "huggingface_co_xai_org_grok_2_4ebd8248.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "7ebc6f2da009811bdd83353b68cced1ec72d9baa99d549127e522e883aa55598",
+    "sha256": "ba697877ae972272ef93fb6577b149ab80e33cc5b0e4aefc779b2c33fd5033f3",
     "vendors": [
       "xai"
     ]
@@ -650,7 +650,7 @@
     "file": "langfuse_com_docs_data_retention_be5e9d24.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "b1ab6d024052ef82d91abbbc436cd5c07eda1ddd018243acdd230f5d23a32e70",
+    "sha256": "cd89d0c3a69b4e98041aab6a6fe1f99ddc1412b24e82daf9962f3c261fc1b8bf",
     "vendors": [
       "langfuse"
     ]
@@ -659,7 +659,7 @@
     "file": "langfuse_com_security_89b00596.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "e14f4504ec7f2e9d109670475acaf005125bf7550d28b6b07a47eae060c9f8a0",
+    "sha256": "1091d529a013812a5f8518e1abeff4c00e5c6a0a4551b95ddacbffcda4767d90",
     "vendors": [
       "langfuse"
     ]
@@ -668,7 +668,7 @@
     "file": "langfuse_com_security_data_regions_eb737ac9.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "f97f3b6ebf3bbd3e6b45b604399fbf205909ee0c4b4574528653541edf446bb1",
+    "sha256": "43f9ada15866f465f091cd8b40b4d8bb63f896abcf26a1ca6f53ee03912e2074",
     "vendors": [
       "langfuse"
     ]
@@ -695,7 +695,7 @@
     "file": "langfuse_com_self_hosting_487a2dc4.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "b53375bfc1f9e2ae17cac564ed66517d2ec30fc3e05ae904dd461de9b9c33e6d",
+    "sha256": "f930b717910bed03d1a8c9c68cca05aa8ef657c18cb67c9d3fb454ef9364d042",
     "vendors": [
       "langfuse"
     ]
@@ -857,7 +857,7 @@
     "file": "platform_claude_com_docs_en_manage_claude_api_and_data_retention_47ae56b1.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "07ff2d8630e948a73650a816a2362b60ac15707d24de709b59659d75aa4d83f6",
+    "sha256": "731937c6b1df577d3d542baa5654a6c5c55c033d69af052ded45c03784cc9577",
     "vendors": [
       "anthropic-api"
     ]
@@ -875,7 +875,7 @@
     "file": "privacy_anthropic_com_en_articles_10015870_what_certifications_has_anthropic_obt_d5b36be1.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "d537d1d5382298cc96c18988275b1d711ccc78fc4711af3f0be80842e4482f1b",
+    "sha256": "03187a0b4a54a6bbb76b8558648a358caeffb6cb80e855b92f684128daa2beef",
     "vendors": [
       "anthropic-api",
       "claude-code"
@@ -885,7 +885,7 @@
     "file": "privacy_anthropic_com_en_articles_7996866_how_long_do_you_store_my_organization__d41bf307.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "e8aa60d02bee1293c3723fd3f5e3c1957638035c1c439a466baad955291589de",
+    "sha256": "a78fa87cb4c9d5d127cd377bb86dfc0856d99be1b5041437cfe7f7a63fac090c",
     "vendors": [
       "anthropic-api",
       "claude-code"
@@ -905,7 +905,7 @@
     "last_checked": "2026-12-22",
     "last_error": null,
     "method": "rendered",
-    "sha256": "3161748e713a304be56ca946e2df6b6beac9875b98507adedf7a75073f35426d",
+    "sha256": "ba9ea9074ecfc1c9745a69fa1d9003e9abb8ef6e3328e12b7facad1470606671",
     "vendors": []
   },
   "https://trustcenter.cohere.com/subprocessors": {
@@ -946,7 +946,7 @@
     "file": "www_braintrust_dev_docs_security_bd8ac548.txt",
     "last_checked": "2026-12-22",
     "last_error": null,
-    "sha256": "c7ec5d9d6563aecac4dfd58fa208bcf4e34a3eceff6e04dcd71ca0acae96bf66",
+    "sha256": "5ec5b79aac4aa3c09b5058ac8c0b1e46562bdabbe859282b3c2b1003c938f57b",
     "vendors": [
       "braintrust"
     ]

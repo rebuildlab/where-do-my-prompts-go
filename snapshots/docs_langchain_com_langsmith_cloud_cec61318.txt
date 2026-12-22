@@ -25,7 +25,13 @@ If your firewall restricts traffic,
 allowlist the LangSmith Cloud IP addresses
 . Enterprise customers can connect through
 private connectivity
-instead of the public internet.
+instead of the public internet. To limit inbound access to your organization, request access to the
+organization IP allowlist
+. To reach private services or route sandbox egress through your network, request beta access to
+tunnels
+or
+relays
+.
 Start building
 Send your first traces with the
 observability quickstart
@@ -47,6 +53,10 @@ IP addresses
 Static egress and ingress IP addresses to allowlist in your firewall or VPC.
 Private connectivity
 Connect through AWS PrivateLink, GCP Private Service Connect, or Azure Private Link. Enterprise only.
+Tunnels
+Reach services on your private network from LangSmith Cloud through an outbound-only connector. Available in beta on request.
+Relays
+Route selected sandbox outbound connections through a connector in your network. Available in beta on request.
 API rate limits
 The request limits each API endpoint enforces in the GCP US and GCP EU regions.
 Connect these docs

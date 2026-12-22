@@ -41,10 +41,13 @@ AWS. For more information, see
 Automated review and human
 review
 .
-If your account is enrolled in Anthropic Enterprise
-Frontier Safeguards (EFS) or Anthropic Enterprise Data
-Controls (EDC), see the public preview of
-Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC) for Anthropic models
+For more information about the applicable zero data retention (ZDR)
+models and the public preview for accounts eligible for
+Anthropic Enterprise Frontier Safeguards (EFS) or
+Anthropic Enterprise Data Controls (EDC), see
+Enterprise Frontier
+Safeguards (EFS) and Enterprise Data Controls (EDC) for
+Anthropic models
 .
 Retained inputs and outputs are stored and processed by AWS and are not shared with
 third-party model providers. For more information on data retention and related

@@ -15,9 +15,9 @@ Responsibility
 Fastest start
 Langfuse Cloud
 Fully managed by the Langfuse team
-Local use and testing
+Local use and small single-VM deployments
 Docker Compose
-Single VM without high availability, scaling, or backups
+Single VM without high availability or horizontal scaling; you schedule backups
 Production self-hosting
 Kubernetes (Helm)
 ,
@@ -32,6 +32,9 @@ Render
 Railway
 (community)
 Your infrastructure
+If you already run ClickHouse, Postgres, Redis, or S3-compatible blob storage, the Helm chart can
+use your existing data stores
+and deploy only the Langfuse containers.
 Unless marked as community-supported, these deployment options are maintained and tested by the Langfuse team. Community-supported options are maintained in third-party repositories and supported on a best-effort basis. Report problems via
 GitHub issues
 .
