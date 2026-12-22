@@ -71,7 +71,9 @@ Deleted based on their last update, together with their runs and events. See
 Halo conversations
 .
 Audit logs
-Unaffected by project retention.
+Unaffected by project retention. See
+audit log retention
+.
 Datasets and dataset items
 Unaffected. Saved input, expected output, and metadata remain available.
 Dataset runs and dataset run items

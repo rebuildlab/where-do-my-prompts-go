@@ -15,7 +15,7 @@ SOC 2 Type II - Full Report (Mistral AI)
 Other documents
 Certificate of Cyber Insurance (Mistral AI)
 Penetration Testing Report 2026
-Incident Reports
+Other resources
 MAI-2026-002 - Mini Shai-Hulud security incident
 Opens in new tab
 Controls

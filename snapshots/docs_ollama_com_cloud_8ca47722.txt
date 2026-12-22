@@ -4,12 +4,12 @@ is also available in the cloud for classification, yes/no questions, and scoring
 structured outputs
 .
 Choose how to connect
-Creating an API key
-Call
+Use Ollama on your computer
+Sign in to run cloud models from the app, CLI, or local API without creating an API key.
+Call the hosted API directly
+Use an API key to call
 https://ollama.com/api
-directly without installing Ollama.
-Models
-Run cloud models from the Ollama app, CLI, local API, or official libraries.
+without installing Ollama.
 Usage
 Review usage, balances, plans, and API reporting.
 FAQ

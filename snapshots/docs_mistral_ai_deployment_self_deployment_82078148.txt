@@ -10,6 +10,7 @@ Find the closest text with embeddings
 Run a batch job
 Models
 Compare models
+Features and specs
 Generate
 Conversations
 Overview

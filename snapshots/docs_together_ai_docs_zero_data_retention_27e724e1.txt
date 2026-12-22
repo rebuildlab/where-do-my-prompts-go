@@ -10,7 +10,7 @@ passthrough models
 , which require it. Other models keep working.
 What ZDR covers
 ZDR covers the content you send to Together’s inference services (text, images, and prompts) and the outputs those services return. Together doesn’t use this content for model training, product improvements, or any other secondary purpose.
-Request content can pass through volatile memory and temporary caches while Together serves the request, but it isn’t written to persistent storage.
+Together processes prompts and model responses in volatile memory and doesn’t write them to persistent storage. To speed up later inference requests, Together can cache intermediate computations derived from your prompts in memory or on disk for up to 24 hours.
 What Together still retains
 With ZDR on, Together still keeps the data it needs to run your account and your jobs:
 Request metadata:

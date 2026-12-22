@@ -1,6 +1,6 @@
 Legal
 Privacy Policy
-Updated December 17, 2025
+Updated December 21, 2026
 Table of contents
 This is some text inside of a div block.
 1. Introduction
@@ -54,8 +54,8 @@ Your information, including Personal Data, is processed at the Company's operati
 Your consent to this Policy followed by your submission of such information represents your agreement to that transfer.
 The Company will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your Personal Data.
 2.6 Zero Data Retention
-When using the Services, in the Privacy & Security settings, you have the ability to control how your Personal Data is handled by choosing “No” when asked if you want to store prompts or allow your data to train models. By choosing “No”, you are enabling Zero Data Retention (“ZDR”) for your use of the Services. Under ZDR, the content you submit, including texts, images, or prompts and any outputs provided to you by the Services are not stored, retained, or used for model training, product improvements, or any secondary purposes except as needed to provide the Services to you.
-ZDR applies only from the moment you enable it and does not affect any data processed prior. This means we cannot later access, retrieve, correct, export, or delete your Personal Data on your behalf as it is removed from our systems as soon as processing concludes.
+For controls on Zero Data Retention, see the Terms of Service at
+https://www.together.ai/terms-of-service
 2.7 Specific Data Collection and Deletion Policy
 Together Product
 Type of Personal Data

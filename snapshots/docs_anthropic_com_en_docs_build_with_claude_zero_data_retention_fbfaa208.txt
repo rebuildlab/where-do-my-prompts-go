@@ -25,8 +25,7 @@ Different APIs and features have different storage needs. Where a feature does n
 Retained data is never used for model training without your express permission.
 Only what is technically necessary for the feature to work is retained. Conversation content (your prompts and Claude’s outputs) is not retained by default. The exception is
 Covered Models
-, which require 30-day retention
-.
+, which require 30-day retention unless your organization qualifies to use them with zero data retention.
 Retained data is purged on the shortest practical time to live (TTL), and Anthropic aims to give customers control over how long data is retained. What is held, and the retention duration where a specific TTL applies, is documented on each feature’s page.
 Several retention models sit outside the Legacy ZDR and HIPAA arrangements described on this page. Data accessible through the
 Compliance API
@@ -106,8 +105,8 @@ Claude Code ZDR documentation
 , which applies to Claude Enterprise organizations only.
 Claude for Excel:
 Not currently ZDR-eligible.
-Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, Claude Mythos 5.1, Claude Fable 5, and Claude Mythos 5:
-These models require 30-day data retention and are not available under Legacy ZDR unless expressly authorized by Anthropic. See
+Covered Models:
+These models require 30-day data retention unless your organization qualifies to use them with zero data retention. For the models and the Legacy ZDR rule for each, see
 Model-specific data retention requirements
 .
 Third-party integrations:
@@ -147,9 +146,7 @@ HIPAA readiness on Claude Models on Google Cloud (Anthropic managed)
 .
 Claude in Microsoft Foundry:
 Claude in Microsoft Foundry
-is an eligible service under either
-hosting option
-when you meet the HIPAA readiness requirements for Microsoft Foundry. For those requirements, whom to ask, and where to find the covered features, see
+is an eligible service when you meet the HIPAA readiness requirements for Microsoft Foundry. For those requirements, whom to ask, and where to find the covered features, see
 HIPAA readiness on Claude in Microsoft Foundry
 .
 What HIPAA readiness does not cover
@@ -281,12 +278,30 @@ HIPAA Implementation Guide
 
 HIPAA readiness is enforced at the organization level. If you need both HIPAA-ready and general-purpose API access, use separate organizations for each.
 Model-specific data retention requirements
-Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, Claude Mythos 5.1, Claude Fable 5, and Claude Mythos 5 are designated Covered Models. See the
+Covered Models require 30-day data retention unless your organization qualifies to use them with zero data retention. See the
 Covered Models support article
-. They require 30-day data retention. Legacy ZDR is therefore not available for any of them unless expressly authorized by Anthropic. With
+. The following models are designated Covered Models:
+Claude Fable 5.2, Claude Fable 5.1, and Claude Fable 5
+Claude Mythos 5.2, Claude Mythos 5.1, and Claude Mythos 5
+Claude Opus 5.6
+You can use a Covered Model in the following ways:
+With 30-day retention:
+If your organization has a Legacy ZDR arrangement,
+enable retention for a workspace
+.
+Under EFS ZDR:
+Set up
 Enterprise Frontier Safeguards
-, eligible organizations can use these models under Enterprise Frontier Safeguards ZDR. On the Claude API, requests to Claude Fable 5 from an organization whose data retention configuration does not meet this requirement return a
-400 invalid_request_error
+if your organization qualifies for it. Don’t send protected health information (PHI) to a workspace that uses EFS.
+Under Legacy ZDR:
+The rule depends on the model:
+The listed Claude Fable and Claude Mythos models are not available unless expressly authorized by Anthropic.
+For Claude Opus 5.6,
+check whether your organization is eligible
+.
+A Claude API organization with standard data retention already meets the 30-day requirement.
+On the Claude API, if your data retention configuration doesn’t meet a Covered Model’s requirement, requests to that model return a 400
+invalid_request_error
 :
 {
 "type"
@@ -304,6 +319,9 @@ Enterprise Frontier Safeguards
 "In order to access this model, your organization or workspace must have data retention enabled."
 }
 }
+For Claude Mythos models, the error is a 404
+not_found_error
+instead. A 404 can also mean that you don’t have access to the model, so ask your account team to confirm your access before you turn on retention.
 The 30-day data retention requirement applies wherever Covered Models are offered. On the Claude API (including Claude Platform on AWS), Anthropic handles retained data. On Amazon Bedrock and Google Cloud’s Agent Platform, retained data stays within your cloud provider’s environment; review each platform’s documentation for enablement steps.
 An organization that already has Legacy ZDR can
 apply for a data retention exemption
@@ -353,6 +371,34 @@ Some apps allow people to sign in with a Claude Console account without choosing
 default workspace
 . If you enable 30-day retention there, it covers those requests too. To avoid retaining those requests, enable 30-day retention for a different workspace instead.
 If the Claude Console says that the default workspace’s retention is managed at the organization level, use a different workspace.
+Use Claude Opus 5.6 under Legacy ZDR
+Not every organization with a Legacy ZDR arrangement is eligible to use Claude Opus 5.6 under it. This section doesn’t apply to
+requests that use EFS
+.
+Follow the first case that describes you:
+You run a platform that offers Claude to your own customers:
+Ask your account team to confirm your eligibility. You must also accept the Platform Zero Data Retention terms, unless terms that you signed earlier cover the model. See
+Check which end customers are eligible
+. If your account team confirms that you have only
+non-promptable offerings
+, you don’t need the Platform Zero Data Retention terms for those offerings.
+You use Claude through a cloud provider:
+Ask your account team whether you can use the model there with zero data retention. Unless Anthropic has confirmed you’re eligible, use the model with 30-day retention. On Amazon Bedrock,
+AWS can also confirm your eligibility
+. If your Anthropic account team confirms you’re eligible, you don’t need to sign additional terms with Anthropic for your own internal use or for
+non-promptable offerings
+. For promptable offerings, you must first accept the Platform Zero Data Retention terms, unless terms you already signed cover the model.
+You have an Anthropic account team:
+Ask them to confirm your eligibility. You can use the model under Legacy ZDR for your own internal use and for
+non-promptable offerings
+once they confirm you’re eligible. You don’t need to sign additional terms for these uses. For promptable offerings, you must first accept the Platform Zero Data Retention terms, unless terms you already signed cover the model.
+You have no account team:
+Unless you already qualify for Enterprise Frontier Safeguards,
+apply in the Verification Portal
+. Not every applicant is approved. If you need to apply, your existing arrangement covers the model only after Anthropic approves your application.
+Your eligibility might not extend to requests that you make under the Cyber Verification Program. See the
+program’s rules for Legacy ZDR
+.
 Feature eligibility
 The following tables list which Claude API features are eligible for Legacy ZDR,
 Enterprise Frontier Safeguards ZDR (EFS ZDR)
@@ -361,12 +407,9 @@ Features overview
 does.
 Each eligibility column uses three values:
 Yes:
-The feature is fully eligible under the arrangement. For Legacy ZDR, “Yes”
-also assumes you are using a model that does not require 30-day data retention;
-Covered Models
-are not available under Legacy ZDR regardless of feature eligibility, unless expressly authorized by Anthropic or used in a workspace on
-Enterprise Frontier Safeguards
-.
+The feature is fully eligible under the arrangement. For Legacy ZDR, “Yes” applies to a
+Covered Model
+only if your organization qualifies to use that model under Legacy ZDR.
 Yes (qualified):
 Your prompts and Claude’s outputs are not stored, but a bounded technical artifact (named in the Details column) is retained briefly for the feature to function. See
 How Anthropic approaches data retention
@@ -562,12 +605,24 @@ with
 thinking
 Yes
 Yes
+Thinking titles aren’t HIPAA eligible. A request from a HIPAA-enabled organization that sends the
+thinking-display-titles-2026-12-01
+beta header returns a 400 error.
 
 Part of Thinking:
 Adaptive thinking
 /v1/messages
 Yes
 Yes
+
+Part of Thinking:
+Thinking titles
+/v1/messages
+with
+display: "titles"
+Yes
+No
+A request from a HIPAA-enabled organization that sends the beta header returns a 400 error.
 Threshold compaction
 /v1/messages
 with

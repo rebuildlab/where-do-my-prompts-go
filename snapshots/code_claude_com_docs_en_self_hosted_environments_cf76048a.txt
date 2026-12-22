@@ -125,6 +125,12 @@ requirements for starting a session with
 .
 Billing
 : sessions in a self-hosted environment consume your organization’s Claude Code usage the same way sessions in Anthropic-hosted environments do.
+Ultrareview
+: Claude Code refuses to start
+ultrareview
+while the
+Allow self-hosted environments
+setting is on.
 Why self-host
 Most teams are better served by Anthropic-hosted environments, which need no infrastructure to run or maintain. Self-hosting is for teams whose network, tooling, or compliance requirements call for keeping session execution on infrastructure they control. If that’s you, plan for the operational ownership it carries: you build and maintain the runner image, operate the fleet, and control its network.
 In exchange, self-hosting gives you network access, custom tooling, and compliance control:

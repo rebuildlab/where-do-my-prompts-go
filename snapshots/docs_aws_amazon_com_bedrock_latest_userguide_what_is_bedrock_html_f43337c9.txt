@@ -94,6 +94,12 @@ MiniMax
 OpenAI
 xAI
 What's new?
+Anthropic Claude Opus 5.6 and Claude Sonnet 5.6 are available
+(December 21, 2026). See the
+Claude Opus 5.6 model card
+and the
+Claude Sonnet 5.6 model card
+for supported APIs, features, and Regions.
 Amazon Bedrock Gateway and smart routing enter gated preview
 (December 1, 2026). Use Gateway to control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. With smart routing, you can send simpler requests to lower-cost models and evaluate routing decisions in shadow mode before switching live traffic. Both previews are available to select customers.
 Claude 5.5 models expand inference options in India, Japan, and the UK
