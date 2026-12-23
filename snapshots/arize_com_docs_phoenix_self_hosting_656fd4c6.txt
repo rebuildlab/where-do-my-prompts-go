@@ -83,6 +83,5 @@ Architecture
 Storage options, scaling patterns, tenancy
 Start Tracing
 Send your first traces to Phoenix
-Was this page helpful?
 Suggest edits
 Raise issue

@@ -1,10 +1,13 @@
 ChatGPT desktop app
+(default)
+ChatGPT web
 ChatGPT web has its own composer command menu. Type
 /
 to see the actions
 available in the current chat. It doesn’t expose the ChatGPT desktop app or CLI
 command set; the Codex slash commands, CLI commands, and flags in this
 reference don’t apply to ChatGPT web.
+ChatGPT desktop app
 ChatGPT desktop app commands
 The general
 Commands
@@ -29,6 +32,7 @@ available from the app composer, including
 , and
 /status
 .
+Codex CLI
 How to read this reference
 This page catalogs every documented Codex CLI command and flag. Use the interactive tables to search by key or description. Each section shows the option’s maturity and flags deprecated options and risky combinations.
 The CLI inherits most defaults from
@@ -3837,6 +3841,7 @@ Type
 /exit
 ) and press Enter.
 Expected: Codex exits immediately. Save or commit any important work first.
+Codex IDE extension
 Use these commands to control Codex from the VS Code Command Palette. You can also bind them to keyboard shortcuts.
 Assign a key binding
 To assign or change a key binding for a Codex command:

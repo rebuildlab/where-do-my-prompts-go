@@ -1,4 +1,5 @@
 Pricing
+Start free with Arize AX. Move to a paid plan when you need more trace spans, longer retention or more control over your deployment.
 AX Free
 For builders
 Free

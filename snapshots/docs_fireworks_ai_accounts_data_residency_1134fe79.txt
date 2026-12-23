@@ -79,13 +79,15 @@ None
 is the default. For a region that is not listed, contact
 sales
 .
-Using the US endpoint (
+On a regional endpoint such as
 us.api.fireworks.ai
-) for Serverless inference requires a US router.
+, a Standard Serverless model ID
+automatically routes to its regional router
+when the model supports default-tier routing in that region. For other tiers or models that don’t auto-route, use an explicit regional router if one is available.
 Before you switch it on
 A change to this setting takes effect as soon as you save it, and anything that does not match the region is rejected.
 Serverless
-Point your clients at the region’s API endpoint and change every request to use a model from that region. See
+Point your clients at the region’s API endpoint. For supported default-tier Serverless models, keep your Standard model IDs and let the endpoint select the regional router. For other tiers such as Priority, Fast, or Spot, or to pin a router, use an explicit regional model ID. See
 US-only Serverless
 for the US endpoint and model IDs.
 With Nexus CLI 0.12.0 or later, reconnect your harness with
@@ -95,11 +97,11 @@ us.api.fireworks.ai
 for your account’s inference requests.
 nexus model list
 and harness catalog pickers show available US-only routers at US rates. Restart the harness to load the updated settings.
-To serve requests from the US, use the US endpoint (
+To serve requests from the US, use the
+US-only Serverless
+endpoint (
 us.api.fireworks.ai
-) with a
-US router
-rather than per-request parameters.
+) rather than per-request parameters.
 Dedicated deployments
 Every dedicated deployment must run in the selected region. Create it with
 --region
