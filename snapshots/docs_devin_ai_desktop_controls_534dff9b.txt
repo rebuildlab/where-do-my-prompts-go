@@ -56,7 +56,7 @@ Devin Local Agent
 Allow members to use the Devin Local agent in Devin Desktop and delegate tasks to Devin’s terminal agent via ACP. Gated off by default on Enterprise plans.
 Enterprise
 Devin Local
-Install Devin CLI in Devin Desktop
+CLI in Devin Desktop
 Show the
 Install Devin CLI
 command in the Command Palette so members can add the bundled

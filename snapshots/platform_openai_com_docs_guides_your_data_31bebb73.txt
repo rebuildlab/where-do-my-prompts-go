@@ -234,7 +234,8 @@ No
 No
 30 days
 None, or 30 days if stored
-Yes, with limitations below
+Yes,
+see limitations
 No
 /v1/realtime
 No
