@@ -137,6 +137,8 @@ Enterprise-grade AI infrastructure
 Advanced features for observability, cost control, and data governance.
 SSO and SCIM support
 Let your team sign in through your identity provider, and provision workspace access from its groups.
+Roles and audit log
+Set admin, member, and viewer roles per organization and workspace, and review member, role, SSO, and API key changes in the audit log.
 Workload Identity Federation
 Authenticate services with tokens from your own identity provider instead of long-lived API keys.
 Unified reporting
