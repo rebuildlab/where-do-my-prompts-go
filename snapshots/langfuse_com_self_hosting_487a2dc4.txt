@@ -65,7 +65,7 @@ Events & attachments
 Background processing
 Langfuse Worker
 Async event processing
-langfuse/worker
+langfuse/langfuse-worker
 Playground + evaluations
 LLM providers
 Optional (bring your own)

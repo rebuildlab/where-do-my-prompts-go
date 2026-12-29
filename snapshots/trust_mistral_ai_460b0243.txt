@@ -1,6 +1,6 @@
-Security at Mistral AI
+Trust at Mistral AI
 Welcome to Mistral Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.
-security@mistral.ai
+trust@mistral.ai
 Privacy Policy
 Opens in new tab
 Compliance
@@ -19,7 +19,7 @@ Other resources
 MAI-2026-002 - Mini Shai-Hulud security incident
 Opens in new tab
 Controls
-Updated 44 seconds ago
+Updated 5 minutes ago
 View all
 Infrastructure security
 Access control procedures established
