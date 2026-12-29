@@ -1,3 +1,6 @@
+Security
+Security bulletins
+Stay informed about security updates and advisories for Fireworks products.
 November 17, 2026
 Update on October 2026 security incidents
 This is an update on our investigation into the activity described in our November 9 and October 10 bulletins. We have determined this activity relates to two separate security incidents.

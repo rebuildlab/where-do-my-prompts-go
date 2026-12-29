@@ -34,12 +34,12 @@ The weights are licensed under the
 Grok 2 Community License Agreement
 .
 Downloads last month
-3,244
+3,192
 Inference Providers
 NEW
 This model isn't deployed.
 🙋
-91
+92
 Ask for provider support
 Model tree for
 xai-org/grok-2

@@ -41,7 +41,7 @@ Organization overrides
 Enterprises with several organizations set defaults once at the enterprise level. Where organization-level overrides are enabled, an admin viewing a child organization’s
 Devin Desktop
 settings page can override individual settings for that organization only; anything not overridden is inherited from the enterprise defaults. The enterprise page shows an
-Overridden in N orgs
+Overridden in N organizations
 badge on each setting that has at least one override, and overrides can be reset back to the enterprise value from the organization’s page.
 Features
 Setting

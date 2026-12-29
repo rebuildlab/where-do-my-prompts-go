@@ -357,7 +357,7 @@
     "file": "docs_devin_ai_desktop_controls_534dff9b.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "3b01adc2d26ae0c287f3f2ef928a899d0290aed54953eabc43649770220cb8e1",
+    "sha256": "75d7a6d79e93630574cfcac905b21d86bd39fe3e6c32b6a99d5ca68dc75505b0",
     "vendors": [
       "windsurf"
     ]
@@ -490,7 +490,7 @@
     "file": "docs_mistral_ai_deployment_self_deployment_82078148.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "d6f9687d4c81426fa6f5f413f1d32d9809afd0289ddda99491c93fd28e536f4d",
+    "sha256": "2e521fffc73c2c1ad6fdda30abc0278223339d892adecac20473f7623936710b",
     "vendors": [
       "mistral"
     ]
@@ -517,7 +517,7 @@
     "file": "docs_together_ai_docs_zero_data_retention_27e724e1.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "c6c40ff3195a901998830c82168f7f78828147a2983a1972d1617b0dbd9e0fae",
+    "sha256": "69614bb76ed5fcc41d0fbe57599ae3dfc221c32598be18f1fdeb79c727bf773d",
     "vendors": [
       "together-ai"
     ]
@@ -553,7 +553,7 @@
     "file": "fireworks_ai_privacy_policy_24cba4dd.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "3038f0e487dca69580bbc913abee5a401de9704d58d601f25e9fb8c729869b77",
+    "sha256": "5a1423e06e994ad2a7160d92b34283e6223b4bbbbca4386cb2dff567285d8b61",
     "vendors": [
       "fireworks-ai"
     ]
@@ -562,7 +562,7 @@
     "file": "fireworks_ai_security_bulletins_october_2026_security_incident_56aecd74.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "eac9b0ed541902946dd8721398bc97e6f0ab7f86d36b62958e03ec499c00f436",
+    "sha256": "1be6f34f3bdf31d8885af6096c3e88b3d1bec378970aaa88ab6d05fa13351966",
     "vendors": []
   },
   "https://github.blog/changelog/2024-12-06-the-latest-github-and-github-copilot-soc-reports-are-now-available/": {
@@ -596,7 +596,7 @@
     "file": "help_mistral_ai_en_articles_347612_can_i_activate_zero_data_retention_zdr_1a3e324e.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "d24c8a7b99ba44f4ac34cef64a174c50c6c9847a93d5d22945a50d5936b20e53",
+    "sha256": "84f549057064e664969e15c2945400a3db87f3f8da818ec7cd681b12ef31e179",
     "vendors": [
       "mistral"
     ]
@@ -623,7 +623,7 @@
     "file": "help_mistral_ai_en_articles_347638_do_you_have_soc_2_or_iso_27001_certification_ffa1613e.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "fea8a02aa39b11062390d4011b514ef3d8874401ae1aa7feecd2d40248fa5892",
+    "sha256": "0311fca76f5a52630b5168e73689399832e5b5fa1c58859ee211a8de840cbbb1",
     "vendors": [
       "mistral"
     ]
@@ -632,7 +632,7 @@
     "file": "huggingface_co_deepseek_ai_a544e39d.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "468c0cf8b507bcaed732701dc0827653aa786d6f5e99a00bc2d0228cb3031118",
+    "sha256": "8af19ad585f320aacba7cc554b2bb1e2b740738bc2a6dbbeaf48f484048d6433",
     "vendors": [
       "deepseek"
     ]
@@ -641,7 +641,7 @@
     "file": "huggingface_co_xai_org_grok_2_4ebd8248.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "df96969cfafa7c6a5e1f6b51dc5e47d0012f211c06e8a661bb97928164fba340",
+    "sha256": "2bfc9f4b14c92640f66396fa80b3c60c5f2b0626c941a70628ee95d72a6db57a",
     "vendors": [
       "xai"
     ]
@@ -659,7 +659,7 @@
     "file": "langfuse_com_security_89b00596.txt",
     "last_checked": "2026-12-29",
     "last_error": null,
-    "sha256": "af340ac23a7cbd32f1d5bca9b6df4a00bb243eae9327b05bd1d81a6a32c8e7a2",
+    "sha256": "a7b18ded266db369b93b392c3332351ed1741ddaa561786c1f1c8c2099a4a122",
     "vendors": [
       "langfuse"
     ]
@@ -905,7 +905,7 @@
     "last_checked": "2026-12-29",
     "last_error": null,
     "method": "rendered",
-    "sha256": "1d944f3261a4af3144043b7d9d3964acbcfe15082dbca307dd0dca1ee84f24df",
+    "sha256": "126d542a278ff935e14311205b5ec821314ed84482f4d13a1726c806d4ad6633",
     "vendors": []
   },
   "https://trustcenter.cohere.com/subprocessors": {
