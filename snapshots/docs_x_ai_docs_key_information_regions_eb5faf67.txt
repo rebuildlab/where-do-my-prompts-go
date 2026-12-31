@@ -4,7 +4,7 @@ Regional endpoints
 ·
 View as Markdown
 Create API key
-Meet grok-4.7
+Meet Grok 5
 https:/
 /
 api.

@@ -3,7 +3,7 @@ Security
 ·
 View as Markdown
 Create API key
-Meet grok-4.7
+Meet Grok 5
 Does SpaceXSI train on customers' API requests?
 SpaceXSI never trains on your API inputs or outputs without your explicit permission.
 API requests and responses are temporarily stored on our servers for 30 days in case they need to be audited for potential abuse or misuse. This data is automatically deleted after 30 days.
