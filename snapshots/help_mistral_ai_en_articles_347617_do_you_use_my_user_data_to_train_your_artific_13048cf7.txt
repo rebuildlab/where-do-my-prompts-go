@@ -58,5 +58,5 @@ Related Articles
 Can I activate Zero Data Retention (ZDR)?
 How do you use submitted feedback?
 Can other people view my conversations?
-How can I exercise my GDPR rights?
 Can I opt out of my input or output data being used for training?
+Can I trust the models' output?

@@ -4,19 +4,19 @@ Recent Activity
 msr2000
 updated
 a collection
-17 days ago
+18 days ago
 DeepSeek-V4
 doubility123
 new
 activity
-17 days ago
+18 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1214
 :
 Update README.md
 kaidong
 new
 activity
-17 days ago
+18 days ago
 deepseek-ai/DeepSeek-V4.1-Flash-1214
 :
 Update README.md
@@ -36,28 +36,28 @@ DeepSpec
 1B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
-99
+100
 2B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 24
 3B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 18
 3B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 51
@@ -65,23 +65,23 @@ DeepSeek-V4
 292B
 •
 Updated
-Apr 27
+Apr 27, 2026
 •
 •
-406
+409
 Text Generation
 •
 291B
 •
 Updated
-Jun 22
+Jun 22, 2026
 •
 •
 •
 1.6T
 •
 Updated
-Apr 27
+Apr 27, 2026
 •
 •
 379
@@ -90,7 +90,7 @@ Text Generation
 1.6T
 •
 Updated
-Jun 22
+Jun 22, 2026
 •
 •
 •
@@ -98,28 +98,28 @@ DeepSpec
 1B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
-99
+100
 2B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 24
 3B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 18
 3B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 51
@@ -127,23 +127,23 @@ DeepSeek-V4
 292B
 •
 Updated
-Apr 27
+Apr 27, 2026
 •
 •
-406
+409
 Text Generation
 •
 291B
 •
 Updated
-Jun 22
+Jun 22, 2026
 •
 •
 •
 1.6T
 •
 Updated
-Apr 27
+Apr 27, 2026
 •
 •
 379
@@ -152,7 +152,7 @@ Text Generation
 1.6T
 •
 Updated
-Jun 22
+Jun 22, 2026
 •
 •
 •
@@ -180,7 +180,7 @@ Image-Text-to-Text
 763B
 •
 Updated
-17 days ago
+18 days ago
 •
 •
 •
@@ -189,7 +189,7 @@ Image-Text-to-Text
 763B
 •
 Updated
-Nov 10
+Nov 10, 2026
 •
 •
 •
@@ -198,7 +198,7 @@ Image-Text-to-Text
 763B
 •
 Updated
-Oct 16
+Oct 16, 2026
 •
 •
 •
@@ -207,27 +207,27 @@ Image-Text-to-Text
 305B
 •
 Updated
-Sep 1
+Sep 1, 2026
 •
 •
 •
-911
+910
 Text Generation
 •
 1.7T
 •
 Updated
-Aug 13
+Aug 13, 2026
 •
 •
 •
-883
+881
 Text Generation
 •
 304B
 •
 Updated
-Aug 1
+Aug 1, 2026
 •
 •
 •
@@ -236,7 +236,7 @@ Text Generation
 304B
 •
 Updated
-Jul 4
+Jul 4, 2026
 •
 •
 284
@@ -245,21 +245,21 @@ Text Generation
 1.7T
 •
 Updated
-Jul 4
+Jul 4, 2026
 •
 •
 545
 2B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 13
 2B
 •
 Updated
-Jun 28
+Jun 28, 2026
 •
 •
 4
